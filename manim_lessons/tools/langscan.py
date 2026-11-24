@@ -27,6 +27,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
 
 WHITELIST = {
     "Hom", "lub", "glb", "min", "max", "sup", "inf", "det", "lim", "dim",
+    "diam",
     "rank", "diag", "Ch", "dF", "dG", "dH", "dK", "df", "dg", "dh", "dk", "id", "int",
     "sin", "cos", "tan", "log", "exp", "arg", "mod", "ev", "Re", "Im", "ker",
     # sgn = the sign of a permutation, written sgn in both languages like det and
@@ -36,10 +37,21 @@ WHITELIST = {
     # where the overline notation was the alternative and U+203E after a "]"
     # renders as a stray dash beside it instead of a bar over it.
     "cl",
+    # con = the book's own subscript in D_con, the contented sets, exactly as
+    # min already is in D_min. Added 2026-11-06 for chapter 8, where the two
+    # subscripts name the two classes the whole chapter is about and appear
+    # side by side in one row. The scan still catches "contented" spelled out.
+    "con",
+    # Roman numerals. Chapter 8 section 1 labels its six requirements (i) to
+    # (vi) and the rest of the chapter refers back to them by number, so the
+    # labels are notation, not words. Only the ones the book actually uses are
+    # listed, and none of them is an English word. Added 2026-11-06.
+    "ii", "iii", "iv", "vi",
     # proper names, written in Latin letters in the Chinese narration too
     # ("Cauchy 序列", "Banach 空間"), so they are language-independent the way
     # an operator name is -- not words one half of the audience reads wrong.
     "Cauchy", "Banach", "Lipschitz", "Lebesgue", "Hausdorff", "Hilbert",
+    "Tarski", "Robinson", "Archimedes", "Riemann", "Fourier",
 }
 WORD = re.compile(r"[A-Za-z]{2,}")
 CJK = re.compile(r"[㐀-鿿　-〿＀-￯]")
