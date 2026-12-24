@@ -85,8 +85,17 @@ B2 = cut_out(carve([_rnd() for _ in range(3)]), A2)
 assert disjoint(A2 + B2) and mu(A2) > 0 and mu(B2) > 0
 ADD_ERR = mu(A2 + B2) - mu(A2) - mu(B2)
 assert ADD_ERR == 0, "mu2 holds exactly, not to within a rounding error"
-SUB = cut_out(A2, B2)
-assert mu(SUB) <= mu(A2), "mu2 and mu1 together give monotonicity, requirement (ii)"
+# Requirement (ii) has to be shown against a set that really meets A. Cutting
+# away a disjoint set removes nothing, so mu(A - B) would equal mu(A) by
+# construction: the inequality on screen would be true, the assert could not
+# fail, and neither would demonstrate monotonicity. C overlaps A partially, so
+# the inequality is strict and something is still left over.
+C2 = shift(A2, (Q(1, 3), Q(1, 5)))
+assert any(area(inter(r, s)) > 0 for r in A2 for s in C2), \
+    "C really does meet A, so cutting it away removes something"
+SUB = cut_out(A2, C2)
+assert 0 < mu(SUB) < mu(A2), \
+    "mu2 and mu1 give monotonicity, requirement (ii), and here it is strict"
 
 # ── beat 1: additivity does not care how the figure was cut ─────────
 _LINES = [Q(k, 3) for k in range(0, 19)]                   # thirds: a grid FIG does not sit on
@@ -121,6 +130,13 @@ assert all(sum((x - y) ** 2 for x, y in zip(p, q)) > (2 * RAD) ** 2
 assert all(sum(x * x for x in p) < (1 - RAD) ** 2 for p in CEN), "and each lies inside"
 M_BALL = len(CEN)
 assert M_BALL >= 2, "two already finish the argument; the rest only show the room"
+# The packing is three-dimensional, so a picture of it has to be a slice. These
+# are the balls centred on the equatorial plane, and they are what beat 3 draws
+# -- drawing a handful of hand-placed rings beside a column reading M_BALL
+# would be a picture of a different set, which no layout gate can see.
+SLICE = [p for p in CEN if p[2] == 0]
+assert 2 <= len(SLICE) < M_BALL, \
+    "the slice holds more than the argument needs and fewer than the whole packing"
 # mu(U) >= M mu(U) with mu >= 0 leaves one value
 COLLAPSE = [(m, "0") for m in (2, M_BALL)]
 
@@ -238,8 +254,8 @@ class AdvCalcE91Base(PavingArt, ArrayArt, CanonicalBase):
                    (f"Δ        {ADD_ERR}", ACCENT_A),
                    (f"|  p |   =   {len(FIG)}", DIM),
                    (f"|  q |   =   {len(ALT)}", DIM)]))
-  g.add(self._table((("( ii )        μ ( A  −  B )   ≤   μ ( A )", DIM),
-                     (f"{fr(mu(SUB))}   ≤   {fr(mu(A2))}", DIM),
+  g.add(self._table((("( ii )        μ ( A  −  C )   <   μ ( A )", DIM),
+                     (f"{fr(mu(SUB))}   <   {fr(mu(A2))}", DIM),
                      ("( iii )        μ ( A  ∪  B )  −  μ ( A )  −  μ ( B )", ACCENT_A),
                      (f"Δ   =   {ADD_ERR}", ACCENT_A),
                      (f"Σ p   =   {fr(MU_FIG)}        Σ q   =   {fr(mu(ALT))}", ACCENT_B),
@@ -288,12 +304,15 @@ class AdvCalcE91Base(PavingArt, ArrayArt, CanonicalBase):
 
  # ── beat 3: the collapse ──────────────────────────────────────────
  def _collapse(self):
-  g = VGroup(self._ring(-4.95, 0.22, 0.66, ACCENT_A, sw=2.6))
-  for dx, dy in ((-0.30, 0.18), (0.30, 0.18), (0.0, -0.32)):
-   g.add(self._ring(-4.95 + dx, 0.22 + dy, 0.23, ACCENT_B, sw=2.2))
-  g.add(self._sym(TOPY, "U   ⊂   𝔼 ³", ACCENT_A, FS_TAG - 2, x=-4.95, w=1.30))
+  _R = 0.66                                   # the unit ball, as drawn
+  g = VGroup(self._ring(-4.95, 0.22, _R, ACCENT_A, sw=2.6))
+  for _p in SLICE:                            # the real centres, at the real scale
+   g.add(self._ring(-4.95 + _R * float(_p[0]), 0.22 + _R * float(_p[1]),
+                    _R * float(RAD), ACCENT_B, sw=2.2))
+  g.add(self._sym(TOPY, "U   ⊂   𝔼 ³            z   =   0", ACCENT_A,
+                  FS_TAG - 2, x=-4.95, w=1.70))
   g.add(self._col([(f"r   =   {fr(RAD)}", ACCENT_B),
-                   (f"{M_BALL}        ⊂        U", ACCENT_B),
+                   (f"{len(SLICE)}   /   {M_BALL}        ⊂        U", ACCENT_B),
                    ("μ ( U )   ≥   2  μ ( U )", ACCENT_A),
                    (f"μ ( U )   ≥   {M_BALL}  μ ( U )", ACCENT_A),
                    ("μ ( U )   =   0", WARN),
@@ -311,8 +330,8 @@ class AdvCalcE91Base(PavingArt, ArrayArt, CanonicalBase):
    "把這件事接上去就塌了。有限塊加上第三條，一個開集的大小是各塊的和；第四條說每一塊搬過去大小不變；於是任何兩個有界開集一樣大。但任何開集裡面都塞得下兩個互不相交的開集",
    "putting that together collapses everything: finitely many pieces and the third requirement make the size of an open set the sum over its pieces, the fourth says each piece keeps its size when moved, so any two bounded open sets are equally big -- and any open set holds two disjoint open sets",
    ACCENT_A,
-   "既然一樣大，它的大小就至少是自己的兩倍，配上非負就只能是零，而第六條要它大於零。左邊那個單位球裡實際塞了十九個互不相交的開球，兩兩不相交與都在球內都是算過的——兩個就夠了，十九個只是看看有多寬鬆",
-   "being equally big makes its size at least twice itself, which with nonnegativity forces zero, while the sixth requirement wants it positive; the unit ball on the left really holds nineteen disjoint open balls, checked pairwise and for containment -- two already finish it, nineteen only shows the slack",
+   f"既然一樣大，它的大小就至少是自己的兩倍，配上非負就只能是零，而第六條要它大於零。單位球裡塞得下 {M_BALL} 個互不相交的開球，兩兩不相交與都在球內都是算過的；那是三維的，所以左邊畫的是赤道那一片，上面坐著其中 {len(SLICE)} 個",
+   f"being equally big makes its size at least twice itself, which with nonnegativity forces zero, while the sixth requirement wants it positive; the unit ball holds {M_BALL} disjoint open balls, checked pairwise and for containment, but that packing is three-dimensional, so the picture on the left is its equatorial slice, and {len(SLICE)} of them sit on it",
    ))
 
  # ── beat 4: what is given up ──────────────────────────────────────

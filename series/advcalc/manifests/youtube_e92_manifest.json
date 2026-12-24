@@ -1,0 +1,45 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e92_zh-TW.mp4",
+    "title": "《高等微積分》第 92 集｜矩形與鋪砌集｜Loomis & Sternberg 第 8 章 §3–§4",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 8 章第 3 節「矩形與鋪砌集」與第 4 節「矩形的大小」（書頁 326 到 331）。上一集寫下了公理，這一集開始證明公理不是空話。\n\n第 3 節只研究一個形狀。這裡的矩形是半開的：每個座標都大於等於 a、小於 b。看起來只是個約定，其實整節能走下去全靠它——半開的立方體平移之後，彼此不重疊，又不留縫，這正是可加性要的。\n\n三件事把矩形湊成一類。交集還是矩形，公式是下界取大的、上界取小的，而且某個座標上下界交叉時那個矩形就是空集合，同一條公式自動包含這個情形。差集不是矩形，但它是有限個互斥矩形的聯集：一個座標一個座標地削，先削低的那一條、再削高的那一條，剩下的夾到中間換下一個座標，每個座標最多兩條，所以最多二 n 塊。聯集本來就在裡面。於是有限個矩形的聯集對三種運算都封閉，書上叫鋪砌集，而且它是滿足前三條公理最小的那一類。\n\n引理 3.1 說任何矩形都能切成有限個互斥的小矩形，證法是從正中間那個頂點切下去，每個座標選上半還是下半，n 個座標就有二的 n 次方種選法。重複做，每一輪邊長減半，於是任何矩形都化約成放得進單位立方體的小矩形。\n\n第 4 節問公理替矩形留了多少選擇，答案是一點都沒有。先從單位立方體下手：引理 3.1 把它切成二的 n 次方個小立方體，彼此只差一個平移，平移不改大小所以它們一樣大，互斥可加所以每一個是二的負 n 次方。再夾一般的矩形：取 r 層的二進位格子，完全落在矩形裡的格子給下界，蓋住矩形的格子給上界，令 r 趨於無窮，中間就只剩邊長的乘積。命題 4.1 收尾：滿足四條公理的大小在每個矩形上被唯一決定，只滿足前三條就差一個常數。\n\n畫面上那個矩形的兩個邊長，分母刻意取成六十九與一百一十五，都是奇數——所以不管格子切得多細，二進位格線永遠不會落在角點上，夾擠是真的在夾一個格線碰不到的數，而不是某一層剛好算對。表裡 r 從一跑到十四，上下界從差三一路收到差萬分之三；另外用窮舉重數一次落在裡面的格子，與整數部分那條公式逐格相同。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "矩形",
+      "鋪砌集",
+      "半開區間",
+      "二進位格子",
+      "夾擠",
+      "唯一性",
+      "數學分析",
+      "大學數學",
+      "測度論",
+      "積分"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e92_en.mp4",
+    "title": "Advanced Calculus, Episode 92 | Rectangles and Paved Sets | Ch. 8, §3-4",
+    "description": "This episode is sections 3 and 4 of chapter 8 of Loomis and Sternberg's Advanced Calculus, rectangles and paved sets and the size of a rectangle, pages 326 to 331. The axioms were written last episode; this one starts showing they are not empty talk.\n\nSection 3 studies one shape. A rectangle here is half-open: at least a and less than b in every coordinate. It looks like a convention, but the section rests on it, because translates of a half-open cube overlap nowhere and leave no gap, which is exactly what additivity needs.\n\nThree facts make rectangles into a class. An intersection is a rectangle, by the formula taking the larger lower bound and the smaller upper one, and when the bounds cross in some coordinate the rectangle is empty and the same formula covers it. A difference is not a rectangle but is a finite disjoint union of them: peel one coordinate at a time, take the low slab, take the high slab, clip what is left to the middle and move on, at most two slabs per coordinate and so at most two-n pieces. A union is already one. Finite unions of rectangles are therefore closed under all three operations; the book calls them paved sets, and they are the smallest class satisfying the first three axioms.\n\nLemma 3.1 says any rectangle is a finite disjoint union of smaller ones, proved by cutting at the vertex in the middle, each coordinate choosing its lower or upper half for two-to-the-n pieces. Repeating the cut halves every side each round, so any rectangle reduces to pieces fitting inside the unit cube.\n\nSection 4 asks how much freedom the axioms leave on a rectangle, and the answer is none. Start with the unit cube: Lemma 3.1 cuts it into two-to-the-n small cubes, each a translate of the others, so translation invariance makes them equal and disjoint additivity makes each two to the minus n. Then squeeze a general rectangle between the cubes of the dyadic grid lying wholly inside it and those covering it, and as the level grows only the product of the side lengths is left. Proposition 4.1 closes it: a size satisfying all four axioms is determined on every rectangle, and one satisfying only three differs by a constant.\n\nThe rectangle on screen has side lengths with denominators sixty-nine and a hundred and fifteen, both odd on purpose, so no dyadic grid line ever lands on a corner. The squeeze really is closing on a number the grid can never hit, rather than some level happening to be exact. The table runs the level from one to fourteen and the gap closes from three to three ten-thousandths, and the count of interior cells is also recomputed by direct enumeration, agreeing with the integer-part formula cell for cell.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "rectangles",
+      "paved sets",
+      "half-open intervals",
+      "dyadic grid",
+      "squeeze argument",
+      "uniqueness",
+      "real analysis",
+      "university mathematics",
+      "measure theory",
+      "integration"
+    ],
+    "language": "en"
+  }
+]
