@@ -1,10 +1,18 @@
 # advcalc —《Advanced Calculus》(Loomis & Sternberg)
 
-**狀態：E00–E98 已上傳（私人）。第 8 章 §1–§10 與 §11 前半完成（書頁 321–343），E91–E98 八集。
-下一集 E99 接第 8 章 §11 後半（書頁 344 起，引理 11.1 之後）。第 8 章共 14 節、14 集，E91–E104。**
+**狀態：E00–E102 已上傳（私人）。第 8 章 §1–§13 完成（書頁 321–355 上半），E91–E102 十二集。
+下一集 E103 接第 8 章 §14（書頁 355 下半起，Fourier 變換；整節是習題，不能寫成解答）。第 8 章共 14 節、14 集，E91–E104。**
 **E91–E94 上傳時描述裡的頁碼寫錯了**（寫 321–326、326–331、331–335、335–339，
 應為 321–324、324–328、328–331、331–333；OUTLINE 那張表是對的，是抄進 manifest 時錯的）。
 本機的 manifest、腳本 md 與本檔都已改正，**YouTube 上那八支要在 Studio 手動改**，token 沒有編輯權限。
+**E99–E102 這一輪：**
+- **書上四處沒有照字面講**，畫面上都有說明：§11 墊高用的 `M e_□` 可能超出 V，改用 `supp f ⊂ A ⊂ V` 的 A；
+  極座標的 `θ ≤ 2π` 應為 `<`；§12 例 2 外層積分域應為 B；例 3 的 `f(z)` 少了平方。
+  352 頁另有四處小印錯，只記在 E102 的腳本 md。
+- 表格的最後一列容易撞到圖說：五列以上先縮行距或減列，不要等關卡抓。
+- 縮字的行關卡抓不到（出框檢查只看有沒有出去），要看幀：太長就拆行或改短，不要讓 `w=` 去縮。
+- 表格裡印出 `0.00000` 等於說它是零（E102 的 e⁻¹⁶），改取較小的參數。
+- edge-tts 會中途 NoAudioReceived；重跑同一行指令只補缺的檔，再用 `ttscheck.py` 確認。
 **E95–E98 這一輪：**
 - **四道關卡要一道一道跑。** 並行會搶 `media/texts` 的 svg 快取，報 FileNotFoundError 或 ParseError，
   看起來像場景壞掉。四集全部跑完約 7.5 分鐘。
@@ -237,6 +245,10 @@ E22 從「零化子」起（83–86）。自然性那張交換圖雖然講的是
 | E96 | 積分的公理 | 8.9（336–338） | 3:44 ／ 2:47 | https://youtu.be/DHObQ9DgeRQ | https://youtu.be/VrVjzmtQN18 |
 | E97 | 有容量函數的積分 | 8.10（338–342 上半） | 3:37 ／ 2:44 | https://youtu.be/Gd7afNM3xY0 | https://youtu.be/GnHX94qhInU |
 | E98 | 變數變換（上） | 8.11 前半（342 下半–343） | 3:36 ／ 2:43 | https://youtu.be/G7iF1GAwXvw | https://youtu.be/eaL428zTQyI |
+| E99 | 變數變換（下） | 8.11 後半（344–345） | 3:35 ／ 2:37 | https://youtu.be/rZgYMfnmq0M | https://youtu.be/fgu4H_FgCdU |
+| E100 | 逐次積分 | 8.12 前半（346–347 上） | 3:27 ／ 2:36 | https://youtu.be/-d0bzCdrS5o | https://youtu.be/FicyKtbFslU |
+| E101 | 三個立體 | 8.12 例題（347–349 上） | 3:26 ／ 2:42 | https://youtu.be/5KPMXK9sj0g | https://youtu.be/10p0DyLQHRc |
+| E102 | 絕對可積的函數 | 8.13（351–355 上半） | 3:24 ／ 2:38 | https://youtu.be/eBrtbTfgXXQ | https://youtu.be/-i0txe3wN-g |
 
 **E16 起的描述結尾都帶了 PLAYBOOK 第 8 節那段免責聲明**（E00–E15 是在此之前上傳的，沒有那段，
 而 YouTube token 只有上傳權限、改不了已上傳影片的描述，要補只能在 YouTube Studio 手動編輯）。

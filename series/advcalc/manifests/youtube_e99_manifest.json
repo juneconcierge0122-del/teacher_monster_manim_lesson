@@ -1,0 +1,41 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e99_zh-TW.mp4",
+    "title": "《高等微積分》第 99 集｜變數變換（下）｜Loomis & Sternberg 第 8 章 §11（下）",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 8 章第 11 節「變數變換公式」的後半（書頁 344 到 345），把上一集只有一半的不等式補成等式。\n\n先確認合成之後的函數還積得出來。接著引理 11.2 把集合的不等式推廣到非負函數：在函數下面放一個階梯函數，把每個方塊搬回原來的地方，一塊一塊比較，再加起來。引理 11.3 把同一條不等式用在反映射上，兩個行列式互相抵銷，得到反方向，於是兩邊相等。有正有負的函數，先墊高成非負再扣掉。\n\n畫面上的例子沿用上一集的多項式映射。區域上的積分只用邊界算，正方形上的積分直接積多項式，四個函數兩邊都分毫不差。\n\n最後是極座標。它在圓心與正 x 軸上不符合定理的條件，書上用一條越來越細的帶子把那條射線挖掉再取極限。圓盤上 x 平方加 y 平方的積分是二分之 π，另外用方格上下夾住驗證。\n\n有兩處與書上字面略有不同：墊高用的集合取在區域之內，以及角度的上限不含等號。書末的習題不提供解答。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "變數變換",
+      "Jacobian",
+      "極座標",
+      "多重積分",
+      "數學分析",
+      "大學數學",
+      "測度論",
+      "積分"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e99_en.mp4",
+    "title": "Advanced Calculus, Episode 99 | Change of Variables, Part Two | Ch. 8, §11 (part 2)",
+    "description": "This episode covers the second half of section 11 of chapter 8 of Loomis and Sternberg's Advanced Calculus, the change of variables formula, pages 344 to 345. It turns last episode's one-sided inequality into the theorem.\n\nFirst, the composite function must still be integrable. Lemma 11.2 then extends the inequality from sets to nonnegative functions: put a step function below, carry each cube back to where it came from, compare block by block, and add. Lemma 11.3 applies the same inequality to the inverse map; the two determinants cancel, the opposite inequality appears, and the two sides are equal. A function of either sign is raised until it is nonnegative and lowered again afterwards.\n\nThe example keeps the polynomial map of the previous episode. Integrals over the curved region are found from its boundary alone, those over the square by integrating polynomials, and for four functions the two agree exactly.\n\nLast come polar coordinates, which fail the hypotheses at the centre and along the positive x axis. The book removes that ray inside a thinner and thinner strip and passes to the limit. The integral of x squared plus y squared over the unit disk is one half of pi, checked by bracketing with plain squares.\n\nTwo details differ from the printed text: the set used for raising the function is taken inside the region, and the upper limit of the angle is strict. The exercises are not solved here.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "change of variables",
+      "Jacobian",
+      "polar coordinates",
+      "multiple integrals",
+      "real analysis",
+      "university mathematics",
+      "measure theory",
+      "integration"
+    ],
+    "language": "en"
+  }
+]

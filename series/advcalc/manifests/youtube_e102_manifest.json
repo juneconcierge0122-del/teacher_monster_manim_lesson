@@ -1,0 +1,41 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e102_zh-TW.mp4",
+    "title": "《高等微積分》第 102 集｜絕對可積的函數｜Loomis & Sternberg 第 8 章 §13",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 8 章第 13 節「絕對可積的函數」（書頁 351 到 355 上半）。前面只積有界、支集緊緻的函數，這一節把兩個限制都放寬。\n\n做法是先切：太遠的改成零，太高的壓平，再把切口放寬。如果總能找到一塊集合，使得外面怎麼切都很小，就叫絕對可積，極限就是積分。兩個常用的判準方向相反：在無窮遠要降得比維數快，在一點附近要爆得比維數慢。\n\n函數均勻收斂，積分不一定跟著收斂；補救的條件是同一塊集合對整串函數都管用。由此得到兩個用處：命題 13.1 可以換積分順序，命題 13.3 可以在積分裡面微分。變數變換公式也照樣成立，畫面上的例子是一個在整個平面上的積分，結果是 π。\n\n書上沒有的例子包括一個換了順序就差一個負號的函數，說明條件不能省。\n\n書末的習題，包括高斯積分，只提到名字，不提供解答。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "絕對可積",
+      "瑕積分",
+      "積分順序",
+      "積分號下微分",
+      "數學分析",
+      "大學數學",
+      "測度論",
+      "積分"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e102_en.mp4",
+    "title": "Advanced Calculus, Episode 102 | Absolutely Integrable Functions | Ch. 8, §13",
+    "description": "This episode covers section 13 of chapter 8 of Loomis and Sternberg's Advanced Calculus, absolutely integrable functions, pages 351 to the upper half of 355. So far functions had to be bounded with compact support, and both restrictions are now relaxed.\n\nThe method is to cut first, zero when too far out and flattened when too tall, and then relax the cut. If there is always a set outside of which every cut integrates to very little, the function is absolutely integrable and the limit is its integral. Two common tests point in opposite directions: at infinity decay must be faster than the dimension, and at a point growth must be slower than it.\n\nUniform convergence of functions does not carry their integrals along. The remedy is one set that serves the whole sequence, and it has two uses: Proposition 13.1 changes the order of integration, and Proposition 13.3 differentiates inside the integral. The change of variables formula also survives; the example on screen is an integral over the whole plane, equal to pi.\n\nAmong the examples not in the book is a function whose two iterated integrals differ in sign, which shows that the hypothesis cannot be dropped.\n\nThe exercises, the Gaussian integral among them, are mentioned but not solved.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "absolutely integrable",
+      "improper integrals",
+      "order of integration",
+      "differentiation under the integral sign",
+      "real analysis",
+      "university mathematics",
+      "measure theory",
+      "integration"
+    ],
+    "language": "en"
+  }
+]
