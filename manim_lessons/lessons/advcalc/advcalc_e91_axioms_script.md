@@ -2,7 +2,7 @@
 
 Chapter 8: The Axioms for Size
 
-依據 Lynn H. Loomis & Shlomo Sternberg, *Advanced Calculus*, revised edition, Jones and Bartlett, 1990。本集對應第 8 章第 1 節「公理」與第 2 節（書頁 321 到 326）。**第 8 章 §1–§9 沒有 EXERCISES 標題**，只有 335 與 336 各一條行內的 `Exercise.` 敘述、沒有解答，所以沒有洩題風險。2026-11-06 逐頁核過。
+依據 Lynn H. Loomis & Shlomo Sternberg, *Advanced Calculus*, revised edition, Jones and Bartlett, 1990。本集對應第 8 章第 1 節「公理」與第 2 節（書頁 321 到 324）。**第 8 章 §1–§9 沒有 EXERCISES 標題**，只有 335 與 336 各一條行內的 `Exercise.` 敘述、沒有解答，所以沒有洩題風險。2026-11-06 逐頁核過。
 
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e91_axioms.py`（`AdvCalcE91ZH` / `AdvCalcE91EN`）
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[91]` / `FORMULAS_ADVCALC[91]`）

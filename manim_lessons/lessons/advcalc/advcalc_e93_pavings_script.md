@@ -2,7 +2,7 @@
 
 Chapter 8: Pavings and Common Refinements
 
-依據 Lynn H. Loomis & Shlomo Sternberg, *Advanced Calculus*, revised edition, Jones and Bartlett, 1990。本集對應第 8 章第 5 節「鋪砌集的大小」（書頁 331 到 335）。
+依據 Lynn H. Loomis & Shlomo Sternberg, *Advanced Calculus*, revised edition, Jones and Bartlett, 1990。本集對應第 8 章第 5 節「鋪砌集的大小」（書頁 328 到 331）。
 
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e93_pavings.py`（`AdvCalcE93ZH` / `AdvCalcE93EN`）
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[93]` / `FORMULAS_ADVCALC[93]`）

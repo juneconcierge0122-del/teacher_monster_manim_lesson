@@ -1,0 +1,41 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e96_zh-TW.mp4",
+    "title": "《高等微積分》第 96 集｜積分的公理｜Loomis & Sternberg 第 8 章 §9",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 8 章第 9 節「積分的公理」（書頁 336 到 338）。容量存在而且唯一，但還不太會算；辦法是改問一個更大的問題，不只量集合，也量函數。\n\n先準備兩個工具。支集是函數不為零的地方取閉包；特徵函數在集合裡是一、外面是零，於是交集變成相乘，聯集變成相加再扣掉重複的部分。搬動函數的公式裡會出現反函數，因為要問的是這一點從哪裡來。\n\n接著寫公理。能積的函數要形成向量空間、平移後還在、包含每個矩形的特徵函數；積分要線性、平移不變、非負函數積出來非負、單位方塊積出來是一。命題 9.1 說任何這樣的積分都已經包含容量：把特徵函數積起來，剛好滿足容量的四條公理，而那樣的函數只有一個。斜的集合則用內外鋪砌夾住，畫面上的三角形兩邊都走向二分之一。\n\n最後一條估計裡，書上寫支集的容量；緊緻的支集不一定有容量，所以本集讀成外容量，書上的證明得到的也正是它。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "積分公理",
+      "支集",
+      "特徵函數",
+      "Riemann 積分",
+      "數學分析",
+      "大學數學",
+      "測度論",
+      "積分"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e96_en.mp4",
+    "title": "Advanced Calculus, Episode 96 | Axioms for Integration | Ch. 8, §9",
+    "description": "This episode covers section 9 of chapter 8 of Loomis and Sternberg's Advanced Calculus, axioms for integration, pages 336 to 338. Content exists and is unique but is still hard to compute, and the way forward is a wider question: measure functions as well as sets.\n\nTwo tools come first. The support of a function is the closure of the set where it is not zero. A characteristic function is one on a set and zero off it, so intersection becomes a product and union a sum with the overlap removed. Moving a function brings in the inverse map, because the question is where a point came from.\n\nThen the axioms. The integrable functions form a vector space, are closed under translation, and include every rectangle; the integral is linear, translation invariant, nonnegative on nonnegative functions, and one on the unit cube. Proposition 9.1 says any such integral already contains content: integrating characteristic functions satisfies the four axioms of content, and only one function does. A slanted set is squeezed between inner and outer pavings, and for the triangle on screen both sides head for one half.\n\nIn the last estimate the book writes the content of the support. A compact support need not be contented, so the episode reads it as outer content, which is also what the book's proof delivers.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "axioms for the integral",
+      "support of a function",
+      "characteristic function",
+      "Riemann integral",
+      "real analysis",
+      "university mathematics",
+      "measure theory",
+      "integration"
+    ],
+    "language": "en"
+  }
+]

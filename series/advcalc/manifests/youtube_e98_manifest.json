@@ -1,0 +1,41 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e98_zh-TW.mp4",
+    "title": "《高等微積分》第 98 集｜變數變換（上）｜Loomis & Sternberg 第 8 章 §11（上）",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 8 章第 11 節「變數變換公式」的前半（書頁 342 到 343），做到引理 11.1。這是整章的主定理：在彎曲區域上的積分可以搬回來算，代價是每一點乘上導數行列式的絕對值。\n\n線性的情形就是第 8 節的定理換一種寫法，先對特徵函數成立，再靠線性與逼近推到所有有容量的函數。\n\n彎曲的映射比較麻煩。改用座標絕對值的最大者量長度，球就是立方體；均值定理把方塊的像關在大一點的立方體裡。但這個上界縮小方塊也不會變準，因為範數看的是最大的伸縮，行列式看的是整體的倍率。書上的辦法是先套上導數的反矩陣，抵銷線性的部分，剩下的範數接近一，抵銷的倍率再由行列式補回來。導數在緊集上均勻連續，讓同一個尺度管住所有方塊，加起來就是引理 11.1：像的大小不超過行列式絕對值的積分。\n\n畫面上的映射是多項式，每個上確界都在角點取到，數字是精確值。像的面積另外只用邊界算一次，兩邊都是八分之七。但引理只給了不等式，另一半留到下一集。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "變數變換",
+      "Jacobian",
+      "行列式",
+      "多重積分",
+      "數學分析",
+      "大學數學",
+      "測度論",
+      "積分"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e98_en.mp4",
+    "title": "Advanced Calculus, Episode 98 | Change of Variables, Part One | Ch. 8, §11 (part 1)",
+    "description": "This episode covers the first half of section 11 of chapter 8 of Loomis and Sternberg's Advanced Calculus, the change of variables formula, pages 342 to 343, up to Lemma 11.1. It is the main theorem of the chapter: an integral over a curved region can be pulled back, if each point carries the absolute value of the determinant of the derivative.\n\nThe linear case is the theorem of section 8 in another form. It holds for characteristic functions, and linearity and approximation carry it to every contented function.\n\nCurved maps are harder. Measure length by the largest coordinate, so that balls are cubes, and the mean value theorem traps the image of a cube in a larger one. Shrinking the cube does not make that bound sharp, because the norm sees the largest stretch while the determinant sees the overall factor. The book's remedy is to apply the inverse of the derivative first: the linear part cancels, the remaining norm is close to one, and the determinant pays back the factor removed. Uniform continuity on a compact set lets one scale serve every cube, and adding up gives Lemma 11.1: the size of the image is at most the integral of the absolute determinant.\n\nThe map on screen is polynomial, every supremum is attained at a corner, and the numbers are exact. The area of the image is also computed from its boundary alone, and both sides are seven eighths. The lemma, however, gives only an inequality; the other half is the next episode.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "change of variables",
+      "Jacobian",
+      "determinant",
+      "multiple integrals",
+      "real analysis",
+      "university mathematics",
+      "measure theory",
+      "integration"
+    ],
+    "language": "en"
+  }
+]

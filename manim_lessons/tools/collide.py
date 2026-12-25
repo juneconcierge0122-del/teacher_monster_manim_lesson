@@ -44,7 +44,7 @@ import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
-from manim import Arc, Circle, Dot, Ellipse, Rectangle, Text, ValueTracker
+from manim import Arc, Circle, Dot, Ellipse, MarkupText, Rectangle, Text, ValueTracker
 
 # A Rectangle is NOT in here. It used to be, and that made a panel border
 # invisible to the stroke test: 2026-11-02 E89 beat 0 drew a labelled box at
@@ -61,7 +61,7 @@ INSET = 0.16      # shrink a text box by this fraction before the stroke test
 
 def leaves(m, texts, strokes):
  """Split a beat's mobject tree into labels and the strokes drawn around them."""
- if isinstance(m, Text):
+ if isinstance(m, (Text, MarkupText)):
   texts.append(m)
   return texts, strokes
  if not isinstance(m, CONTAINERS) and getattr(m, "points", None) is not None and len(m.points):

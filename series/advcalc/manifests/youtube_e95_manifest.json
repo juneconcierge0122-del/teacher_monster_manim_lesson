@@ -1,0 +1,43 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e95_zh-TW.mp4",
+    "title": "《高等微積分》第 95 集｜容量零與線性變形｜Loomis & Sternberg 第 8 章 §7–§8",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 8 章第 7 節「什麼樣的集合有容量」與第 8 節「線性變形下的行為」（書頁 333 到 336）。上一節把「有沒有容量」換成「邊界的容量是不是零」，這一集一次處理一大類邊界。\n\n引理 7.1 說容量零可以改用有限多顆球來驗。球的好處是碰上 Lipschitz 映射時，像會落在半徑放大固定倍數的球裡，所以容量零的集合送過去還是容量零。由此得到：低一維的可微像容量是零，而邊界由有限多段這種像蓋住的集合都有容量，也就是書上說的「畫得出來的集合都有容量」。\n\n中間補了一個書上沒有的例子：Hilbert 曲線連續，卻填滿整個正方形，所以條件不能只放寬成連續。\n\n第 8 節問變形之後大小變成多少。先變形再測量，仍然非負、可加、平移不變，所以跟原來的容量只差一個常數；旋轉的常數是一，任何可逆線性映射都是旋轉配上互相垂直方向的伸縮，於是常數就是行列式的絕對值。畫面上的映射由兩個畢氏角旋轉與一個對角矩陣組成，每一步都是有理數，行列式二分之三；另外用格子從裡外夾，得到同一個數。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "容量零",
+      "Lipschitz",
+      "行列式",
+      "Hilbert 曲線",
+      "線性變換",
+      "數學分析",
+      "大學數學",
+      "測度論",
+      "積分"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e95_en.mp4",
+    "title": "Advanced Calculus, Episode 95 | Null Sets and Linear Maps | Ch. 8, §7–§8",
+    "description": "This episode covers sections 7 and 8 of chapter 8 of Loomis and Sternberg's Advanced Calculus, when a set is contented and behavior under linear distortions, pages 333 to 336. The previous section turned being contented into a question about the boundary; here a whole family of boundaries is settled at once.\n\nLemma 7.1 lets content zero be tested with finitely many balls. Balls behave well under Lipschitz maps, since the image of a ball lies in a ball a fixed factor wider, so null sets go to null sets. It follows that differentiable images of lower dimension are null, and that a set whose boundary is covered by finitely many of them is contented: in the book's phrase, every set we can draw.\n\nOne example is not in the book. The Hilbert curve is continuous and fills the whole square, so the hypothesis cannot be weakened to continuity.\n\nSection 8 asks how size changes under a linear map. Distorting and then measuring is still nonnegative, additive and translation invariant, so it differs from content by a constant. Rotations have constant one, every invertible linear map is made of rotations and a stretch along perpendicular directions, and the constant is the absolute value of the determinant. The map on screen is built from two Pythagorean rotations and a diagonal matrix, so every step is rational and the determinant is three halves; counting cells from inside and outside brackets the same number.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "content zero",
+      "Lipschitz maps",
+      "determinant",
+      "Hilbert curve",
+      "linear maps",
+      "real analysis",
+      "university mathematics",
+      "measure theory",
+      "integration"
+    ],
+    "language": "en"
+  }
+]

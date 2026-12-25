@@ -2,7 +2,7 @@
 
 Chapter 8: Rectangles and Paved Sets
 
-依據 Lynn H. Loomis & Shlomo Sternberg, *Advanced Calculus*, revised edition, Jones and Bartlett, 1990。本集對應第 8 章第 3 節「矩形與鋪砌集」與第 4 節「矩形的大小」（書頁 326 到 331）。
+依據 Lynn H. Loomis & Shlomo Sternberg, *Advanced Calculus*, revised edition, Jones and Bartlett, 1990。本集對應第 8 章第 3 節「矩形與鋪砌集」與第 4 節「矩形的大小」（書頁 324 到 328）。
 
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e92_rectangles.py`（`AdvCalcE92ZH` / `AdvCalcE92EN`）
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[92]` / `FORMULAS_ADVCALC[92]`）

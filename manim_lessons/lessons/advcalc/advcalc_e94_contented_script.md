@@ -2,7 +2,7 @@
 
 Chapter 8: Contented Sets
 
-依據 Lynn H. Loomis & Shlomo Sternberg, *Advanced Calculus*, revised edition, Jones and Bartlett, 1990。本集對應第 8 章第 6 節「有容量的集合」（書頁 335 到 339）。**335 與 336 各有一條行內的 `Exercise.` 敘述、沒有解答**，本集不引用它們。
+依據 Lynn H. Loomis & Shlomo Sternberg, *Advanced Calculus*, revised edition, Jones and Bartlett, 1990。本集對應第 8 章第 6 節「有容量的集合」（書頁 331 到 333）。**335 與 336 各有一條行內的 `Exercise.` 敘述、沒有解答**，本集不引用它們。
 
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e94_contented.py`（`AdvCalcE94ZH` / `AdvCalcE94EN`）
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[94]` / `FORMULAS_ADVCALC[94]`）

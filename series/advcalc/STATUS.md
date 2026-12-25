@@ -1,7 +1,19 @@
 # advcalc —《Advanced Calculus》(Loomis & Sternberg)
 
-**狀態：E00–E94 已上傳（私人）。第 8 章 §1–§6 完成（書頁 321–339），E91–E94 四集。
-下一集 E95 接第 8 章 §7（書頁 339 起）。第 8 章共 14 節、14 集，E91–E104。**
+**狀態：E00–E98 已上傳（私人）。第 8 章 §1–§10 與 §11 前半完成（書頁 321–343），E91–E98 八集。
+下一集 E99 接第 8 章 §11 後半（書頁 344 起，引理 11.1 之後）。第 8 章共 14 節、14 集，E91–E104。**
+**E91–E94 上傳時描述裡的頁碼寫錯了**（寫 321–326、326–331、331–335、335–339，
+應為 321–324、324–328、328–331、331–333；OUTLINE 那張表是對的，是抄進 manifest 時錯的）。
+本機的 manifest、腳本 md 與本檔都已改正，**YouTube 上那八支要在 Studio 手動改**，token 沒有編輯權限。
+**E95–E98 這一輪：**
+- **四道關卡要一道一道跑。** 並行會搶 `media/texts` 的 svg 快取，報 FileNotFoundError 或 ParseError，
+  看起來像場景壞掉。四集全部跑完約 7.5 分鐘。
+- **`panel.py` 是 E95 起共用的版面**：`₍ A ₎` 會變成真正的下標、`ᶦ` 變成上標 i，數字用 DejaVu Serif。
+  之前 `e₍A₎` 的寫法讀起來像 e(A)。用到下標的那幾行是 `MarkupText`，`collide.py` 已改成一併檢查它。
+- **書上三處沒有照字面講**，畫面上都有說明：命題 10.2 的壞集合應為 `B − |p|`；
+  命題 10.3 的修正量要 `2m` 而且先把 g 截到 `|g| ≤ m`；∫5 的 `μ(supp f)` 讀成外容量。
+- 「最大值」類的數字先問是不是取樣：E95 的 Lipschitz 常數與 E98 的各個上確界都改成在角點取到的精確值，
+  E97 的兩個取樣誤差則在畫面或腳本 md 上標明是取樣。
 **E91–E94 這一輪抓到兩處四道關卡全部看不到的缺陷，兩處都在 E91，都是靠看幀發現的。**
 第一處：第 1 拍用 `μ ( A − B ) ≤ μ ( A )` 示範單調性，畫面寫 `23/16 ≤ 23/16`——
 但 `B` 是刻意切成與 `A` 互斥的，從 `A` 扣掉它什麼都沒扣，**兩邊相等是構造出來的，
@@ -217,10 +229,14 @@ E22 從「零化子」起（83–86）。自然性那張交換圖雖然講的是
 | E88 | 行列式 | 7.6（312–315） | 3:58 ／ 3:15 | https://youtu.be/63uYiZdExMU | https://youtu.be/kokcmYr2efU |
 | E89 | 外代數 | 7.7（316–319 上半） | 3:53 ／ 3:15 | https://youtu.be/-BYUF2ejiBY | https://youtu.be/RT3HfW01NFg |
 | E90 | 外冪與星算子 | 7.8–7.9（319 下半–320） | 4:03 ／ 3:16 | https://youtu.be/F8uGXk20PEk | https://youtu.be/NsWQUIHivs0 |
-| E91 | 大小的公理 | 8.1–8.2（321–326） | 3:55 ／ 2:58 | https://youtu.be/mGMQkPB_GEk | https://youtu.be/3hRCiPfxw7Q |
-| E92 | 矩形與鋪砌集 | 8.3–8.4（326–331） | 3:30 ／ 2:47 | https://youtu.be/4akukC0h_9U | https://youtu.be/OmW-ctR8SdE |
-| E93 | 鋪砌與共同細分 | 8.5（331–335） | 3:29 ／ 2:43 | https://youtu.be/oaHgA7L0Esw | https://youtu.be/3ISt6TcB3LE |
-| E94 | 有容量的集合 | 8.6（335–339） | 3:28 ／ 2:45 | https://youtu.be/396CqNUoAf4 | https://youtu.be/noiIDi_YeFE |
+| E91 | 大小的公理 | 8.1–8.2（321–324） | 3:55 ／ 2:58 | https://youtu.be/mGMQkPB_GEk | https://youtu.be/3hRCiPfxw7Q |
+| E92 | 矩形與鋪砌集 | 8.3–8.4（324–328） | 3:30 ／ 2:47 | https://youtu.be/4akukC0h_9U | https://youtu.be/OmW-ctR8SdE |
+| E93 | 鋪砌與共同細分 | 8.5（328–331） | 3:29 ／ 2:43 | https://youtu.be/oaHgA7L0Esw | https://youtu.be/3ISt6TcB3LE |
+| E94 | 有容量的集合 | 8.6（331–333） | 3:28 ／ 2:45 | https://youtu.be/396CqNUoAf4 | https://youtu.be/noiIDi_YeFE |
+| E95 | 容量零與線性變形 | 8.7–8.8（333–336） | 3:39 ／ 2:43 | https://youtu.be/npZZpyGnZ_E | https://youtu.be/BXnNbQHPopw |
+| E96 | 積分的公理 | 8.9（336–338） | 3:44 ／ 2:47 | https://youtu.be/DHObQ9DgeRQ | https://youtu.be/VrVjzmtQN18 |
+| E97 | 有容量函數的積分 | 8.10（338–342 上半） | 3:37 ／ 2:44 | https://youtu.be/Gd7afNM3xY0 | https://youtu.be/GnHX94qhInU |
+| E98 | 變數變換（上） | 8.11 前半（342 下半–343） | 3:36 ／ 2:43 | https://youtu.be/G7iF1GAwXvw | https://youtu.be/eaL428zTQyI |
 
 **E16 起的描述結尾都帶了 PLAYBOOK 第 8 節那段免責聲明**（E00–E15 是在此之前上傳的，沒有那段，
 而 YouTube token 只有上傳權限、改不了已上傳影片的描述，要補只能在 YouTube Studio 手動編輯）。

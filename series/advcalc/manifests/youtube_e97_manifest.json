@@ -1,0 +1,41 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e97_zh-TW.mp4",
+    "title": "《高等微積分》第 97 集｜有容量函數的積分｜Loomis & Sternberg 第 8 章 §10",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 8 章第 10 節「有容量函數的積分」（書頁 338 到 342）。上一節的公理把積分的值定死了，這一節把它造出來，步驟跟造容量時一樣：先看公理逼你收下什麼，再用逼近放大。\n\n最小的一類是鋪砌函數，也就是有限塊的階梯函數，積分只能是高度乘大小再加起來。放寬的定義是：除了一小塊集合之外，處處都能用階梯函數逼近。這一類對相加、相乘、平移都封閉，也包含每個有容量集合的特徵函數。等價的說法是上下各有一個階梯函數夾住，兩者的積分要多近有多近；定理 10.1 由此得到積分存在而且唯一。最後得到很實用的結論：有界、支集緊緻、不連續點容量為零的函數都可以積。\n\n主要的例子是在三分之一處有跳躍的函數，二進格線永遠切不到那一點，所以每一層都剛好有一格要丟掉，積分是三分之二。\n\n有兩處沒有照書上的字面：命題 10.2 的證明裡，要丟掉的集合應該是原集合扣掉內鋪砌；命題 10.3 的修正量，一倍的上界不夠，要用兩倍。書末的習題只提到敘述，不提供解答。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "Riemann 積分",
+      "階梯函數",
+      "可積函數",
+      "Riemann 和",
+      "數學分析",
+      "大學數學",
+      "測度論",
+      "積分"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e97_en.mp4",
+    "title": "Advanced Calculus, Episode 97 | Integrating Contented Functions | Ch. 8, §10",
+    "description": "This episode covers section 10 of chapter 8 of Loomis and Sternberg's Advanced Calculus, integration of contented functions, pages 338 to 342. The axioms of the previous section fixed every value; this section builds the integral, following the construction of content: see what the axioms force on you, then enlarge by approximation.\n\nThe smallest class is that of paved functions, step functions with finitely many blocks, whose integral can only be height times size, summed. The enlarged class asks for a close step function everywhere except on a small set. It is closed under sums, products and translations and contains the characteristic function of every contented set. Equivalently, a function can be trapped between two step functions whose integrals are as close as you like, and Theorem 10.1 follows: the integral exists and is unique. The practical upshot is that a bounded function of compact support, discontinuous only on a set of content zero, is integrable.\n\nThe main example jumps at one third, a point no dyadic grid reaches, so every level discards exactly one cell. Its integral is two thirds.\n\nTwo printed details are not followed literally. In the proof of Proposition 10.2 the discarded set should be the set minus its inner paving, and in Proposition 10.3 the correction needs twice the bound rather than once. The exercises are not solved here.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "Riemann integral",
+      "step functions",
+      "integrable functions",
+      "Riemann sums",
+      "real analysis",
+      "university mathematics",
+      "measure theory",
+      "integration"
+    ],
+    "language": "en"
+  }
+]

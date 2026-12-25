@@ -33,6 +33,9 @@ WHITELIST = {
     # sgn = the sign of a permutation, written sgn in both languages like det and
     # dim. Added 2026-10-22 for chapter 7, where every formula row carries it.
     "sgn",
+    # supp = the support of a function, an operator name like det and sup and
+    # written the same way in both languages. Added 2026-12-25 for section 8.9.
+    "supp",
     # cl = closure, written cl(A) in both languages. Added 2026-10-22 for E83,
     # where the overline notation was the alternative and U+203E after a "]"
     # renders as a stray dash beside it instead of a bar over it.
