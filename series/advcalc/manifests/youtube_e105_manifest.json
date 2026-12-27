@@ -1,0 +1,39 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e105_zh-TW.mp4",
+    "title": "《高等微積分》第 105 集｜座標卡與圖冊｜Loomis & Sternberg 第 9 章 §1",
+    "description": "第 9 章「微分流形」從這一集開始，對應 Loomis 與 Sternberg《Advanced Calculus》的章首引言與第 1 節（書頁 363 到 367 上半）。\n\n球面沒辦法用一張地圖攤平，所以要用好幾張座標卡拼成一本圖冊。規則有兩條：重疊的地方要能光滑地互換，全部合起來要蓋滿。\n\n例子依序是：從南北兩極投影的球面，換座標就是除以長度的平方；用兩個角度蓋住的圓；兩個空間相乘，得到圓柱與環面；第 3 章的子流形，每一小片都是圖形；最後是把通過原點的直線當成點的射影空間。\n\n書上沒有的例子有兩個：同一團氣體用不同的變數描述，中點就不一樣；直線用自己與自己的立方當座標，放在同一本圖冊裡就不合規則。球面上的數字全部是有理數，可以自己驗算。射影空間的驗證是書上的習題，本集不提供解答。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "座標卡",
+      "圖冊",
+      "球極投影",
+      "射影空間",
+      "數學分析",
+      "大學數學",
+      "微分流形"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e105_en.mp4",
+    "title": "Advanced Calculus, Episode 105 | Charts and Atlases | Ch. 9, §1",
+    "description": "Chapter 9, on differentiable manifolds, begins here. The episode covers the introduction and section 1 of Loomis and Sternberg's Advanced Calculus, pages 363 to the middle of 367.\n\nA sphere cannot be flattened onto one map, so several charts are gathered into an atlas. There are two rules: overlapping charts must change smoothly into one another, and together they must cover everything.\n\nThe examples are the sphere projected from its two poles, where changing charts means dividing by the squared length; the circle covered by two angles; products, which give the cylinder and the torus; the submanifolds of chapter 3, each small piece of which is a graph; and projective space, whose points are the lines through the origin.\n\nTwo examples are not in the book: the states of a gas, whose midpoint depends on the variables chosen, and the line with itself and its cube as coordinates, which break the rule when put in one atlas. All numbers on the sphere are fractions that can be checked by hand. The verification for projective space is an exercise in the book and is not solved here.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "charts",
+      "atlas",
+      "stereographic projection",
+      "projective space",
+      "real analysis",
+      "university mathematics",
+      "differentiable manifolds"
+    ],
+    "language": "en"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e103_zh-TW.mp4",
+    "title": "《高等微積分》第 103 集｜Fourier 變換｜Loomis & Sternberg 第 8 章 §14（上）",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 8 章第 14 節的前半（書頁 355 下半到 360 上半），主題是 Fourier 變換。書上把這一節整個寫成一串習題，本集只講定義、結果和它們的意思，不提供解答。\n\n先選定一批夠好的函數：無限次可微，而且連同各階導數都比任何多項式的倒數降得更快。在這批函數上，變換把微分變成乘法，把平移變成轉角度，把鐘形曲線變回鐘形曲線。\n\n接著是反演公式：把每個頻率按份量加回去，就得到原來的函數。畫面上只加到某個頻率為止，看它怎麼慢慢成形，也看常數從哪裡來。最後是摺積變成乘法，以及平方積分不變的 Plancherel 公式。\n\n畫面上的函數都是自己取的，每張表都是直接照定義做數值積分，兩邊分開計算再比較。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "傅立葉變換",
+      "摺積",
+      "反演公式",
+      "Plancherel",
+      "數學分析",
+      "大學數學",
+      "測度論",
+      "積分"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e103_en.mp4",
+    "title": "Advanced Calculus, Episode 103 | The Fourier Transform | Ch. 8, §14 (part 1)",
+    "description": "This episode covers the first half of section 14 of chapter 8 of Loomis and Sternberg's Advanced Calculus, pages 355 to 360, on the Fourier transform. The book writes the whole section as a chain of exercises; here we explain the definitions, the results and what they mean, and give no solutions.\n\nWe first fix a class of good functions: smooth, and falling faster, with all their derivatives, than the inverse of any polynomial. On this class the transform turns differentiation into multiplication, translation into a change of angle, and a bell curve into a bell curve.\n\nThen comes the inversion formula: add up all the frequencies in the right amounts and the function returns. On screen the sum stops at a chosen frequency, so one can watch the function take shape and see where the constant comes from. Convolution becomes multiplication, and Plancherel's formula says the square integral is kept.\n\nThe functions on screen are our own. Every table integrates straight from the definition, with the two sides computed separately and then compared.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "Fourier transform",
+      "convolution",
+      "inversion formula",
+      "Plancherel",
+      "real analysis",
+      "university mathematics",
+      "measure theory",
+      "integration"
+    ],
+    "language": "en"
+  }
+]

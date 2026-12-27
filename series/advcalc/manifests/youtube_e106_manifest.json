@@ -1,0 +1,39 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e106_zh-TW.mp4",
+    "title": "《高等微積分》第 106 集｜流形上的函數與收斂｜Loomis & Sternberg 第 9 章 §2",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 9 章第 2 節（書頁 367 下半到 369 上半），在一個有圖冊的集合上談函數與收斂。\n\n函數透過座標卡變成普通的函數，叫作局部表達式。以球面的高度為例，兩張卡給出兩條公式，但它們不是互不相干：換過座標之後，值一定相同。反過來，每張卡各給一條公式，只要彼此相容，就恰好黏成一個函數。這個「一個東西、兩種看法」的模式，後面會一再出現。\n\n可微幾次、會不會收斂、是不是開集，都可以在卡上判斷，而且跟挑哪一張卡無關。但是有一件事不行：說一列點彼此越來越近。同一列走向北極的點，在一張卡上擠在一起，在另一張卡上卻越跑越遠。\n\n黏不起來的公式、在赤道上只能微分一次的函數，以及用對數當座標的開區間，都是自己加的例子。節末的習題不提供解答。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "局部表達式",
+      "相容條件",
+      "收斂",
+      "開集",
+      "數學分析",
+      "大學數學",
+      "微分流形"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e106_en.mp4",
+    "title": "Advanced Calculus, Episode 106 | Functions and Convergence | Ch. 9, §2",
+    "description": "This episode covers section 2 of chapter 9 of Loomis and Sternberg's Advanced Calculus, pages 367 to 369: functions and convergence on a set with an atlas.\n\nThrough a chart a function becomes an ordinary function, its local expression. For height on the sphere two charts give two formulas, but they are not independent: after changing the coordinate the values agree. Conversely, a formula in every chart, as long as the formulas are compatible, glues to exactly one function. This pattern, one object seen in two ways, will return throughout the chapter.\n\nHow often a function can be differentiated, whether points converge, and whether a set is open can all be read in charts, and the answer does not depend on the chart. One thing cannot be said, namely that points get close to each other. The same points running to the north pole crowd together in one chart and run apart in the other.\n\nThe formulas that fail to glue, the function that can be differentiated only once across the equator, and the open interval with a logarithm as coordinate are examples of our own. The exercises are not solved here.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "local expression",
+      "compatibility",
+      "convergence",
+      "open sets",
+      "real analysis",
+      "university mathematics",
+      "differentiable manifolds"
+    ],
+    "language": "en"
+  }
+]

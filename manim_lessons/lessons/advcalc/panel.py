@@ -219,3 +219,22 @@ class PanelArt(PavingArt):
   """A paved function of one variable: one level stroke per cell."""
   return VGroup(*[Line(at(a, v), at(b, v), color=color, stroke_width=sw)
                   for a, b, v in cells])
+
+ def _page(self, fig, side, cap, foot, head=None, grid=None, rows=None, xs=None, w=1.5):
+  """One beat from E103 on: figure, side column, table (or list), caption, footer.
+
+  Row spacing follows from the number of rows, so the last one always clears
+  the caption. `grid` is (column heads, [(cells, colour)]); `rows` is a list."""
+  g = VGroup(*fig, self._side(side, y0=0.62 if len(side) > 3 else 0.50, dy=0.36 if len(side) > 3 else 0.40))
+  top = 0.95
+  if head:
+   g.add(self._sym(0.98, head, ACCENT_A, FS_TAG - 2, x=PANEL_X, w=PANEL_W - 0.3))
+   top = 0.68
+  if grid:
+   n = len(grid[1])
+   xs = xs or {2: (2.10, 4.80), 3: (1.70, 3.35, 5.10), 4: (1.45, 2.80, 4.20, 5.55)}[len(grid[0])]
+   g.add(self._grid(grid[0], grid[1], xs, y0=top, dy=min(0.40, (top + 0.50) / n), w=w))
+  if rows:
+   n = len(rows)
+   g.add(self._table(rows, y0=top - 0.05, dy=min(0.42, (top + 0.50) / max(n - 1, 1))))
+  return g.add(self._cap(*cap), self._foot(*foot))
