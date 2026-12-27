@@ -1,0 +1,39 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e117_zh-TW.mp4",
+    "title": "《高等微積分》第 117 集｜長度與最短的曲線｜Loomis & Sternberg 第 9 章 §9",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 9 章第 9 節的後半（書頁 400 下到 402），第 9 章到這裡結束。\n\n有了 Riemann 度量，曲線的切向量就有大小，對時間積分就是長度，(9.11)。換一個時鐘去走，長度不變，(9.12)；有有限個轉角也沒有關係。\n\n接著用極座標證明平面上直線段最短：把速度分成往外和轉彎兩份，丟掉轉彎那一份。球面上用同樣的手法，得到最短的路是大圓的弧。\n\n長度三分之四的曲線、四種走法、折線、搖擺的路、緯線和大圓的比較，都是自己取的例子。兩個小補充也是我們加的：路又經過原點時怎麼辦，以及為什麼只看第一次走到那個緯度。402 頁的習題沒有解。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "微分流形",
+      "曲線長度",
+      "最短路線",
+      "大圓",
+      "測地線"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e117_en.mp4",
+    "title": "Advanced Calculus, Episode 117 | Length and Shortest Curves | Ch. 9, §9",
+    "description": "This episode covers the second half of section 9 of chapter 9 of Loomis and Sternberg's Advanced Calculus, pages 400 to 402, and completes chapter 9.\n\nWith a Riemann metric the tangent vector of a curve has a size, and its integral over time is the length, (9.11). Another parametrisation gives the same length, (9.12), and finitely many corners do no harm.\n\nPolar coordinates then prove that the straight segment is shortest in the plane: split the velocity into an outward part and a turning part, and drop the turning. The same trick on the sphere shows that shortest paths are arcs of great circles.\n\nThe curve of length four thirds, the four ways of walking it, the broken line, the swinging paths and the comparison with circles of latitude are our own examples. So are two remarks: what to do when a path returns to the origin, and why one looks only until the latitude is first reached. The exercise on page 402 is not solved.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "differentiable manifolds",
+      "arc length",
+      "shortest path",
+      "great circle",
+      "geodesic"
+    ],
+    "language": "en"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e115_zh-TW.mp4",
+    "title": "《高等微積分》第 115 集｜用座標計算｜Loomis & Sternberg 第 9 章 §8",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 9 章第 8 節（書頁 393 中到 396），把前面幾節的東西寫成可以直接計算的式子。\n\n座標本身是函數，(8.1)。每張卡給出一組向量場，任何場都是它們的組合，也因此可以看成微分算子，(8.3) 到 (8.6)。座標的微分是對偶的一組形式，(8.7) 到 (8.11)。換卡只要代入，(8.12) 自動給出上一集的規則。映射、拉回和切映射也都有座標的寫法，(8.13) 到 (8.15)。\n\n全集固定用兩張卡：普通的座標，以及把拋物線拉直的那一張。這張卡、空間裡的曲面，以及所有數字，都是自己取的例子。習題 8.1 到 8.7 沒有解。\n\n書上 (8.11) 和 (8.11′) 各有一個指標印錯，畫面上有說明。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "微分流形",
+      "座標",
+      "向量場",
+      "微分形式",
+      "Jacobi 矩陣"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e115_en.mp4",
+    "title": "Advanced Calculus, Episode 115 | Computing with Coordinates | Ch. 9, §8",
+    "description": "This episode covers section 8 of chapter 9 of Loomis and Sternberg's Advanced Calculus, pages 393 to 396, and turns the previous sections into formulas one can compute with.\n\nCoordinates are functions, (8.1). A chart gives a family of vector fields; every field is a combination of them and so acts as a differential operator, (8.3) to (8.6). The differentials of the coordinates are the dual family of forms, (8.7) to (8.11). Changing charts is substitution, and (8.12) reproduces the rule from last time. Maps, pullbacks and tangent maps get their coordinate form in (8.13) to (8.15).\n\nTwo charts are used throughout: the ordinary coordinates, and one that straightens parabolas. That chart, the surface in space and all the numbers are our own examples. Exercises 8.1 to 8.7 are not solved.\n\nOne index in each of (8.11) and (8.11′) is misprinted in the book, which the video points out.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "differentiable manifolds",
+      "coordinates",
+      "vector field",
+      "differential form",
+      "Jacobian matrix"
+    ],
+    "language": "en"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e116_zh-TW.mp4",
+    "title": "《高等微積分》第 116 集｜Riemann 度量｜Loomis & Sternberg 第 9 章 §9",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 9 章第 9 節的前半（書頁 397 下到 400），替切空間加上長度和夾角。\n\nRiemann 度量在每一點給切空間一個正定的內積，在座標卡上就是一組對稱的係數，(9.1) 到 (9.3)。換卡還是代入，(9.5)；反過來，正定而且換卡時對得上的係數，就定義出一個度量。映射可以把度量拉回來，(9.6)，但只有浸入才保證結果還是度量。\n\n最後是書上的三個例子：平面的極座標 (9.7)、空間的極座標 (9.9)，以及單位球面從空間得到的度量 (9.10)。\n\n會變扁的單位圓、尖點曲線、四張測試用的表、空間裡的曲面，以及所有數字，都是自己取的例子。書上 399 頁推導的最後一行，有一個指標 i 印成 j，畫面上有說明。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "微分流形",
+      "Riemann 度量",
+      "極座標",
+      "浸入",
+      "球面"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e116_en.mp4",
+    "title": "Advanced Calculus, Episode 116 | Riemann Metrics | Ch. 9, §9",
+    "description": "This episode covers the first half of section 9 of chapter 9 of Loomis and Sternberg's Advanced Calculus, pages 397 to 400, and gives tangent spaces lengths and angles.\n\nA Riemann metric puts a positive definite scalar product on each tangent space; in a chart it is a symmetric family of coefficients, (9.1) to (9.3). Changing charts is again substitution, (9.5), and conversely coefficients that are positive definite and agree between charts define a metric. A map pulls a metric back, (9.6), but only for an immersion is the result sure to be a metric.\n\nThe episode ends with the three examples in the book: polar coordinates in the plane (9.7) and in space (9.9), and the metric the unit sphere receives from space (9.10).\n\nThe flattening unit circles, the cusp, the four test tables, the surface in space and all the numbers are our own. In the last line of the derivation on page 399 one index i is printed as j, which the video points out.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "differentiable manifolds",
+      "Riemann metric",
+      "polar coordinates",
+      "immersion",
+      "sphere"
+    ],
+    "language": "en"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e118_zh-TW.mp4",
+    "title": "《高等微積分》第 118 集｜緊緻性｜Loomis & Sternberg 第 10 章 §1",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 10 章的開頭和第 1 節（書頁 403 到 405 中），為流形上的積分做準備。\n\n這一章的流形都要滿足兩個條件：有限維，而且可數張座標卡就能蓋滿。接著介紹緊緻性：任何開覆蓋都能挑出有限個，也可以改用閉集來說。有限個緊緻集的聯集、緊緻集的連續像，都還是緊緻，所以整個球面是緊緻的。\n\n開集不緊緻，但可以用可數個緊緻集填滿。由此得到命題 1.1：流形是可數個緊緻集的聯集；以及命題 1.2：流形的任何開覆蓋都挑得出可數個來蓋滿。\n\n所有的測試集合、映射、區間和圓盤的例子，都是自己取的。書上 404 頁說球面的兩張卡在 8.1 節，其實在 9.1 節，畫面上有說明。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "微分流形",
+      "緊緻性",
+      "開覆蓋",
+      "流形",
+      "球面"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e118_en.mp4",
+    "title": "Advanced Calculus, Episode 118 | Compactness | Ch. 10, §1",
+    "description": "This episode covers the opening and section 1 of chapter 10 of Loomis and Sternberg's Advanced Calculus, pages 403 to 405, and prepares for integration on manifolds.\n\nManifolds in this chapter satisfy two conditions: finite dimension, and an atlas of countably many charts. Then comes compactness: from any open cover finitely many sets can be chosen, a statement that can also be made with closed sets. Finite unions and continuous images of compact sets are compact, and so the whole sphere is compact.\n\nAn open set is not compact, but countably many compact sets fill it. This gives Proposition 1.1, a manifold is a countable union of compact sets, and Proposition 1.2, any open cover of a manifold contains a countable one.\n\nAll the test sets, maps, intervals and discs are our own examples. Page 404 of the book cites section 8.1 for the two charts of the sphere; they are in section 9.1, which the video points out.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "differentiable manifolds",
+      "compactness",
+      "open cover",
+      "manifold",
+      "sphere"
+    ],
+    "language": "en"
+  }
+]

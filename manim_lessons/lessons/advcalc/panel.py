@@ -132,6 +132,9 @@ def markup(s, fs):
  end = "</small></small></span>"
  s = re.sub(r" *₍ *(.*?) *₎", lambda m: low + m.group(1).replace(" ", "") + end,
             html.escape(s, quote=False))
+ # beside a raised i the ready-made ʲ ᵏ ˡ look a size too small
+ if "ᶦ" in s:
+  s = re.sub(r" *([ʲᵏˡ])", lambda m: high + "jkl"["ʲᵏˡ".index(m.group(1))] + end, s)
  return re.sub(r" *ᶦ", high + "i" + end, s)
 
 
