@@ -14,7 +14,7 @@ import re
 from fractions import Fraction as Q
 
 from manim import DOWN, LEFT, UP, Line, MarkupText, Text, VGroup
-from manim_lessons.lib.design_tokens import ACCENT_A, DIM, FS_H2, INK
+from manim_lessons.lib.design_tokens import ACCENT_A, ACCENT_B, DIM, FS_H2, INK
 from manim_lessons.lessons.advcalc.paving import PavingArt
 
 FS_TAG = 17
@@ -135,6 +135,21 @@ def markup(s, fs):
  return re.sub(r" *ᶦ", high + "i" + end, s)
 
 
+def frac(v):
+ """A Fraction as the tables write it: − 3 / 4."""
+ v = Q(v)
+ return ("− " if v < 0 else "") + str(abs(v.numerator)) + (f" / {v.denominator}" if v.denominator > 1 else "")
+
+
+def vec(p):
+ return "( " + " , ".join(frac(c).replace(" ", "") for c in p) + " )"
+
+
+def tab(rows, last=False):
+ """Rows for `_page(grid=...)`: teal, with the last one gold on request."""
+ return [(r, ACCENT_A if last and k == len(rows) - 1 else ACCENT_B) for k, r in enumerate(rows)]
+
+
 class PanelArt(PavingArt):
  """The rows around the figure, and a few ways of drawing in it."""
 
@@ -219,6 +234,29 @@ class PanelArt(PavingArt):
   """A paved function of one variable: one level stroke per cell."""
   return VGroup(*[Line(at(a, v), at(b, v), color=color, stroke_width=sw)
                   for a, b, v in cells])
+
+ def _sbox(self, x, y, s, col, w=0.8, h=0.44, size=16):
+  """A box whose label goes through `_sym`, so ₍ ... ₎ becomes a subscript."""
+  a, b = w / 2, h / 2
+  return VGroup(self._curve([[x - a, y - b, 0], [x + a, y - b, 0], [x + a, y + b, 0], [x - a, y + b, 0], [x - a, y - b, 0]], col, sw=2.4),
+                self._sym(y, s, col, size, x=x, w=w - 0.12))
+
+ def _arrow(self, a, b, col, sw=2.2, g=0.11):
+  """An arrow between two screen points: shaft and an open head."""
+  d = math.hypot(b[0] - a[0], b[1] - a[1])
+  u, v = (b[0] - a[0]) / d, (b[1] - a[1]) / d
+  return [self._curve([[a[0], a[1], 0], [b[0], b[1], 0]], col, sw=sw),
+          self._curve([[b[0] - g * (u + 0.6 * v), b[1] - g * (v - 0.6 * u), 0], [b[0], b[1], 0],
+                       [b[0] - g * (u - 0.6 * v), b[1] - g * (v + 0.6 * u), 0]], col, sw=sw)]
+
+ def _vec(self, win, p, v, col, sw=2.4, g=0.11):
+  """The vector v drawn as an arrow starting at p, in window coordinates."""
+  return self._arrow(self._pt(win, *p), self._pt(win, p[0] + v[0], p[1] + v[1]), col, sw, g)
+
+ def _arc(self, win, a, b, col, sw=2.4, r=1.0, c=(0, 0), n=80):
+  """The arc of a circle from angle a to angle b."""
+  return self._path(win, [(c[0] + r * math.cos(a + (b - a) * k / n), c[1] + r * math.sin(a + (b - a) * k / n))
+                          for k in range(n + 1)], col, sw)
 
  def _page(self, fig, side, cap, foot, head=None, grid=None, rows=None, xs=None, w=1.5):
   """One beat from E103 on: figure, side column, table (or list), caption, footer.

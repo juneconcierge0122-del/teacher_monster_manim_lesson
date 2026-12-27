@@ -1,0 +1,39 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e110_zh-TW.mp4",
+    "title": "《高等微積分》第 110 集｜單參數群與向量場｜Loomis & Sternberg 第 9 章 §5",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 9 章第 5 節的前半（書頁 376 中到 380 中），讓流形上的點動起來。\n\n單參數群是一種運動：時間零不動，先走一段再走一段，等於把時間相加。書上的四個例子都在這裡：平移、矩陣的指數、圓的旋轉，以及在環面上繞。環面上兩個速度的比是分數，軌跡會接上；是無理數，就永遠回不到起點。\n\n固定一點讓時間走，曲線在時間零的切向量，合起來就是一個向量場，叫作無窮小生成元。向量場換座標卡的規則是 (5.2)，在一張卡上光滑，不代表整個流形上都光滑。\n\n書上圖 9.11 和圖 9.12 畫的是轉置矩陣的運動，影片照印出來的矩陣計算。時間平方的反例、圓上的向量場和相加的例子，都是自己加的。哪些向量場來自單參數群，留到下一集。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "微分流形",
+      "單參數群",
+      "向量場",
+      "無窮小生成元",
+      "矩陣指數"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e110_en.mp4",
+    "title": "Advanced Calculus, Episode 110 | One-Parameter Groups | Ch. 9, §5",
+    "description": "This episode covers the first half of section 5 of chapter 9 of Loomis and Sternberg's Advanced Calculus, pages 376 to 380: points of a manifold begin to move.\n\nA one-parameter group is a motion in which nothing moves at time zero and one stretch of time after another equals their sum. All four examples of the book are here: translation, the exponential of a matrix, turning a circle, and winding round a torus. On the torus the path closes up if the ratio of the speeds is a fraction, and never returns if it is irrational.\n\nFix a point and let time run: the tangent vectors at time zero form a vector field, the infinitesimal generator. Its rule for changing charts is (5.2), and being smooth in one chart does not make it smooth everywhere.\n\nFigures 9.11 and 9.12 of the book show the motion of the transposed matrices; the video follows the matrices as printed. The motion by time squared, the fields on the circle and the sum of two fields are our own examples. Which fields come from a one-parameter group is left for the next episode.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "differentiable manifolds",
+      "one-parameter group",
+      "vector field",
+      "infinitesimal generator",
+      "matrix exponential"
+    ],
+    "language": "en"
+  }
+]
