@@ -1,0 +1,39 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e119_zh-TW.mp4",
+    "title": "《高等微積分》第 119 集｜單位分割｜Loomis & Sternberg 第 10 章 §2",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 10 章第 2 節（書頁 405 中到 407），準備在流形上積分要用的主要工具。\n\n單位分割是一組光滑函數：不是負的，支集緊緻，每一點附近只有有限個不為零，而且加起來處處是 1（定義 2.1）。緊緻集只碰到其中有限個（命題 2.1）。定理 2.1 說，任何開覆蓋都有配合它的單位分割。\n\n證明從一個在 0 的左邊完全是零、卻處處光滑的函數開始，做出方塊上的小山 (2.2)，再用可數個方塊蓋滿流形，削掉重複的部分，最後除以總和。\n\n用整數切開直線、四組反例、圓環、直線的覆蓋，以及所有數字，都是自己取的例子。最後一拍的圖，是照書上的證明一步步算出來的。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "微分流形",
+      "單位分割",
+      "支集",
+      "開覆蓋",
+      "光滑函數"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e119_en.mp4",
+    "title": "Advanced Calculus, Episode 119 | Partitions of Unity | Ch. 10, §2",
+    "description": "This episode covers section 2 of chapter 10 of Loomis and Sternberg's Advanced Calculus, pages 405 to 407, and prepares the main tool for integration on manifolds.\n\nA partition of unity is a family of smooth functions that are never negative, have compact support, are locally finite, and add up to 1 everywhere (Definition 2.1). A compact set meets only finitely many of the supports (Proposition 2.1). Theorem 2.1 says that every open cover has a partition of unity subordinate to it.\n\nThe proof starts from a function that is exactly zero to the left of 0 and yet smooth everywhere. It gives hills over boxes, (2.2); countably many boxes cover the manifold; the overlaps are trimmed; and finally one divides by the sum.\n\nThe partition of the line by integers, the four families that fail, the ring, the cover of the line and all the numbers are our own examples. The last picture is computed by following the proof in the book step by step.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "differentiable manifolds",
+      "partition of unity",
+      "support",
+      "open cover",
+      "bump function"
+    ],
+    "language": "en"
+  }
+]
