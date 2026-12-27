@@ -1,0 +1,39 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e111_zh-TW.mp4",
+    "title": "《高等微積分》第 111 集｜流與積分曲線｜Loomis & Sternberg 第 9 章 §5",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 9 章第 5 節的後半（書頁 380 中到 384 中），回答上一集的問題：光滑的向量場不一定來自單參數群。\n\n把平面挖掉一塊，等速往右走的點會碰到缺口；就算不挖，讓高度的速度等於負的高度平方，點也會在有限時間內跑到無窮遠。所以書上改用流：只要求在一個包含時間零的開集上有定義（定義 5.1）。\n\n命題 5.1 說每個光滑的向量場都有一個流。證明先在座標卡上解微分方程，再用引理 5.1 的唯一性，把一段一段的積分曲線接起來。引理需要兩個條件：場是光滑的，而且不同的點可以分開。\n\n開區間、逐次逼近、不光滑的場、兩個原點的直線，以及所有數字，都是自己取的例子。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "微分流形",
+      "流",
+      "積分曲線",
+      "向量場",
+      "微分方程"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e111_en.mp4",
+    "title": "Advanced Calculus, Episode 111 | Flows and Integral Curves | Ch. 9, §5",
+    "description": "This episode covers the second half of section 5 of chapter 9 of Loomis and Sternberg's Advanced Calculus, pages 380 to 384. It answers the question left open last time: a smooth vector field need not come from a one-parameter group.\n\nRemove a piece of the plane and points moving right run into the gap. Even on the whole plane, if the height changes at minus its own square, a point reaches infinity in finite time. So the book turns to flows, defined only on an open set containing time zero (Definition 5.1).\n\nProposition 5.1 says that every smooth vector field has a flow. The proof solves a differential equation in a chart and then joins integral curves piece by piece, using the uniqueness in Lemma 5.1. The lemma needs two things: a smooth field, and points that can be separated.\n\nThe open interval, the successive approximations, the field that is not smooth, the line with two origins and all the numbers are our own examples.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "differentiable manifolds",
+      "flow",
+      "integral curve",
+      "vector field",
+      "differential equation"
+    ],
+    "language": "en"
+  }
+]
