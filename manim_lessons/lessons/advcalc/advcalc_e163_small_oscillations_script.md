@@ -7,8 +7,8 @@ Chapter 13: Small Oscillations
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e163_small_oscillations.py`（`AdvCalcE163ZH` / `AdvCalcE163EN`），共用 `panel.py`、`space.py`、`mech.py`
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[163]` / `FORMULAS_ADVCALC[163]`）
 - 配音：`manim_lessons/samples/audio_e163/`（zh-TW `-4%`、en `-4%`）
-- 片長：@DUR163@
-- YouTube（私人）：@URL163@
+- 片長：中文 2:54、英文 2:07
+- YouTube（私人）：中文 https://youtu.be/VeYl09cgE8w ・ 英文 https://youtu.be/RCbba8tl1fI
 
 ## 這一集在做什麼
 

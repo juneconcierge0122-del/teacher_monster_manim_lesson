@@ -7,8 +7,8 @@ Chapter 13: Canonical Transformations
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e164_canonical_transformations.py`（`AdvCalcE164ZH` / `AdvCalcE164EN`），共用 `panel.py`、`space.py`、`mech.py`
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[164]` / `FORMULAS_ADVCALC[164]`）
 - 配音：`manim_lessons/samples/audio_e164/`（zh-TW `-4%`、en `-4%`）
-- 片長：@DUR164@
-- YouTube（私人）：@URL164@
+- 片長：中文 2:54、英文 2:05
+- YouTube（私人）：中文 https://youtu.be/g0eckND9JuY ・ 英文 https://youtu.be/Vtxndw09nnQ
 
 ## 這一集在做什麼
 

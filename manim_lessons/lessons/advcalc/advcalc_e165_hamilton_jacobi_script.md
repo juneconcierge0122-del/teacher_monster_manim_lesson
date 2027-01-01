@@ -7,8 +7,8 @@ Chapter 13: The Hamilton–Jacobi Equation
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e165_hamilton_jacobi.py`（`AdvCalcE165ZH` / `AdvCalcE165EN`），共用 `panel.py`、`space.py`、`mech.py`
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[165]` / `FORMULAS_ADVCALC[165]`）
 - 配音：`manim_lessons/samples/audio_e165/`（zh-TW `-4%`、en `-4%`）
-- 片長：@DUR165@
-- YouTube（私人）：@URL165@
+- 片長：中文 2:59、英文 2:10
+- YouTube（私人）：中文 https://youtu.be/aO6B2tP_KyI ・ 英文 https://youtu.be/fcg7KpGgjyk
 
 ## 這一集在做什麼
 

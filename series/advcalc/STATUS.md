@@ -1,10 +1,13 @@
 # advcalc —《Advanced Calculus》(Loomis & Sternberg)
 
-**狀態：E00–E162 已上傳（私人）。第 12 章完成；第 13 章做到 §12（書頁 509–550）。
-下一集 E163 接第 13 章 §13–§14 小振動。第 12 章 13 節、13 集，E137–E149，細目表在 OUTLINE。第 11 章 6 節加兩個附錄、10 集，E127–E136，細目表在 OUTLINE。第 10 章共 7 節、9 集，E118–E126，細目表在 OUTLINE。**
+**狀態：全書完成。E00–E165 已上傳（私人），共 166 集、332 支影片，內文到書頁 567。
+第 13 章 15 節、16 集，E150–E165，細目表在 OUTLINE。第 12 章 13 節、13 集，E137–E149，細目表在 OUTLINE。第 11 章 6 節加兩個附錄、10 集，E127–E136，細目表在 OUTLINE。第 10 章共 7 節、9 集，E118–E126，細目表在 OUTLINE。**
 **E91–E94 上傳時描述裡的頁碼寫錯了**（寫 321–326、326–331、331–335、335–339，
 應為 321–324、324–328、328–331、331–333；OUTLINE 那張表是對的，是抄進 manifest 時錯的）。
 本機的 manifest、腳本 md 與本檔都已改正，**YouTube 上那八支要在 Studio 手動改**，token 沒有編輯權限。
+**E163–E165 這一輪（全書最後一輪）：**
+- 書上的問題，畫面上有說明：(13.2) 少 1/2；(13.4) 頻率應為 √λ；555 頁 dt² 應為 dx²、α 少根號；(15.4)、(15.5)；564 頁積分下限；565 頁 arccos；566–567 頁 β 應為 B − A、1 − η²、2m。
+
 **E159–E162 這一輪：**
 - 新增 `lessons/advcalc/rigid.py`：旋轉矩陣、剛體與陀螺的運動方程式、Euler 角。
 - 書上的問題，畫面上有說明：(11.2)、(11.5) 的 𝒜 項正負號相反；(12.4) 的位能項；549 頁 cos θ 應為 cos φ；550 頁能量少平方、少 C₂。
@@ -377,6 +380,9 @@ E22 從「零化子」起（83–86）。自然性那張交換圖雖然講的是
 | E160 | Euler 方程式 | 13.11（541–544） | 2:53 ／ 2:04 | https://youtu.be/iAjKi6gUHMo | https://youtu.be/in9kVKv_sJ8 |
 | E161 | 剛體運動 | 13.12 前半（544–547） | 2:58 ／ 2:08 | https://youtu.be/q43Lg39eP_s | https://youtu.be/v1_-_lHDQGI |
 | E162 | 陀螺 | 13.12 後半（547–550） | 2:54 ／ 2:05 | https://youtu.be/Df-pEH_ti2w | https://youtu.be/_ciLGM9S9i0 |
+| E163 | 小振動 | 13.13–13.14（551–558） | 2:54 ／ 2:07 | https://youtu.be/VeYl09cgE8w | https://youtu.be/RCbba8tl1fI |
+| E164 | 正則變換 | 13.15 前半（558–562） | 2:54 ／ 2:05 | https://youtu.be/g0eckND9JuY | https://youtu.be/Vtxndw09nnQ |
+| E165 | Hamilton–Jacobi 方程式 | 13.15 後半（562–567） | 2:59 ／ 2:10 | https://youtu.be/aO6B2tP_KyI | https://youtu.be/fcg7KpGgjyk |
 
 **E16 起的描述結尾都帶了 PLAYBOOK 第 8 節那段免責聲明**（E00–E15 是在此之前上傳的，沒有那段，
 而 YouTube token 只有上傳權限、改不了已上傳影片的描述，要補只能在 YouTube Studio 手動編輯）。

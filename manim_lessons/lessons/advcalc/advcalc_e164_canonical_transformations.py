@@ -103,7 +103,7 @@ class AdvCalcE164Base(SpaceArt, CanonicalBase):
   u = 0.15; f = []; left = FIG[0] - 1.56
   for n in range(1, 6):
    x, y = left + n * u / 2, FIG[1]; left += n * u + 0.22; c = ACCENT_A if n % 2 == 0 else DIM
-   f += [self._dot((x + (i - (n - 1) / 2) * u, y + (j - (n - 1) / 2) * u, 0.0), c, 0.022 if i == j else 0.05) for i in range(n) for j in range(n)]
+   f += [self._dot((x + (i - (n - 1) / 2) * u, y - (j - (n - 1) / 2) * u, 0.0), c, 0.022 if i == j else 0.05) for i in range(n) for j in range(n)]
   return self._page(f, [("2 , 4", ACCENT_A), ("1 , 3 , 5", DIM)],
    ("奇數維都是零", "zero in odd dimensions"),
    ("在每一點，Ω 是一個反對稱的矩陣。轉置會讓它變號，所以在奇數維，行列式一定等於自己的負數，也就是零",
@@ -191,7 +191,7 @@ class AdvCalcE164Base(SpaceArt, CanonicalBase):
    grid=(("t", "det", "∫ ₍ S ₎ Ω"), tab(R8)), xs=(1.50, 3.35, 5.20), w=1.2)
 
  def _b9(self):
-  w = self._win([((-1.1, -0.35), (1.1, 1.1))], FIG[0], FIG[1], 2.6, 1.75); f = [self._path(w, [(math.cos(PI * k / 40), math.sin(PI * k / 40)) for k in range(-4, 45)], DIM, 1.3), self._path(w, [(0.0, 1.0)] + SL, ACCENT_A, 2.8), self._dot(self._pt(w, 0, 1), WARN, 0.07), self._dot(self._pt(w, 0, 0), DIM, 0.04)]
+  w = self._win([((-1.1, -0.35), (1.1, 1.1))], FIG[0], FIG[1], 2.6, 1.75); f = [self._path(w, [(math.cos(PI * k / 40), math.sin(PI * k / 40)) for k in range(-4, 45)], DIM, 1.3), self._path(w, [(0.0, 1.0)] + SL[79::80], ACCENT_A, 2.8), self._dot(self._pt(w, 0, 1), WARN, 0.07), self._dot(self._pt(w, 0, 0), DIM, 0.04)]
   return self._page(f, [("t = 0", WARN), ("φ * X", ACCENT_A)],
    ("最後兩欄很接近", "the last two are close"),
    ("如果 H = H₀ + H₁，而且 H₀ 會解，就用 H₀ 的運動當座標。剩下的只有 H₁，如果它很小，點就動得很慢",
