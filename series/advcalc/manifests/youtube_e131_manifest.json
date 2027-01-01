@@ -1,0 +1,37 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e131_zh-TW.mp4",
+    "title": "《高等微積分》第 131 集｜同倫與閉形式｜Loomis & Sternberg 第 11 章 §5",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 11 章第 5 節（書頁 449 到 451），用 Stokes 定理回答：什麼時候沿曲線的積分跟走哪條路無關。\n\n定理 5.1 把 Stokes 定理推廣到映射的像，(5.1)。微分是零的一次形式，沿著同倫的曲線積分不變，命題 5.1、(5.2)；在連通又單連通的流形上，它一定是某個函數的微分，命題 5.2。有洞的時候就不一定，平面挖掉原點的角度形式是標準的例子。最後簡單介紹更高次的情形和上同調群。\n\n所有曲面、曲線、形式和數字都是自己取的例子。二次形式的那條公式是自己補的，書上只說可以證明；上同調維數的表是標準結果，沒有證明。\n\n書上 (5.2) 的曲線編號、直線同倫的 s 與 1 − s、還有一個多餘的上標，畫面上都有說明。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "同倫",
+      "單連通",
+      "Stokes 定理",
+      "閉形式"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e131_en.mp4",
+    "title": "Advanced Calculus, Episode 131 | Homotopy and Closed Forms | Ch. 11, §5",
+    "description": "This episode covers section 5 of chapter 11 of Loomis and Sternberg's Advanced Calculus, pages 449 to 451. It uses Stokes' theorem to answer when a line integral is independent of the path.\n\nTheorem 5.1 extends Stokes' theorem to images of maps, (5.1). The integral of a 1-form with zero differential does not change under homotopy, Proposition 5.1 and (5.2). On a connected and simply connected manifold such a form is the differential of a function, Proposition 5.2. With a hole this can fail, as the angle form on the punctured plane shows. The end touches on higher degrees and cohomology groups.\n\nAll surfaces, curves, forms and numbers are our own examples. The formula for 2-forms is ours; the book only says that the statement can be proved. The table of cohomology dimensions lists standard results without proof.\n\nThe video points out the numbering of the curves in (5.2), the swapped s and 1 − s in the straight-line homotopy, and a stray index.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "homotopy",
+      "simply connected",
+      "closed forms",
+      "exact forms"
+    ],
+    "language": "en"
+  }
+]

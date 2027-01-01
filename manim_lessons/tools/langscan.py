@@ -39,6 +39,12 @@ WHITELIST = {
     # div = divergence, an operator name the book itself prints as div, the same
     # in both languages. Added 2027-01-01 for chapter 10, sections 5 to 7.
     "div",
+    # grad and curl = the two other operators of vector analysis, same in both
+    # languages; II = the second fundamental form, the book's own symbol. Added
+    # 2027-01-01 for the two appendices of chapter 11.
+    "grad", "curl", "II",
+    # ij = a pair of indices, as in the connection forms.
+    "ij",
     # cl = closure, written cl(A) in both languages. Added 2026-10-22 for E83,
     # where the overline notation was the alternative and U+203E after a "]"
     # renders as a stray dash beside it instead of a bar over it.

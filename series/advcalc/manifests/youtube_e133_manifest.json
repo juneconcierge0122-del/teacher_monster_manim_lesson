@@ -1,0 +1,37 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e133_zh-TW.mp4",
+    "title": "《高等微積分》第 133 集｜向量分析｜Loomis & Sternberg 第 11 章 附錄 I",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 11 章附錄 I（書頁 457 中到 459 上），把傳統向量分析的名詞翻譯成外微分形式。\n\n在有方向的三維歐氏空間，一次形式和二次形式都能看成向量場。梯度是 d，旋度是 d 再加星算子 (I.1)，散度是前後都用星算子，向量積是外積再加星算子。Stokes 定理於是變成傳統的寫法；旋度與散度的兩條恆等式，都來自 d 做兩次是零。\n\n所有函數、場、曲面和數字都是自己取的例子；「只有三維才有這種巧合」的說明也是自己補的。\n\n書上 458 頁旋度的最後一個分量有一個字母印錯（R 應為 P），畫面上有說明。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "向量分析",
+      "旋度",
+      "梯度",
+      "星算子"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e133_en.mp4",
+    "title": "Advanced Calculus, Episode 133 | Vector Analysis | Ch. 11, App. I",
+    "description": "This episode covers Appendix I of chapter 11 of Loomis and Sternberg's Advanced Calculus, pages 457 to 459: translating classical vector analysis into exterior forms.\n\nIn oriented Euclidean space both 1-forms and 2-forms can be read as vector fields. The gradient is d, the curl is d followed by the star operator, (I.1), the divergence uses the star before and after d, and the vector product is the wedge followed by the star. Stokes' theorem then takes its classical form, and the two identities for curl and divergence both come from d applied twice being zero.\n\nAll functions, fields, surfaces and numbers are our own examples, and so is the remark on why this only happens in dimension three.\n\nOn page 458 one letter in the last component of the curl is wrong (R should be P), as the video points out.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "vector analysis",
+      "curl",
+      "gradient",
+      "Hodge star"
+    ],
+    "language": "en"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e132_zh-TW.mp4",
+    "title": "《高等微積分》第 132 集｜形式的 Lie 導數｜Loomis & Sternberg 第 11 章 §6",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 11 章第 6 節（書頁 452 到 457 中），找出計算外微分形式 Lie 導數的公式。\n\n先整理 Lie 導數的三條規則 (6.1) 到 (6.3)，再介紹導算與反導算：只要知道它們對函數和一次形式做什麼，其他次數就決定了（命題 6.1 到 6.3）。向量場給出一個往下降一次的反導算，就是內乘 (6.9)。命題 6.4 說兩個反導算依兩種順序相加是導算，由此得到主要公式 (6.13)、(6.14)。最高次的情形就是散度，又一次證明第 10 章的命題 5.2。\n\n向量場、流動、所有形式和數字都是自己取的例子；流動是多項式，所以能照定義精確計算，再跟公式比較。\n\n書上 452 頁有兩個指標少了下標，457 頁有一個 Ω 印成 ω，畫面上都有說明。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "Lie 導數",
+      "內乘",
+      "反導算",
+      "向量場"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e132_en.mp4",
+    "title": "Advanced Calculus, Episode 132 | The Lie Derivative of a Form | Ch. 11, §6",
+    "description": "This episode covers section 6 of chapter 11 of Loomis and Sternberg's Advanced Calculus, pages 452 to 457: a formula for the Lie derivative of an exterior form.\n\nAfter the three rules (6.1) to (6.3) come derivations and antiderivations, which are determined by what they do to functions and 1-forms, Propositions 6.1 to 6.3. A vector field gives an antiderivation that lowers the degree, the interior product, (6.9). By Proposition 6.4 two antiderivations applied in both orders add up to a derivation, and this leads to the main formula, (6.13) and (6.14). In top degree it gives the divergence, and a second proof of Proposition 5.2 of chapter 10.\n\nThe vector field, its flow, all forms and numbers are our own examples. The flow is polynomial, so the definition can be computed exactly and compared with the formula.\n\nOn page 452 two indices have lost a subscript, and on page 457 one Ω is printed as ω; both are pointed out in the video.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "Lie derivative",
+      "interior product",
+      "Cartan formula",
+      "antiderivation"
+    ],
+    "language": "en"
+  }
+]

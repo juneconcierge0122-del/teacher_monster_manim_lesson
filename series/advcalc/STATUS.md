@@ -1,10 +1,15 @@
 # advcalc —《Advanced Calculus》(Loomis & Sternberg)
 
-**狀態：E00–E126 已上傳（私人）。第 10 章全部完成（書頁 403–428，E118–E126）。
-下一集 E127 開始第 11 章「外微積分」（書頁 429 起）；細目表還沒寫，動工前先核節標題與頁界。第 10 章共 7 節、9 集，E118–E126，細目表在 OUTLINE。**
+**狀態：E00–E130 已上傳（私人）。第 11 章做到 §4（書頁 429–447，E127–E130）。
+下一集 E131 接第 11 章 §5：Stokes 定理的應用（書頁 449–451）。第 11 章 6 節加兩個附錄、10 集，E127–E136，細目表在 OUTLINE。第 10 章共 7 節、9 集，E118–E126，細目表在 OUTLINE。**
 **E91–E94 上傳時描述裡的頁碼寫錯了**（寫 321–326、326–331、331–335、335–339，
 應為 321–324、324–328、328–331、331–333；OUTLINE 那張表是對的，是抄進 manifest 時錯的）。
 本機的 manifest、腳本 md 與本檔都已改正，**YouTube 上那八支要在 Studio 手動改**，token 沒有編輯權限。
+**E127–E130 這一輪：**
+- 新增 `forms.py`：多項式係數的外微分形式，精確做外積、d、拉回，並直接印成畫面上的字串；第 11 章以後的表格都由它算。
+- 形式的次數書上寫 q，畫面寫 k（沒有上標 q 這個字元）。
+- 書上的問題，畫面上有說明：430 頁結合律下標；431 頁「第 3 節」應為第 6 節；432 頁 (1.10) 最後一格；434 頁少了 det；438 頁 T(S²) 應為對偶空間。
+- 習題 3.1–3.4、4.1–4.6 沒有解。
 **E123–E126 這一輪：**
 - `_ring(cx, cy, r, color)` 吃的是兩個螢幕座標，不是一個點；用 `*self._pt(...)[:2]`。
 - 座標的上標（v²、x²）跟平方會混淆；同一拍裡兩種都有時，改用 x、y 或 a、b。
@@ -304,6 +309,10 @@ E22 從「零化子」起（83–86）。自然性那張交換圖雖然講的是
 | E124 | 散度定理 | 10.6 前半（419 中–421） | 3:14 ／ 2:23 | https://youtu.be/dDG9a22Hzpc | https://youtu.be/HzGY7Um0GFc |
 | E125 | 散度定理的證明 | 10.6 後半（422–424 中） | 3:14 ／ 2:26 | https://youtu.be/zsk92V16OZA | https://youtu.be/UZwg2mbikJY |
 | E126 | 有稜有角的區域 | 10.7（424 中–427） | 3:09 ／ 2:23 | https://youtu.be/Q6O2zqUcilw | https://youtu.be/wqJATdrIqW4 |
+| E127 | 外微分形式 | 11.1（429–433 上） | 3:07 ／ 2:20 | https://youtu.be/Te8G8mi_QtY | https://youtu.be/GIEbfF4TgaU |
+| E128 | 定向與積分 | 11.2（433 中–438 中） | 3:05 ／ 2:15 | https://youtu.be/HmkCv_dKN4I | https://youtu.be/VI8nsTZI9NA |
+| E129 | 算子 d | 11.3（438 中–441） | 3:05 ／ 2:19 | https://youtu.be/QmELtIQSdoM | https://youtu.be/D3C4Uy-CKB4 |
+| E130 | Stokes 定理 | 11.4（442 下–447） | 3:03 ／ 2:12 | https://youtu.be/dA5W9fLrbLQ | https://youtu.be/niafwtsE9uU |
 
 **E16 起的描述結尾都帶了 PLAYBOOK 第 8 節那段免責聲明**（E00–E15 是在此之前上傳的，沒有那段，
 而 YouTube token 只有上傳權限、改不了已上傳影片的描述，要補只能在 YouTube Studio 手動編輯）。

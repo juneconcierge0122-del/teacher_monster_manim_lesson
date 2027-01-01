@@ -190,11 +190,14 @@ class PanelArt(PavingArt):
   return g
 
  def _grid(self, head, rows, xs, y0=0.98, dy=0.27, size=FS_TAG - 2, w=1.30):
-  """A real table: each column centred on its own x, so digits line up."""
-  g = VGroup(*[self._sym(y0, s, DIM, size, x=x, w=w) for s, x in zip(head, xs)])
+  """A real table: each column centred on its own x, so digits line up.
+
+  `w` is one width for all columns, or a tuple with one for each."""
+  ws = w if isinstance(w, tuple) else (w,) * len(xs)
+  g = VGroup(*[self._sym(y0, s, DIM, size, x=x, w=v) for s, x, v in zip(head, xs, ws)])
   for k, (cells, col) in enumerate(rows):
-   g.add(*[self._sym(y0 - (k + 1) * dy, s, col, size, x=x, w=w)
-           for s, x in zip(cells, xs)])
+   g.add(*[self._sym(y0 - (k + 1) * dy, s, col, size, x=x, w=v)
+           for s, x, v in zip(cells, xs, ws)])
   return g
 
  def _cap(self, zh, en):

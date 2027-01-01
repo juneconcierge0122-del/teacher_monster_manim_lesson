@@ -1,0 +1,39 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e128_zh-TW.mp4",
+    "title": "《高等微積分》第 128 集｜定向與積分｜Loomis & Sternberg 第 11 章 §2",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 11 章第 2 節（書頁 433 中到 438 中），說明怎麼選方向，以及怎麼積分外微分形式。\n\n最高次的形式和密度，只差一個絕對值。選好定向以後，兩者就是同一種東西（命題 2.1），形式就能積分（定理 2.1）。次數較低的形式，先拉回到曲線或曲面再積分，(2.8)、(2.9)；函數的微分沿著曲線積分，只看兩個端點，(2.10)。有度量的時候還有體積形式，(2.11)。\n\n所有座標卡、路徑、曲面和數字都是自己取的。Möbius 帶書上只提到結論，影片裡用兩張卡說明為什麼方向配不起來。\n\n書上有兩處小印錯，畫面上都有說明：434 頁的條件少寫了 det；438 頁的切空間應該是對偶空間。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "微分形式",
+      "定向",
+      "曲線積分",
+      "曲面積分",
+      "Möbius 帶"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e128_en.mp4",
+    "title": "Advanced Calculus, Episode 128 | Orientation and Integration | Ch. 11, §2",
+    "description": "This episode covers section 2 of chapter 11 of Loomis and Sternberg's Advanced Calculus, pages 433 to 438: choosing an orientation, and integrating exterior forms.\n\nA form of top degree and a density differ only by an absolute value. Once an orientation is chosen they are the same thing (Proposition 2.1), and forms can be integrated (Theorem 2.1). Forms of lower degree are pulled back to a curve or a surface first, (2.8) and (2.9); the differential of a function depends only on the end points, (2.10). With a metric there is also a volume form, (2.11).\n\nAll charts, paths, surfaces and numbers are our own. The book only mentions the Möbius strip; the video shows with two charts why their orientations cannot be matched.\n\nTwo small slips in the book are pointed out in the video: page 434 omits det in a condition, and page 438 writes the tangent space where the dual space is meant.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "differential forms",
+      "orientation",
+      "line integral",
+      "surface integral",
+      "Möbius strip"
+    ],
+    "language": "en"
+  }
+]

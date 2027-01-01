@@ -1,0 +1,39 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e130_zh-TW.mp4",
+    "title": "《高等微積分》第 130 集｜Stokes 定理｜Loomis & Sternberg 第 11 章 §4",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 11 章第 4 節（書頁 442 下到 447），講這一章的核心：Stokes 定理。\n\n先決定邊界的方向，(4.1)：書上的規定，其實就是把往外的向量放在最前面。定理 4.1 說，形式在邊界上的積分，等於它的微分在裡面的積分；定理 4.2 推廣到有稜有角的區域；有尖點的時候，切掉一點再取極限。一維是微積分基本定理，平面上通常叫 Green 定理；在可定向的流形上，散度定理也是它的推論。\n\n所有形式、區域和數字都是自己取的例子，包括尖點的區域。習題 4.1 到 4.6 沒有解。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "微分形式",
+      "Stokes 定理",
+      "Green 定理",
+      "散度定理",
+      "邊界定向"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e130_en.mp4",
+    "title": "Advanced Calculus, Episode 130 | Stokes' Theorem | Ch. 11, §4",
+    "description": "This episode covers section 4 of chapter 11 of Loomis and Sternberg's Advanced Calculus, pages 442 to 447, the heart of the chapter: Stokes' theorem.\n\nFirst the boundary is oriented, (4.1); the rule in the book amounts to putting the outward vector first. Theorem 4.1 says that the integral of a form over the boundary equals the integral of its differential inside. Theorem 4.2 extends this to domains with edges and corners, and a cusp is handled by cutting off the tip and taking a limit. In dimension one this is the fundamental theorem of calculus, in the plane it is usually called Green's theorem, and on an oriented manifold the divergence theorem follows from it.\n\nAll forms, regions and numbers are our own examples, including the region with a cusp. Exercises 4.1 to 4.6 are not solved.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "differential forms",
+      "Stokes theorem",
+      "Green's theorem",
+      "divergence theorem",
+      "boundary orientation"
+    ],
+    "language": "en"
+  }
+]

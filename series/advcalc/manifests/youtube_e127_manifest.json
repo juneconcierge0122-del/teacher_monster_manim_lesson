@@ -1,0 +1,39 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e127_zh-TW.mp4",
+    "title": "《高等微積分》第 127 集｜外微分形式｜Loomis & Sternberg 第 11 章 §1",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 11 章的開頭與第 1 節（書頁 429 到 433 上），介紹外微分形式。\n\nk 次外微分形式在每一點吃 k 個切向量，吐出一個數，交換兩個向量就變號。內容包括換卡的規則 (1.1)、外積與它的正負號、用任何可微映射拉回 (1.4) 到 (1.6)、沿著流動的 Lie 導數，以及在座標裡怎麼算 (1.7) 到 (1.14)。最後比較形式和密度的差別。\n\n所有曲線、映射、形式和數字，都是自己取的例子。書上的次數記作 q，影片裡寫 k。\n\n書上有三處小印錯，畫面上都有說明：430 頁的結合律有一個下標印錯；431 頁說公式在第 3 節，其實在第 6 節；(1.10) 矩陣最後一格的分母應該是 x。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "微分形式",
+      "外微分形式",
+      "外積",
+      "拉回",
+      "Jacobi 行列式"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e127_en.mp4",
+    "title": "Advanced Calculus, Episode 127 | Exterior Differential Forms | Ch. 11, §1",
+    "description": "This episode covers the opening and section 1 of chapter 11 of Loomis and Sternberg's Advanced Calculus, pages 429 to 433: exterior differential forms.\n\nA form of degree k takes k tangent vectors at each point and returns a number, changing sign when two vectors are swapped. The video covers the change of chart (1.1), the wedge product and its sign, pullback by any differentiable map, (1.4) to (1.6), the Lie derivative along a flow, and computing in coordinates, (1.7) to (1.14). It ends by comparing forms with densities.\n\nAll curves, maps, forms and numbers are our own examples. The book writes q for the degree; the video writes k.\n\nThree small slips in the book are pointed out in the video: an index in the associative law on page 430, a reference to section 3 on page 431 that should be section 6, and the last entry of the matrix in (1.10).\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "differential forms",
+      "exterior forms",
+      "wedge product",
+      "pullback",
+      "exterior algebra"
+    ],
+    "language": "en"
+  }
+]
