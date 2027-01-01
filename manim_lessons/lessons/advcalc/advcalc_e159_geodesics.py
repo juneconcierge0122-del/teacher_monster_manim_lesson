@@ -46,7 +46,7 @@ for xi in ((1.0, 0.0), (1.0, 0.5), (0.0, 1.5), (-1.0, 1.0)):
 E1 = tuple(x / math.sqrt(met(P0, (1, 0), (1, 0))) for x in (1.0, 0.0)); _c = met(P0, E1, (0, 1)); _q = (-_c * E1[0], 1 - _c * E1[1]); E2 = tuple(x / math.sqrt(met(P0, _q, _q)) for x in _q)
 ray = lambda r, w: tuple(r * (math.cos(w) * a + math.sin(w) * b) for a, b in zip(E1, E2)); R6 = []
 for s, w in (("0", 0.0), ("π / 4", PI / 4), ("π / 2", PI / 2), ("π", PI)):
- e = geo(ray(1.0, w), 1.0); v = up(e[:2], e[2:]); n = tuple((a - b) / 2e-3 for a, b in zip(ex(ray(1.0, w + 1e-3)), ex(ray(1.0, w - 1e-3)))); assert abs(met(e[:2], n, v)) < 1e-5; R6.append((s, V(v, ".3f"), V(n, ".3f"), N(dot(n, v)), N(met(e[:2], n, v))))
+ e = geo(ray(1.0, w), 1.0); v = up(e[:2], e[2:]); n = tuple((a - b) / 2e-3 for a, b in zip(ex(ray(1.0, w + 1e-3)), ex(ray(1.0, w - 1e-3)))); assert abs(met(e[:2], n, v)) < 1e-5; R6.append((s, V(v, ".2f"), V(n, ".2f"), N(dot(n, v)), N(met(e[:2], n, v))))
 CIR = {r: [ex(ray(r, PI * k / 24), 30) for k in range(49)] for r in (0.4, 0.8, 1.2)}; RAY = [[s[:2] for s in track(FS, P0 + low(P0, ray(1.2, PI * k / 6)), 1.0, 20)] for k in range(12)]
 # beat 7: ( 10.6 ) on the sphere at distance 1 from the pole ; r = arccos z
 q7 = (math.sin(1.0), 0.0, math.cos(1.0)); er, et = (math.cos(1.0), 0.0, -math.sin(1.0)), (0.0, 1.0, 0.0); R7 = []
@@ -157,17 +157,17 @@ class AdvCalcE159Base(SpaceArt, CanonicalBase):
     "without a potential the energy is kinetic, so a geodesic has constant speed. In unit time its length is ‖ ξ ‖ and its action ‖ ξ ‖ ² / 2",
     "右表在馬鞍面上，四個方向：開始和結束的速率，接著是積分出來的作用量和公式",
     "the table is on the saddle with four directions: speed at the start and at the end, then the integrated action and the formula"),
-   grid=(("ξ", "‖ C ′ ( 0 ) ‖", "‖ C ′ ( 1 ) ‖", "I [ C ₍ ξ ₎ ]", "‖ ξ ‖ ² / 2"), tab(R5)), xs=(1.20, 2.45, 3.60, 4.70, 5.75), w=(1.0, 1.05, 1.05, 1.0, 0.95))
+   grid=(("ξ", "‖ ‖ , t = 0", "‖ ‖ , t = 1", "I [ C ₍ ξ ₎ ]", "‖ ξ ‖ ² / 2"), tab(R5)), xs=(1.20, 2.45, 3.60, 4.70, 5.75), w=(1.0, 1.05, 1.05, 1.0, 0.95))
 
  def _b6(self):
   w, f = self._sad(); f = [self._on(w, r, DIM, 1.6) for r in RAY] + [self._on(w, CIR[r], c, 2.5) for r, c in ((0.4, ACCENT_A), (0.8, ACCENT_A), (1.2, ACCENT_B))]
   return self._page(f + [self._dot(self._pt(w, *iso(S3(P0), SADDLE)), WARN, 0.07)], [("exp S ₍ r ₎", ACCENT_A), ("exp ( t ξ )", DIM)],
    ("最後一欄是零", "the last column is zero"),
-   ("讓 ξ 在球面上轉動，測地線的長度都不變，由上一集的 (9.10)，它就和球面的像垂直。這裡不需要兩端滑動",
+   ("讓 ξ 在球面上轉動，測地線的長度都不變，由上一集的 (9.10)，它就和球面的像垂直",
     "turn ξ on a sphere: all these geodesics have the same length, so by the end-point term of the last episode they are orthogonal to the image of the sphere",
     "右表在馬鞍面上，r = 1。η 是圓的切向量。普通的內積不是零，用曲面的度量算才是零",
     "the table is on the saddle with r = 1, and η is tangent to the circle. The ordinary product of the coordinates is not zero, the one of the metric is"),
-   grid=(("ω", "C ′ ( 1 )", "η", "η · C ′", "( η , C ′ )"), tab(R6)), xs=(0.95, 2.10, 3.60, 4.85, 5.75), w=(0.5, 1.45, 1.45, 0.9, 0.85))
+   grid=(("ω", "C ′ ( 1 )", "η", "η · C ′", "( η , C ′ )"), tab(R6)), xs=(0.95, 2.05, 3.45, 4.68, 5.72), w=(0.5, 1.25, 1.25, 0.9, 0.85))
 
  def _b7(self):
   w, f = self._globe(); cap = [(math.sin(1.0) * math.cos(PI * k / 36), math.sin(1.0) * math.sin(PI * k / 36), math.cos(1.0)) for k in range(73)]; u = 0.9; q = (math.sin(1.0) * math.cos(u), math.sin(1.0) * math.sin(u), math.cos(1.0)); a = (math.cos(1.0) * math.cos(u), math.cos(1.0) * math.sin(u), -math.sin(1.0)); b = (-math.sin(u), math.cos(u), 0.0)

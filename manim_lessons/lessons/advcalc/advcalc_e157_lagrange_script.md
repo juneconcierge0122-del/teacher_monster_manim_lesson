@@ -7,8 +7,8 @@ Chapter 13: Lagrange's Equations
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e157_lagrange.py`（`AdvCalcE157ZH` / `AdvCalcE157EN`），共用 `panel.py`、`fields.py`、`mech.py`
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[157]` / `FORMULAS_ADVCALC[157]`）
 - 配音：`manim_lessons/samples/audio_e157/`（zh-TW `-4%`、en `-4%`）
-- 片長：@DUR157@
-- YouTube（私人）：@URL157@
+- 片長：中文 2:53、英文 1:58
+- YouTube（私人）：中文 https://youtu.be/sYDyCnEVGgE ・ 英文 https://youtu.be/4zPmNPqSx7k
 
 ## 這一集在做什麼
 

@@ -7,8 +7,8 @@ Chapter 13: Variational Principles
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e158_variational.py`（`AdvCalcE158ZH` / `AdvCalcE158EN`），共用 `panel.py`、`fields.py`、`mech.py`
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[158]` / `FORMULAS_ADVCALC[158]`）
 - 配音：`manim_lessons/samples/audio_e158/`（zh-TW `-4%`、en `-4%`）
-- 片長：@DUR158@
-- YouTube（私人）：@URL158@
+- 片長：中文 2:55、英文 2:02
+- YouTube（私人）：中文 https://youtu.be/_0uyqQvrGuo ・ 英文 https://youtu.be/7OeN3uHzTIg
 
 ## 這一集在做什麼
 

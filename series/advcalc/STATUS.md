@@ -1,10 +1,13 @@
 # advcalc —《Advanced Calculus》(Loomis & Sternberg)
 
-**狀態：E00–E154 已上傳（私人）。第 12 章完成；第 13 章做到 §6 前半（書頁 509–526）。
-下一集 E155 接第 13 章 §6 後半，Kepler 第一、第三定律。第 12 章 13 節、13 集，E137–E149，細目表在 OUTLINE。第 11 章 6 節加兩個附錄、10 集，E127–E136，細目表在 OUTLINE。第 10 章共 7 節、9 集，E118–E126，細目表在 OUTLINE。**
+**狀態：E00–E158 已上傳（私人）。第 12 章完成；第 13 章做到 §9（書頁 509–536）。
+下一集 E159 接第 13 章 §10 測地座標。第 12 章 13 節、13 集，E137–E149，細目表在 OUTLINE。第 11 章 6 節加兩個附錄、10 集，E127–E136，細目表在 OUTLINE。第 10 章共 7 節、9 集，E118–E126，細目表在 OUTLINE。**
 **E91–E94 上傳時描述裡的頁碼寫錯了**（寫 321–326、326–331、331–335、335–339，
 應為 321–324、324–328、328–331、331–333；OUTLINE 那張表是對的，是抄進 manifest 時錯的）。
 本機的 manifest、腳本 md 與本檔都已改正，**YouTube 上那八支要在 Studio 手動改**，token 沒有編輯權限。
+**E155–E158 這一輪：**
+- 書上的問題，畫面上有說明：530 頁吸引的位能少負號；535 頁引用的編號；536 頁的矩陣應為二階導數。
+
 **E151–E154 這一輪：**
 - 新增 `lessons/advcalc/mech.py`：第 13 章共用的數值工具（解 Hamilton 方程式、Poisson 括號、面積）。
 - 書上的問題，畫面上有說明：526 頁 (6.10) 的下限應為 r₀。
@@ -362,6 +365,10 @@ E22 從「零化子」起（83–86）。自然性那張交換圖雖然講的是
 | E152 | 餘切叢上的二次形式 | 13.4（517–520） | 2:56 ／ 2:11 | https://youtu.be/8StvcY_NeIA | https://youtu.be/JBF3Ujy6_6M |
 | E153 | Hamilton 力學 | 13.5（520–523 上） | 3:00 ／ 2:10 | https://youtu.be/W3zRXgrDcf4 | https://youtu.be/YSRtO_8dGcE |
 | E154 | 中心力（上） | 13.6 前半（523–526） | 3:00 ／ 2:13 | https://youtu.be/Bzd_GGkvv_A | https://youtu.be/cDWOEPPhDoE |
+| E155 | 中心力（下） | 13.6 後半（526–527） | 2:59 ／ 2:00 | https://youtu.be/b5ii41sfaCg | https://youtu.be/TUwAlTTt0CI |
+| E156 | 兩體問題 | 13.7（528–530） | 2:53 ／ 2:04 | https://youtu.be/l3fzFFcASY8 | https://youtu.be/yeGVvcyPl4c |
+| E157 | Lagrange 方程式 | 13.8（530–532） | 2:53 ／ 1:58 | https://youtu.be/sYDyCnEVGgE | https://youtu.be/4zPmNPqSx7k |
+| E158 | 變分原理 | 13.9（532–536） | 2:55 ／ 2:02 | https://youtu.be/_0uyqQvrGuo | https://youtu.be/7OeN3uHzTIg |
 
 **E16 起的描述結尾都帶了 PLAYBOOK 第 8 節那段免責聲明**（E00–E15 是在此之前上傳的，沒有那段，
 而 YouTube token 只有上傳權限、改不了已上傳影片的描述，要補只能在 YouTube Studio 手動編輯）。

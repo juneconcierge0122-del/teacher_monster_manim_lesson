@@ -7,8 +7,8 @@ Chapter 13: Central Forces (2)
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e155_kepler.py`（`AdvCalcE155ZH` / `AdvCalcE155EN`），共用 `panel.py`、`fields.py`、`mech.py`
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[155]` / `FORMULAS_ADVCALC[155]`）
 - 配音：`manim_lessons/samples/audio_e155/`（zh-TW `-4%`、en `-4%`）
-- 片長：@DUR155@
-- YouTube（私人）：@URL155@
+- 片長：中文 2:59、英文 2:00
+- YouTube（私人）：中文 https://youtu.be/b5ii41sfaCg ・ 英文 https://youtu.be/TUwAlTTt0CI
 
 ## 這一集在做什麼
 

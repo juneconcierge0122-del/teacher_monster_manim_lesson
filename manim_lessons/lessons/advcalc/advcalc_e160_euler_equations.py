@@ -111,7 +111,7 @@ class AdvCalcE160Base(SpaceArt, CanonicalBase):
    grid=(("x", "𝒜 ₍ x ₎", "∂ / ∂ a   ,   a ∂ / ∂ b"), tab(R3)), xs=(1.45, 3.30, 5.30), w=(1.3, 1.3, 1.8))
 
  def _b4(self):
-  f = [self._sbox(FIG[0], 0.66 - 0.68 * k, s, c, 2.3) for k, (s, c) in enumerate((("v   ↦   v ^", INK), ("[ v ^ , w ^ ]", ACCENT_B), ("𝒜 ( v , w ) = − ⟨ [ v ^ , w ^ ] , ω ⟩", ACCENT_A)))]
+  f = [self._sbox(FIG[0], 0.66 - 0.68 * k, s, c, 2.3) for k, (s, c) in enumerate((("v   ↦   v ^", INK), ("[ v ^ , w ^ ]", ACCENT_B), ("𝒜 ( v , w )", ACCENT_A)))]
   for k in (0, 1): f += self._arrow((FIG[0], 0.44 - 0.68 * k), (FIG[0], 0.20 - 0.68 * k), DIM)
   return self._page(f, [("x = ( 2 , 1 )", INK)],
    ("反對稱的", "antisymmetric"),
@@ -130,10 +130,10 @@ class AdvCalcE160Base(SpaceArt, CanonicalBase):
     "the kinetic energy needs a metric. Third assumption: after translation to V, the scalar product is the same at every point",
     "右表四個點，同一個 v = ( 3 , 4 )：座標裡的箭頭越高越長，度量算出來的長度都一樣",
     "the table has four points and the same v = ( 3 , 4 ). The arrows in the picture grow with the height, but in this metric all have the same length"),
-   grid=(("x", "ξ", "√ ( ξ ₍ 1 ₎ ² + ξ ₍ 2 ₎ ² )", "‖ ξ ‖ = ‖ v ‖"), tab(R5)), xs=(1.20, 2.55, 4.00, 5.45), w=(1.1, 1.1, 1.5, 1.2))
+   grid=(("x", "ξ", "√ ( ξ · ξ )", "‖ ξ ‖"), tab(R5)), xs=(1.20, 2.55, 4.00, 5.45), w=(1.1, 1.1, 1.5, 1.2))
 
  def _b6(self):
-  f = [self._sbox(FIG[0], 0.66 - 0.68 * k, s, c, 2.4) for k, (s, c) in enumerate((("T * ( M )   =   M × V *", INK), ("⟨ X , θ ⟩   =   ⟨ X ₍ 1 ₎ , l ⟩", ACCENT_B), ("⟨ Y , X ⌟ d θ ⟩   =   − ⟨ Y , d H ⟩", ACCENT_A)))]
+  f = [self._sbox(FIG[0], 0.66 - 0.68 * k, s, c, 2.4) for k, (s, c) in enumerate((("T * ( M )   =   M × V *", INK), ("⟨ X , θ ⟩   =   ⟨ X ₍ 1 ₎ , l ⟩", ACCENT_B), ("X ⌟ d θ   =   − d H", ACCENT_A)))]
   for k in (0, 1): f += self._arrow((FIG[0], 0.44 - 0.68 * k), (FIG[0], 0.20 - 0.68 * k), DIM)
   return self._page(f, [("X = X ₍ 1 ₎ + X ₍ 2 ₎", INK)],
    ("兩半各有一條方程式", "one equation for each half"),

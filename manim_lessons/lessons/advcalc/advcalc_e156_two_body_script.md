@@ -7,8 +7,8 @@ Chapter 13: The Two-Body Problem
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e156_two_body.py`（`AdvCalcE156ZH` / `AdvCalcE156EN`），共用 `panel.py`、`fields.py`、`mech.py`
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[156]` / `FORMULAS_ADVCALC[156]`）
 - 配音：`manim_lessons/samples/audio_e156/`（zh-TW `-4%`、en `-4%`）
-- 片長：@DUR156@
-- YouTube（私人）：@URL156@
+- 片長：中文 2:53、英文 2:04
+- YouTube（私人）：中文 https://youtu.be/l3fzFFcASY8 ・ 英文 https://youtu.be/yeGVvcyPl4c
 
 ## 這一集在做什麼
 
