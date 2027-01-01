@@ -1,0 +1,37 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e165_zh-TW.mp4",
+    "title": "《高等微積分》第 165 集｜Hamilton–Jacobi 方程式｜Loomis & Sternberg 第 13 章 §15（下）",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 13 章第 15 節後半（書頁 562 到 567）。\n\n用一個函數造出正則變換，運動方程式就變成一個偏微分方程：Hamilton–Jacobi 方程式。分離變數以後，只要積分和微分，就能解出振盪器、中心力，以及兩個固定中心的問題。全書到這裡結束。\n\n所有數字，以及沿著軌道檢查多出來的守恆量，都是自己加的。\n\n書上三個例題都有印錯，畫面上有說明。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "Hamilton–Jacobi 方程式",
+      "生成函數",
+      "分離變數",
+      "古典力學"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e165_en.mp4",
+    "title": "Advanced Calculus, Episode 165 | The Hamilton–Jacobi Equation | Ch. 13, §15 (second part)",
+    "description": "This episode covers the second part of section 15 of chapter 13 of Loomis and Sternberg's Advanced Calculus, pages 562 to 567.\n\nOne function generates a canonical transformation, and the equations of motion become a single partial differential equation, the Hamilton–Jacobi equation. After separating variables, integrals and derivatives solve the oscillator, central forces and the problem of two fixed centres. This is the end of the book.\n\nAll numbers, and the check of the extra conserved quantity along an orbit, are our own.\n\nAll three examples contain misprints, as the video points out.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "Hamilton–Jacobi equation",
+      "generating function",
+      "separation of variables",
+      "classical mechanics"
+    ],
+    "language": "en"
+  }
+]

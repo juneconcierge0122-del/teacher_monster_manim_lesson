@@ -1,0 +1,37 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e159_zh-TW.mp4",
+    "title": "《高等微積分》第 159 集｜測地座標｜Loomis & Sternberg 第 13 章 §10",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 13 章第 10 節（書頁 537 到 541）。\n\n沒有位能時，軌道只由度量決定，叫作測地線。把切向量送到用它走一單位時間的終點，就得到 exp，它的反函數是一種座標。從一點出發的測地線跟以它為中心的球面垂直，所以在小範圍裡，測地線是最短的路（定理 10.1），能量的積分也最小（命題 10.1）。\n\n馬鞍面和球面的例子，以及所有數字，都是自己取的。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "測地線",
+      "指數映射",
+      "Riemann 度量",
+      "最短路徑"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e159_en.mp4",
+    "title": "Advanced Calculus, Episode 159 | Geodesic Coordinates | Ch. 13, §10",
+    "description": "This episode covers section 10 of chapter 13 of Loomis and Sternberg's Advanced Calculus, pages 537 to 541.\n\nWithout a potential the metric alone decides the trajectories, which are called geodesics. Sending a tangent vector to the point reached in unit time gives the map exp, and its inverse is a chart. Geodesics from a point are orthogonal to the spheres around it, so locally a geodesic is the shortest path, Theorem 10.1, and has the least energy integral, Proposition 10.1.\n\nThe examples on a saddle and a sphere, and all numbers, are our own.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "geodesics",
+      "exponential map",
+      "Riemannian metric",
+      "shortest path"
+    ],
+    "language": "en"
+  }
+]

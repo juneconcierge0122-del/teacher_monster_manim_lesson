@@ -179,7 +179,7 @@ class AdvCalcE163Base(SpaceArt, CanonicalBase):
   w = self._win([((-1.25, -0.75), (1.25, 0.75))], FIG[0], FIG[1], 2.8, 1.75); G = [k / 10 for k in range(11)]
   f = self._mesh(w, lambda x, y: (1.5 * x - 0.75, 1.5 * y - 0.75, 0.45 * math.sin(PI * x) * math.sin(2 * PI * y)), G, G, ACCENT_A, 1.5)
   return self._page(f, [("u = sin π x sin 2 π y", ACCENT_A)],
-   ("最後一欄不是整數", "the last is not a whole number"),
+   ("1.58 不是整數倍", "1.58 is not a whole multiple"),
    ("鼓面也一樣，只是長度換成面積，二次微分換成 Laplace 算子。邊界固定，所以 u 在邊界上是零",
     "a membrane is the same, with area instead of length and the Laplacian instead of the second derivative. The edge is fixed, so u vanishes there",
     "右表是正方形：頻率跟最低的相比，是 1.58、2，不是整數倍，所以鼓聲聽起來不像弦。這個例子是我們加的",

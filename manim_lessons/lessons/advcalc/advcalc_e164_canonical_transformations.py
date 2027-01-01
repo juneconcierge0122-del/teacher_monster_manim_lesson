@@ -46,11 +46,11 @@ for s, F, w, g in (("2 q , p / 2", FIX, "0", (0, 0)), ("q + t , p + 1", BO, "−
 grad = lambda W, q, p, t, h=1e-5: ((W(q + h, p, t) - W(q - h, p, t)) / 2 / h, (W(q, p + h, t) - W(q, p - h, t)) / 2 / h)
 WB, WR = (lambda q, p, t: -p), (lambda q, p, t: -(p * p + q * q) / 2); R6 = []
 for x in ((0.5, 0.8, 1.0), (1.0, 0.0, 2.0), (-1.0, 0.5, 0.5)):
- d = dW(lambda q, p, t: RO(*BO(q, p, t), t), *x); g = grad(lambda q, p, t: WR(*BO(q, p, t), t) + WB(q, p, t), *x); b = grad(lambda q, p, t: WB(*RO(q, p, t), t) + WR(q, p, t), *x); assert max(abs(u - v) for u, v in zip(d, g)) < 1e-6 and max(abs(u - v) for u, v in zip(d, b)) > 0.1; R6.append((V(x), *[V(u, ".3f") for u in (d, g, b)]))
+ d = dW(lambda q, p, t: RO(*BO(q, p, t), t), *x); g = grad(lambda q, p, t: WR(*BO(q, p, t), t) + WB(q, p, t), *x); b = grad(lambda q, p, t: WB(*RO(q, p, t), t) + WR(q, p, t), *x); assert max(abs(u - v) for u, v in zip(d, g)) < 1e-6 and max(abs(u - v) for u, v in zip(d, b)) > 0.1; R6.append((V(x), *[V(u, ".2f") for u in (d, g, b)]))
 # beat 7: the pendulum seen through R_t ; new H = - cos Q - Q^2 / 2 with Q = q cos t + p sin t
 PE = lambda s: (s[1], -math.sin(s[0])); back = lambda s, t: RO(s[0], s[1], -t); R7 = []
 for t in (1.0, 2.0, 3.0, 4.0):
- s = flow(PE, (1.0, 0.5), t, 2000); z = back(s, t); h = 1e-4; a, b = back(step(PE, s, h), t + h), back(step(PE, s, -h), t - h); d = tuple((u - v) / 2 / h for u, v in zip(a, b)); G = lambda q, p, t: -math.cos(q * math.cos(t) + p * math.sin(t)) - (q * math.cos(t) + p * math.sin(t)) ** 2 / 2; g = grad(G, *z, t); assert abs(d[0] - g[1]) < 1e-6 and abs(d[1] + g[0]) < 1e-6; R7.append((f"{t:g}", V(z, ".3f"), V(d, ".4f"), V((g[1], -g[0]), ".4f")))
+ s = flow(PE, (1.0, 0.5), t, 2000); z = back(s, t); h = 1e-4; a, b = back(step(PE, s, h), t + h), back(step(PE, s, -h), t - h); d = tuple((u - v) / 2 / h for u, v in zip(a, b)); G = lambda q, p, t: -math.cos(q * math.cos(t) + p * math.sin(t)) - (q * math.cos(t) + p * math.sin(t)) ** 2 / 2; g = grad(G, *z, t); assert abs(d[0] - g[1]) < 1e-6 and abs(d[1] + g[0]) < 1e-6; R7.append((f"{t:g}", V(z, ".3f"), V(d, ".3f"), V((g[1], -g[0]), ".3f")))
 # beat 8: areas under the flow of the pendulum
 CIR = [(1.0 + 0.45 * math.cos(PI * k / 60), 0.45 * math.sin(PI * k / 60)) for k in range(120)]; area = lambda P: abs(sum(a[0] * b[1] - a[1] * b[0] for a, b in zip(P, P[1:] + P[:1]))) / 2
 MOV = {t: [flow(PE, x, float(t), 50 * t) if t else x for x in CIR] for t in (0, 2, 4, 8)}; R8 = []
@@ -58,8 +58,8 @@ for t in (0, 2, 4, 8): J = jac(lambda q, p: flow(PE, (q, p), float(t), 400) if t
 # beat 9: H0 oscillator , H1 = e q^4 / 4 with e = 0.02 ; the slow point and its angle
 EP = 0.02; PB = lambda s: (s[1], -s[0] - EP * s[0] ** 3); R9 = []; SL = []
 s = (0.0, 1.0)
-for k in range(1, 321): s = flow(PB, s, PI / 10, 40); SL.append(back(s, k * PI / 10))
-for k in (2, 4, 8, 16): z = SL[20 * k - 1]; a = math.atan2(z[0], z[1]); b = 3 * EP / 8 * 2 * PI * k; assert abs(a - b) < 0.04; R9.append((f"{k}", V(z, ".3f"), N(a), N(b)))
+for k in range(1, 1281): s = flow(PB, s, PI / 40, 10); SL.append(back(s, k * PI / 40))
+for k in (2, 4, 8, 16): z = SL[80 * k - 1]; a = math.atan2(z[0], z[1]); b = 3 * EP / 8 * 2 * PI * k; assert abs(a - b) < 0.04; R9.append((f"{k}", V(z, ".3f"), N(a), N(b)))
 
 
 class AdvCalcE164Base(SpaceArt, CanonicalBase):
@@ -100,10 +100,10 @@ class AdvCalcE164Base(SpaceArt, CanonicalBase):
    rows=[("d Ω   =   0", ACCENT_A), ("X ⌟ Ω = 0      ⇒      X = 0", ACCENT_B)])
 
  def _b1(self):
-  at = self._graph(0.5, 5.5, 0, 1); f = []
+  u = 0.15; f = []; left = FIG[0] - 1.56
   for n in range(1, 6):
-   x, y = at(n, 0.5)[:2]; c = ACCENT_A if n % 2 == 0 else DIM; u = 0.085
-   f += [self._dot((x + (i - (n - 1) / 2) * u, y + (j - (n - 1) / 2) * u, 0.0), c, 0.018 if i == j else 0.034) for i in range(n) for j in range(n)]
+   x, y = left + n * u / 2, FIG[1]; left += n * u + 0.22; c = ACCENT_A if n % 2 == 0 else DIM
+   f += [self._dot((x + (i - (n - 1) / 2) * u, y + (j - (n - 1) / 2) * u, 0.0), c, 0.022 if i == j else 0.05) for i in range(n) for j in range(n)]
   return self._page(f, [("2 , 4", ACCENT_A), ("1 , 3 , 5", DIM)],
    ("奇數維都是零", "zero in odd dimensions"),
    ("在每一點，Ω 是一個反對稱的矩陣。轉置會讓它變號，所以在奇數維，行列式一定等於自己的負數，也就是零",
@@ -155,7 +155,7 @@ class AdvCalcE164Base(SpaceArt, CanonicalBase):
     "a canonical transformation may change coordinates differently at each time. Time itself is kept, and Ω gains only a term − d W ∧ d t",
     "右表四個例子：不隨時間變的，W = 0；其他的 W 補上變換自己的移動。第三欄在 ( 0.5 , 0.8 )、t = 1 用數值微分",
     "four examples: if nothing depends on time, W = 0; otherwise W makes up for the movement of the map. Numerical derivatives at ( 0.5 , 0.8 ), t = 1"),
-   grid=(("φ ( q , p , t )", "W", "( ∂ W / ∂ q , ∂ W / ∂ p )"), tab(R5)), xs=(1.75, 3.65, 5.35), w=(2.1, 1.4, 1.6))
+   grid=(("φ ( q , p , t )", "W", "d W"), tab(R5)), xs=(1.75, 3.65, 5.35), w=(2.1, 1.4, 1.6))
 
  def _b6(self):
   X = FIG[0]; f = [self._sbox(X - 1.15, 0.45, "N × ℝ", DIM, 0.75), self._sbox(X, 0.45, "N × ℝ", DIM, 0.75), self._sbox(X + 1.15, 0.45, "N × ℝ", DIM, 0.75)] + self._arrow((X - 0.74, 0.45), (X - 0.42, 0.45), ACCENT_A) + self._arrow((X + 0.42, 0.45), (X + 0.74, 0.45), ACCENT_B)

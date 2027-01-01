@@ -43,7 +43,7 @@ for t in (1.0, 2.0, 4.0, 6.0): s = flow(KF, (1.0, 0.0, 0.0), t, 4000); a, b = qr
 AC, BC = -1.0, -0.6; AL, BE = AC + BC, BC - AC
 def xe(x, y): a, b = math.hypot(x - 1, y), math.hypot(x + 1, y); return (a + b) / 2, (a - b) / 2
 R7 = []
-for x, y in ((0.0, 1.0), (1.0, 1.0), (2.0, 0.5), (-0.5, 2.0)): c, e = xe(x, y); u = AC / math.hypot(x - 1, y) + BC / math.hypot(x + 1, y); z = (AL * c + BE * e) / (c * c - e * e); w = (AL * c - BE * e) / (c * c - e * e); assert abs(x * x - c * c * e * e) < 1e-12 and abs(y * y - (c * c - 1) * (1 - e * e)) < 1e-12 and abs(u - z) < 1e-12; R7.append((V((x, y)), V((c, e), ".3f"), N(u), N(z), N(w)))
+for x, y in ((0.0, 1.0), (1.0, 1.0), (2.0, 0.5), (-0.5, 2.0)): c, e = xe(x, y); u = AC / math.hypot(x - 1, y) + BC / math.hypot(x + 1, y); z = (AL * c + BE * e) / (c * c - e * e); w = (AL * c - BE * e) / (c * c - e * e); assert abs(x * x - c * c * e * e) < 1e-12 and abs(y * y - (c * c - 1) * (1 - e * e)) < 1e-12 and abs(u - z) < 1e-12; R7.append((V((x, y)), V((c, e), ".2f"), N(u), N(z), N(w)))
 R8 = []
 for c, e, p in ((1.5, 0.3, (0.5, 0.2, 0.0)), (2.0, -0.5, (0.0, 1.0, 0.5)), (1.2, 0.0, (1.0, -1.0, 1.0)), (3.0, 0.8, (0.3, 0.4, 2.0))):
  X = lambda c, e: (-c * e, math.sqrt((c * c - 1) * (1 - e * e))); h = 1e-6; dc, de = [tuple((u - v) / 2 / h for u, v in zip(X(*a), X(*b))) for a, b in (((c + h, e), (c - h, e)), ((c, e + h), (c, e - h)))]; x, r = X(c, e); Pc, Pe, Pt = p[0] * dc[0] + p[1] * dc[1], p[0] * de[0] + p[1] * de[1], p[2] * r; D = c * c - e * e
@@ -119,7 +119,7 @@ class AdvCalcE165Base(SpaceArt, CanonicalBase):
     "H does not contain time, so put V = − E t + W, and an integral in one variable remains: W is the area under the curve on the left",
     "右表 m = 1、k = 4、E = 2。書上從 0 開始積，卻寫成 − arccos。要從最遠的點開始積，才會是 − arccos",
     "the table has m = 1, k = 4, E = 2. The book integrates from 0 but writes − arccos; that belongs to an integral starting at the farthest point"),
-   grid=(("q", "∂ W / ∂ E", "arcsin ( q ) / 2", "arccos ( q ) / 2"), tab(R3)), xs=(1.10, 2.55, 4.05, 5.55), w=(0.5, 1.1, 1.4, 1.4))
+   grid=(("q", "∂ W / ∂ E", "arcsin ( q ) / 2", "arccos ( q ) / 2"), tab(R3)), xs=(1.10, 2.55, 4.05, 5.55), w=(0.5, 1.1, 1.2, 1.2))
 
  def _b4(self):
   at = self._graph(0, 4, -1.15, 1.15); f = [self._axis(at, 0, 4), self._plot(at, lambda t: math.sin(2 * t), 0, 4, ACCENT_A, 2.8)]
@@ -172,7 +172,7 @@ class AdvCalcE165Base(SpaceArt, CanonicalBase):
     "two fixed points attract a particle. Take half the sum and difference of the distances as coordinates: level curves are ellipses and hyperbolas, and U becomes tidy",
     "右表 A = − 1、B = − 0.6。書上寫 β = A − B，應該是 B − A；最後一欄照書上的符號，就對不起來",
     "the table has A = − 1, B = − 0.6. The book writes β = A − B, but it should be B − A; the last column follows the printed sign and fails"),
-   grid=(("( x , y )", "( ξ , η )", "U", "β = B − A", "β = A − B"), tab(R7)), xs=(1.05, 2.30, 3.55, 4.65, 5.75), w=(0.9, 1.35, 0.9, 1.0, 1.0))
+   grid=(("( x , y )", "( ξ , η )", "U", "β = B − A", "β = A − B"), tab(R7)), xs=(1.05, 2.30, 3.55, 4.65, 5.75), w=(0.9, 1.2, 0.85, 0.85, 0.85))
 
  def _b8(self):
   w = self._win([((-2.1, -1.75), (2.1, 1.75))], FIG[0], FIG[1], 2.5, 1.78); c, e = 1.5, -0.7; p = (1.05, math.sqrt(1.25 * 0.51)); f = self._ell(w)
@@ -197,7 +197,6 @@ class AdvCalcE165Base(SpaceArt, CanonicalBase):
  def _b10(self):
   X = FIG[0]; L = (("V , W", DIM), ("d F", INK), ("∫", ACCENT_B), ("M", ACCENT_A), ("d ω", ACCENT_A), ("Δ", ACCENT_B), ("Ω , H", WARN)); f = []
   for k, (s, c) in enumerate(L): f.append(self._sbox(X - 1.20 + 0.80 * (k % 4) + (0.40 if k > 3 else 0), 0.42 if k < 4 else -0.38, s, c, 0.66))
-  for k in range(3): f += self._arrow((X - 0.85 + 0.80 * k, 0.42), (X - 0.75 + 0.80 * k, 0.42), DIM)
   return self._page(f, [("1", DIM), ("13", WARN)],
    ("從向量空間到天體", "from vector spaces to planets"),
    ("整理一下：找一個函數 V 解 Hamilton–Jacobi 方程式，再對常數微分，運動就解開了。到這裡，全書講完了",
