@@ -42,7 +42,7 @@ WHITELIST = {
     # grad and curl = the two other operators of vector analysis, same in both
     # languages; II = the second fundamental form, the book's own symbol. Added
     # 2027-01-01 for the two appendices of chapter 11.
-    "grad", "curl", "II",
+    "grad", "curl", "II", "arctan",
     # ij = a pair of indices, as in the connection forms.
     "ij",
     # cl = closure, written cl(A) in both languages. Added 2026-10-22 for E83,

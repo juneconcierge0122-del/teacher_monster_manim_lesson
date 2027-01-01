@@ -7,8 +7,8 @@ Chapter 11: The Lie Derivative of a Form
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e132_interior_product.py`（`AdvCalcE132ZH` / `AdvCalcE132EN`），共用 `panel.py`、`fields.py`、`space.py`、`forms.py`、`surf.py`
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[132]` / `FORMULAS_ADVCALC[132]`）
 - 配音：`manim_lessons/samples/audio_e132/`（zh-TW `-4%`、en `-4%`）
-- 片長：@DUR132@
-- YouTube（私人）：@URL132@
+- 片長：中文 3:06、英文 2:09
+- YouTube（私人）：中文 https://youtu.be/4G-GjbcM6xA ・ 英文 https://youtu.be/QQRM3mGvIkA
 
 ## 這一集在做什麼
 

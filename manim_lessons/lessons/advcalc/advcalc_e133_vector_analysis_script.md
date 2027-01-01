@@ -7,8 +7,8 @@ Chapter 11: Vector Analysis
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e133_vector_analysis.py`（`AdvCalcE133ZH` / `AdvCalcE133EN`），共用 `panel.py`、`fields.py`、`space.py`、`forms.py`、`surf.py`
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[133]` / `FORMULAS_ADVCALC[133]`）
 - 配音：`manim_lessons/samples/audio_e133/`（zh-TW `-4%`、en `-4%`）
-- 片長：@DUR133@
-- YouTube（私人）：@URL133@
+- 片長：中文 3:08、英文 2:09
+- YouTube（私人）：中文 https://youtu.be/p2shTs6tQSg ・ 英文 https://youtu.be/wNudxLQgWrY
 
 ## 這一集在做什麼
 

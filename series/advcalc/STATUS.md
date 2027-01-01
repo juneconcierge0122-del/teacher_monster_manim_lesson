@@ -1,10 +1,15 @@
 # advcalc —《Advanced Calculus》(Loomis & Sternberg)
 
-**狀態：E00–E130 已上傳（私人）。第 11 章做到 §4（書頁 429–447，E127–E130）。
-下一集 E131 接第 11 章 §5：Stokes 定理的應用（書頁 449–451）。第 11 章 6 節加兩個附錄、10 集，E127–E136，細目表在 OUTLINE。第 10 章共 7 節、9 集，E118–E126，細目表在 OUTLINE。**
+**狀態：E00–E134 已上傳（私人）。第 11 章做到附錄 II 前半（書頁 429–464 中，E127–E134）。
+下一集 E135 接附錄 II：平行移動與測地線（書頁 464 中–470 中）；E136 是 Gauss–Bonnet（470 下–473）。第 11 章 6 節加兩個附錄、10 集，E127–E136，細目表在 OUTLINE。第 10 章共 7 節、9 集，E118–E126，細目表在 OUTLINE。**
 **E91–E94 上傳時描述裡的頁碼寫錯了**（寫 321–326、326–331、331–335、335–339，
 應為 321–324、324–328、328–331、331–333；OUTLINE 那張表是對的，是抄進 manifest 時錯的）。
 本機的 manifest、腳本 md 與本檔都已改正，**YouTube 上那八支要在 Studio 手動改**，token 沒有編輯權限。
+**E131–E134 這一輪：**
+- `forms.py` 加了內乘 `inner`、`lie`、`star`；新增 `surf.py`：曲面標架的連絡形式，用數值微分算，專門拿來驗算。
+- `langscan.py` 白名單加了 `grad`、`curl`、`II`、`ij`。
+- 書上的問題，畫面上有說明：450 頁 (5.2) 曲線編號與直線同倫的 s；451 頁 h¹；452 頁兩個指標；457 頁 Ω 印成 ω；458 頁 curl 最後一個分量；461 頁標架少了「單位正交」。
+- 習題 II.1–II.2 沒有解，只用例子呈現。
 **E127–E130 這一輪：**
 - 新增 `forms.py`：多項式係數的外微分形式，精確做外積、d、拉回，並直接印成畫面上的字串；第 11 章以後的表格都由它算。
 - 形式的次數書上寫 q，畫面寫 k（沒有上標 q 這個字元）。
@@ -313,6 +318,10 @@ E22 從「零化子」起（83–86）。自然性那張交換圖雖然講的是
 | E128 | 定向與積分 | 11.2（433 中–438 中） | 3:05 ／ 2:15 | https://youtu.be/HmkCv_dKN4I | https://youtu.be/VI8nsTZI9NA |
 | E129 | 算子 d | 11.3（438 中–441） | 3:05 ／ 2:19 | https://youtu.be/QmELtIQSdoM | https://youtu.be/D3C4Uy-CKB4 |
 | E130 | Stokes 定理 | 11.4（442 下–447） | 3:03 ／ 2:12 | https://youtu.be/dA5W9fLrbLQ | https://youtu.be/niafwtsE9uU |
+| E131 | 同倫與閉形式 | 11.5（449–451） | 3:03 ／ 2:11 | https://youtu.be/99qiDf8vz8o | https://youtu.be/FHyAtJQL9C8 |
+| E132 | 形式的 Lie 導數 | 11.6（452–457 中） | 3:06 ／ 2:09 | https://youtu.be/4G-GjbcM6xA | https://youtu.be/QQRM3mGvIkA |
+| E133 | 向量分析 | 11 附錄 I（457 中–459 上） | 3:08 ／ 2:09 | https://youtu.be/p2shTs6tQSg | https://youtu.be/wNudxLQgWrY |
+| E134 | 曲面怎麼彎 | 11 附錄 II（459 中–464 中） | 3:05 ／ 2:10 | https://youtu.be/aG-OfYo1uMs | https://youtu.be/2NDdnwaJHsg |
 
 **E16 起的描述結尾都帶了 PLAYBOOK 第 8 節那段免責聲明**（E00–E15 是在此之前上傳的，沒有那段，
 而 YouTube token 只有上傳權限、改不了已上傳影片的描述，要補只能在 YouTube Studio 手動編輯）。

@@ -7,8 +7,8 @@ Chapter 11: Homotopy and Closed Forms
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e131_homotopy.py`（`AdvCalcE131ZH` / `AdvCalcE131EN`），共用 `panel.py`、`fields.py`、`space.py`、`forms.py`、`surf.py`
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[131]` / `FORMULAS_ADVCALC[131]`）
 - 配音：`manim_lessons/samples/audio_e131/`（zh-TW `-4%`、en `-4%`）
-- 片長：@DUR131@
-- YouTube（私人）：@URL131@
+- 片長：中文 3:03、英文 2:11
+- YouTube（私人）：中文 https://youtu.be/99qiDf8vz8o ・ 英文 https://youtu.be/FHyAtJQL9C8
 
 ## 這一集在做什麼
 
