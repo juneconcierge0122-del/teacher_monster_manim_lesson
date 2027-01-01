@@ -7,8 +7,8 @@ Chapter 12: What the Poisson Formula Implies
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e142_consequences.py`（`AdvCalcE142ZH` / `AdvCalcE142EN`），共用 `panel.py`、`fields.py`、`space.py`、`forms.py`、`potential.py`
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[142]` / `FORMULAS_ADVCALC[142]`）
 - 配音：`manim_lessons/samples/audio_e142/`（zh-TW `-4%`、en `-4%`）
-- 片長：@DUR142@
-- YouTube（私人）：@URL142@
+- 片長：中文 3:05、英文 1:58
+- YouTube（私人）：中文 https://youtu.be/HMozMIWPMnI ・ 英文 https://youtu.be/pp1BFVnWj8A
 
 ## 這一集在做什麼
 

@@ -1,10 +1,14 @@
 # advcalc —《Advanced Calculus》(Loomis & Sternberg)
 
-**狀態：E00–E138 已上傳（私人）。第 11 章完成（書頁 429–473，E127–E136），第 12 章做到 §2（書頁 474–477）。
-下一集 E139 接第 12 章 §3 極大值原理。第 12 章 13 節、13 集，E137–E149，細目表在 OUTLINE。第 11 章 6 節加兩個附錄、10 集，E127–E136，細目表在 OUTLINE。第 10 章共 7 節、9 集，E118–E126，細目表在 OUTLINE。**
+**狀態：E00–E142 已上傳（私人）。第 12 章做到 §6（書頁 474–487）。
+下一集 E143 接第 12 章 §7 Harnack 定理。第 12 章 13 節、13 集，E137–E149，細目表在 OUTLINE。第 11 章 6 節加兩個附錄、10 集，E127–E136，細目表在 OUTLINE。第 10 章共 7 節、9 集，E118–E126，細目表在 OUTLINE。**
 **E91–E94 上傳時描述裡的頁碼寫錯了**（寫 321–326、326–331、331–335、335–339，
 應為 321–324、324–328、328–331、331–333；OUTLINE 那張表是對的，是抄進 manifest 時錯的）。
 本機的 manifest、腳本 md 與本檔都已改正，**YouTube 上那八支要在 Studio 手動改**，token 沒有編輯權限。
+**E139–E142 這一輪：**
+- 手上的 PDF 缺第 480 頁，Green 函數的定義依前後文重建，E140 畫面上有說明。
+- 書上的問題，畫面上有說明：479 頁 K 的負號、484 頁漏了次方 n、486 頁級數要照次數加、487 頁常數要取最大的。
+
 **E135–E138 這一輪：**
 - 新增 `potential.py`：球面、圓盤、球、立方體上的 Gauss 積分，還有數值梯度與 Laplace 算子，第 12 章的公式兩邊都分開積分驗算。
 - 書上的問題，畫面上有說明：465 頁兩個指標、466 頁公式編號、467 頁正負號、473 頁漏了 1/2π、477 頁次方的正負號與球面半徑。
@@ -330,6 +334,10 @@ E22 從「零化子」起（83–86）。自然性那張交換圖雖然講的是
 | E136 | 曲率的總和 | 11 附錄 II（470 下–473） | 3:07 ／ 2:06 | https://youtu.be/mW9Ntl0Hlw0 | https://youtu.be/kvj--xDQzxU |
 | E137 | 立體角 | 12.1（474–476 上） | 3:00 ／ 2:09 | https://youtu.be/H2BQ5V8OjXU | https://youtu.be/HJtcbuKaSUE |
 | E138 | Green 公式 | 12.2（476–477） | 3:00 ／ 2:02 | https://youtu.be/vNSzGJBYZ5Y | https://youtu.be/VDOq9j2bgjg |
+| E139 | 極大值原理 | 12.3（477–479） | 3:09 ／ 2:03 | https://youtu.be/bZFs_rBrC-c | https://youtu.be/tWBdR-HPbCI |
+| E140 | Green 函數 | 12.4（479–481） | 3:06 ／ 2:03 | https://youtu.be/Qui19dKiiLw | https://youtu.be/MrVscgCox00 |
+| E141 | Poisson 積分公式 | 12.5（482–485 上） | 2:57 ／ 2:03 | https://youtu.be/1VHo3gf8600 | https://youtu.be/6FN2qJBxVGM |
+| E142 | Poisson 公式的後果 | 12.6（485–487） | 3:05 ／ 1:58 | https://youtu.be/HMozMIWPMnI | https://youtu.be/pp1BFVnWj8A |
 
 **E16 起的描述結尾都帶了 PLAYBOOK 第 8 節那段免責聲明**（E00–E15 是在此之前上傳的，沒有那段，
 而 YouTube token 只有上傳權限、改不了已上傳影片的描述，要補只能在 YouTube Studio 手動編輯）。

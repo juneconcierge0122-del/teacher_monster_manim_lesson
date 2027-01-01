@@ -7,8 +7,8 @@ Chapter 12: The Poisson Integral Formula
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e141_poisson.py`（`AdvCalcE141ZH` / `AdvCalcE141EN`），共用 `panel.py`、`fields.py`、`space.py`、`forms.py`、`potential.py`
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[141]` / `FORMULAS_ADVCALC[141]`）
 - 配音：`manim_lessons/samples/audio_e141/`（zh-TW `-4%`、en `-4%`）
-- 片長：@DUR141@
-- YouTube（私人）：@URL141@
+- 片長：中文 2:57、英文 2:03
+- YouTube（私人）：中文 https://youtu.be/1VHo3gf8600 ・ 英文 https://youtu.be/6FN2qJBxVGM
 
 ## 這一集在做什麼
 

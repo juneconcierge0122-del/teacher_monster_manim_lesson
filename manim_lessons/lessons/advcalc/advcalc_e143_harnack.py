@@ -118,7 +118,7 @@ class AdvCalcE143Base(SpaceArt, CanonicalBase):
     "in the plane the factors simplify to ( R − R ₁ ) / ( R + R ₁ ) and its reciprocal. Near the centre both are close to 1; near the boundary one tends to 0, the other to infinity",
     "右表 R = 1，左邊兩欄是平面，右邊兩欄是空間。維度越高，範圍越寬",
     "the table has R = 1, with the plane in the left pair of columns and space in the right pair. In higher dimension the range is wider"),
-   grid=(("R ₁", "n = 2", "n = 2", "n = 3", "n = 3"), tab(R3)), xs=(1.05, 2.20, 3.40, 4.55, 5.75), w=1.0)
+   grid=(("R ₁", "c ₁ , n = 2", "c ₂ , n = 2", "c ₁ , n = 3", "c ₂ , n = 3"), tab(R3)), xs=(1.05, 2.20, 3.40, 4.55, 5.75), w=1.0)
 
  def _b4(self):
   w = self._fig(-1.25, -1.25, 1.25, 1.25); f = [self._arc(w, 0, 2 * PI, DIM, 2.4)]

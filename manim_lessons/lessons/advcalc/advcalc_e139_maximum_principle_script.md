@@ -7,8 +7,8 @@ Chapter 12: The Maximum Principle
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e139_maximum_principle.py`（`AdvCalcE139ZH` / `AdvCalcE139EN`），共用 `panel.py`、`fields.py`、`space.py`、`forms.py`、`potential.py`
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[139]` / `FORMULAS_ADVCALC[139]`）
 - 配音：`manim_lessons/samples/audio_e139/`（zh-TW `-4%`、en `-4%`）
-- 片長：@DUR139@
-- YouTube（私人）：@URL139@
+- 片長：中文 3:09、英文 2:03
+- YouTube（私人）：中文 https://youtu.be/bZFs_rBrC-c ・ 英文 https://youtu.be/tWBdR-HPbCI
 
 ## 這一集在做什麼
 

@@ -7,8 +7,8 @@ Chapter 12: Green's Functions
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e140_green_functions.py`（`AdvCalcE140ZH` / `AdvCalcE140EN`），共用 `panel.py`、`fields.py`、`space.py`、`forms.py`、`potential.py`
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[140]` / `FORMULAS_ADVCALC[140]`）
 - 配音：`manim_lessons/samples/audio_e140/`（zh-TW `-4%`、en `-4%`）
-- 片長：@DUR140@
-- YouTube（私人）：@URL140@
+- 片長：中文 3:06、英文 2:03
+- YouTube（私人）：中文 https://youtu.be/Qui19dKiiLw ・ 英文 https://youtu.be/MrVscgCox00
 
 ## 這一集在做什麼
 

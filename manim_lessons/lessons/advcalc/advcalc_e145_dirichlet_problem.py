@@ -29,6 +29,7 @@ for s, t in (("0", 0.0), ("0.1", 0.1), ("π / 4", PI / 4), ("π / 2", PI / 2), (
 # ── beat 7: f = |theta| , f(p) = 0 , epsilon = 0.2 ──────────────────
 EPS, M = 0.2, 3.2; rim = math.hypot(math.cos(EPS) - 2, math.sin(EPS)); Kb = -math.log(rim); ang = lambda y: abs(math.atan2(y[1], y[0]))
 assert all(ang(on(1, t / 1000)) < 2 * M / Kb * b(on(1, t / 1000)) + EPS for t in range(-3141, 3142))
+TOP = next(t / 1000 for t in range(1, 3000) if 2 * M / Kb * b(on(1, t / 1000)) + EPS > 8.9)
 R7 = []
 for r in (0.9, 0.99, 0.999, 0.9999):
  # the harmonic extension of |theta| along the axis: pi/2 - (4/pi) sum r^k / k^2 , k odd
@@ -135,7 +136,7 @@ class AdvCalcE145Base(SpaceArt, CanonicalBase):
    grid=(("θ", "‖ q − z ‖", "b ( q )   =   ln ( R / ‖ q − z ‖ )"), tab(R6)), xs=(1.30, 2.75, 4.85), w=(0.8, 1.3, 2.4))
 
  def _b7(self):
-  at = self._graph(-PI, PI, 0, 9); g = lambda t: 2 * M / Kb * b(on(1, t)) + EPS; f = [self._axis(at, -PI, PI), self._plot(at, lambda t: min(9, g(t)), -0.62, 0.62, ACCENT_B, 2.8), self._plot(at, abs, -PI, PI, WARN, 3), self._dot(at(0, 0), INK, 0.06)]
+  at = self._graph(-PI, PI, 0, 9); g = lambda t: 2 * M / Kb * b(on(1, t)) + EPS; f = [self._axis(at, -PI, PI), self._plot(at, g, -TOP, TOP, ACCENT_B, 2.8), self._plot(at, abs, -PI, PI, WARN, 3), self._dot(at(0, 0), INK, 0.06)]
   return self._page(f, [("f ( q )", WARN), ("( 2 M / K ) b + ε", ACCENT_B), ("p", INK)],
    ("兩欄都往下降，只差 ε", "both go down, up to ε"),
    ("在邊界上，f 被 f ( p ) + ε + ( 2 M / K ) b 蓋住：靠近 p 因為 f 連續，離開 p 因為 b 夠負。所以裡面每個 w 也被蓋住",
