@@ -7,8 +7,8 @@ Chapter 13: Hamiltonian Mechanics
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e153_hamiltonian.py`（`AdvCalcE153ZH` / `AdvCalcE153EN`），共用 `panel.py`、`space.py`、`mech.py`
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[153]` / `FORMULAS_ADVCALC[153]`）
 - 配音：`manim_lessons/samples/audio_e153/`（zh-TW `-4%`、en `-4%`）
-- 片長：@DUR153@
-- YouTube（私人）：@URL153@
+- 片長：中文 3:00、英文 2:10
+- YouTube（私人）：中文 https://youtu.be/W3zRXgrDcf4 ・ 英文 https://youtu.be/YSRtO_8dGcE
 
 ## 這一集在做什麼
 

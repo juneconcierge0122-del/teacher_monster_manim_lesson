@@ -7,8 +7,8 @@ Chapter 13: The Fundamental Linear Form
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e151_theta.py`（`AdvCalcE151ZH` / `AdvCalcE151EN`），共用 `panel.py`、`space.py`、`mech.py`
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[151]` / `FORMULAS_ADVCALC[151]`）
 - 配音：`manim_lessons/samples/audio_e151/`（zh-TW `-4%`、en `-4%`）
-- 片長：@DUR151@
-- YouTube（私人）：@URL151@
+- 片長：中文 3:00、英文 2:05
+- YouTube（私人）：中文 https://youtu.be/L-dthWwiE4s ・ 英文 https://youtu.be/u5ue3vTSGeQ
 
 ## 這一集在做什麼
 

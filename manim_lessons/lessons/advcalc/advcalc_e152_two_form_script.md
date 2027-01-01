@@ -7,8 +7,8 @@ Chapter 13: The Fundamental Two-Form
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e152_two_form.py`（`AdvCalcE152ZH` / `AdvCalcE152EN`），共用 `panel.py`、`space.py`、`mech.py`
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[152]` / `FORMULAS_ADVCALC[152]`）
 - 配音：`manim_lessons/samples/audio_e152/`（zh-TW `-4%`、en `-4%`）
-- 片長：@DUR152@
-- YouTube（私人）：@URL152@
+- 片長：中文 2:56、英文 2:11
+- YouTube（私人）：中文 https://youtu.be/8StvcY_NeIA ・ 英文 https://youtu.be/JBF3Ujy6_6M
 
 ## 這一集在做什麼
 

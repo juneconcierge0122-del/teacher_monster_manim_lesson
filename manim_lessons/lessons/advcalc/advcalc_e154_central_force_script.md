@@ -7,8 +7,8 @@ Chapter 13: Central Forces (1)
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e154_central_force.py`（`AdvCalcE154ZH` / `AdvCalcE154EN`），共用 `panel.py`、`space.py`、`mech.py`
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[154]` / `FORMULAS_ADVCALC[154]`）
 - 配音：`manim_lessons/samples/audio_e154/`（zh-TW `-4%`、en `-4%`）
-- 片長：@DUR154@
-- YouTube（私人）：@URL154@
+- 片長：中文 3:00、英文 2:13
+- YouTube（私人）：中文 https://youtu.be/Bzd_GGkvv_A ・ 英文 https://youtu.be/cDWOEPPhDoE
 
 ## 這一集在做什麼
 
