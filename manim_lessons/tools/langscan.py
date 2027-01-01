@@ -36,6 +36,9 @@ WHITELIST = {
     # supp = the support of a function, an operator name like det and sup and
     # written the same way in both languages. Added 2026-12-25 for section 8.9.
     "supp",
+    # div = divergence, an operator name the book itself prints as div, the same
+    # in both languages. Added 2027-01-01 for chapter 10, sections 5 to 7.
+    "div",
     # cl = closure, written cl(A) in both languages. Added 2026-10-22 for E83,
     # where the overline notation was the alternative and U+203E after a "]"
     # renders as a stray dash beside it instead of a bar over it.

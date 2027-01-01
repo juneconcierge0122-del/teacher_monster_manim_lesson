@@ -1,0 +1,39 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e125_zh-TW.mp4",
+    "title": "《高等微積分》第 125 集｜散度定理的證明｜Loomis & Sternberg 第 10 章 §6",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 10 章第 6 節的後半（書頁 422 到 424 中），證明散度定理，再寫成有 Riemann 度量時常見的樣子。\n\n用單位分割把密度切成小塊，每一塊只有三種位置。在外面和在裡面的都得到零；跨在邊界上的，沿著離開邊界的方向積分，剩下的剛好就是邊界積分。有了度量，就有往外的單位法向量 n 和邊界的面積 dS，(6.5)，定理變成 (6.6)：散度的積分，等於 X 在 n 方向的分量在邊界上的積分。\n\n小山函數、圓盤上的三塊、球面上的一點、橢圓、圓環和所有數字，都是自己取的例子。\n\n書上 422 頁逐次積分的式子，對某個座標積分完之後還留著它的 d，是多印的，畫面上有說明。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "微分流形",
+      "散度定理",
+      "單位分割",
+      "法向量",
+      "Riemann 度量"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e125_en.mp4",
+    "title": "Advanced Calculus, Episode 125 | Proving the Divergence Theorem | Ch. 10, §6",
+    "description": "This episode covers the second half of section 6 of chapter 10 of Loomis and Sternberg's Advanced Calculus, pages 422 to 424. It proves the divergence theorem and rewrites it in the familiar form for a Riemann metric.\n\nA partition of unity cuts the density into pieces, and a piece has only three possible positions. Outside and inside pieces give zero. For a piece across the boundary, integrating in the direction that leaves the boundary yields exactly the boundary integral. A metric supplies the outward unit normal n and the area dS of the boundary, (6.5), and the theorem becomes (6.6): the integral of the divergence equals the integral over the boundary of the component of X along n.\n\nThe hill functions, the three pieces on the disc, the point on the sphere, the ellipse, the ring and all numbers are our own examples.\n\nOn page 422 the iterated integral still lists the differential of a variable that has already been integrated out, which the video points out.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "differentiable manifolds",
+      "divergence theorem",
+      "partition of unity",
+      "normal vector",
+      "Riemann metric"
+    ],
+    "language": "en"
+  }
+]

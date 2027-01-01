@@ -1,0 +1,39 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e124_zh-TW.mp4",
+    "title": "《高等微積分》第 124 集｜散度定理｜Loomis & Sternberg 第 10 章 §6",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 10 章第 6 節的前半（書頁 419 中到 421），說清楚什麼是好的邊界，並陳述散度定理。\n\n邊界規則的區域，在每一點附近都有三種座標卡之一；邊界自己也是少一維的流形。把向量場放進密度的最後一格，就得到邊界上的密度，(6.1)；在卡上只剩離開邊界的那個分量，(6.2)。往外算正、往裡算負，就得到定理 6.1：散度在裡面的積分，等於邊界上的淨流出量，(6.3)。一維的情形就是微積分基本定理。證明在下一集。\n\n圓盤的座標卡、哪些集合符合的清單、所有向量場和數字，都是自己取的例子。\n\n書上 421 頁的矩陣，最後一行倒數第二個 0 應該是 X 的分量；另外定理只要求 ρ 屬於 P，但要談散度，ρ 還必須可微。兩處畫面上都有說明。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "微分流形",
+      "散度定理",
+      "邊界",
+      "流形",
+      "通量"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e124_en.mp4",
+    "title": "Advanced Calculus, Episode 124 | The Divergence Theorem | Ch. 10, §6",
+    "description": "This episode covers the first half of section 6 of chapter 10 of Loomis and Sternberg's Advanced Calculus, pages 419 to 421. It explains which boundaries are good enough and states the divergence theorem.\n\nA domain with regular boundary has, near every point, a chart of one of three kinds, and its boundary is a manifold of one dimension less. Putting a vector field into the last slot of a density gives a density on the boundary, (6.1); in a chart only the component leaving the boundary counts, (6.2). With a plus sign for outward and a minus sign for inward we reach Theorem 6.1: the integral of the divergence inside equals the net flow out through the boundary, (6.3). In dimension one it is the fundamental theorem of calculus. The proof follows in the next episode.\n\nThe charts of the disc, the list of sets that qualify, all vector fields and all numbers are our own examples.\n\nIn the matrix on page 421 the 0 above the last entry of the last column should be a component of X. The theorem only asks for ρ in P, but the divergence needs ρ to be differentiable. The video points out both.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "differentiable manifolds",
+      "divergence theorem",
+      "boundary",
+      "manifold",
+      "flux"
+    ],
+    "language": "en"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e126_zh-TW.mp4",
+    "title": "《高等微積分》第 126 集｜有稜有角的區域｜Loomis & Sternberg 第 10 章 §7",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 10 章第 7 節（書頁 424 中到 427），把散度定理推廣到有稜有角的區域，第 10 章到這裡結束。\n\n正方形和長方體的邊界不是處處光滑，但壞掉的只有稜和角，比邊界又少一維。多允許一種座標卡，就得到邊界幾乎規則的區域；定理 7.1 說，只要在規則的邊界上積分，散度定理照樣成立。三角形的角可以用線性變換變成直角，所以也適用；凹進去的角不行，但可以切成兩個三角形，共同的邊剛好抵銷。\n\n正方形、長方體、三角形、四邊形、凹角為什麼拉不直的理由，以及所有數字，都是自己取的。習題 7.1 到 7.5 沒有解。\n\n書上有兩處印錯，畫面上都有說明：424 頁說這些面在 n − 1 維的空間裡，應該是 n 維；426 頁情況 (iv) 的兩個式子漏掉了負號。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "微分流形",
+      "散度定理",
+      "多面體",
+      "三角形",
+      "區域分割"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e126_en.mp4",
+    "title": "Advanced Calculus, Episode 126 | Domains with Corners | Ch. 10, §7",
+    "description": "This episode covers section 7 of chapter 10 of Loomis and Sternberg's Advanced Calculus, pages 424 to 427. It extends the divergence theorem to domains with edges and corners, and ends chapter 10.\n\nThe boundary of a square or a box is not smooth everywhere, but only the edges and corners are bad, and they have one dimension less than the boundary. Allowing one more kind of chart gives domains with almost regular boundary. Theorem 7.1 says that the divergence theorem still holds if one integrates over the regular part of the boundary. The angles of a triangle can be made right by a linear map, so triangles are covered. A reflex angle cannot, but the domain can be cut into two triangles, and the common side cancels.\n\nThe square, the box, the triangles, the quadrilateral, the reason why a reflex angle resists, and all numbers are our own. Exercises 7.1 to 7.5 are not solved.\n\nThe book has two slips here, both pointed out in the video: on page 424 the faces should lie in a space of dimension n, not n − 1, and on page 426 both formulas of case (iv) lose a minus sign.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "differentiable manifolds",
+      "divergence theorem",
+      "corners",
+      "triangle",
+      "polyhedral domains"
+    ],
+    "language": "en"
+  }
+]

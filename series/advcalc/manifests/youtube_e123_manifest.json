@@ -1,0 +1,39 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e123_zh-TW.mp4",
+    "title": "《高等微積分》第 123 集｜密度的 Lie 導數｜Loomis & Sternberg 第 10 章 §5",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 10 章第 5 節（書頁 416 中到 419 中），把密度拉回來，再沿著流動微分。\n\n微分同胚可以把密度拉回，(5.1)；在座標卡上就是代入，再乘 Jacobi 行列式的絕對值，(5.2)。拉回不改變積分，(5.3)，命題 5.1。沿著向量場的流動拉回，對時間微分，得到密度的 Lie 導數，命題 5.2，它又叫散度。移動的區域裡總量變化的速度，就是散度在原來區域上的積分。\n\n映射 (x², xy)、流動、所有密度、座標卡和數字，都是自己取的例子。\n\n書上 416 頁 (5.2) 最後的 ρ 少了下標 β，畫面上有說明。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "微分流形",
+      "Lie 導數",
+      "散度",
+      "拉回",
+      "向量場"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e123_en.mp4",
+    "title": "Advanced Calculus, Episode 123 | The Lie Derivative of a Density | Ch. 10, §5",
+    "description": "This episode covers section 5 of chapter 10 of Loomis and Sternberg's Advanced Calculus, pages 416 to 419: pulling a density back, and differentiating it along a flow.\n\nA diffeomorphism pulls a density back, (5.1). In charts this means substituting and multiplying by the absolute value of the Jacobian determinant, (5.2). Pullback does not change the integral, (5.3), Proposition 5.1. Pulling back along the flow of a vector field and differentiating in time gives the Lie derivative of the density, Proposition 5.2, also called its divergence. When a region moves with the flow, its total changes at a rate equal to the integral of the divergence over the original region.\n\nThe map (x², xy), the flow, all densities, charts and numbers are our own examples.\n\nIn (5.2) on page 416 the last ρ has lost its index β, which the video points out.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "differentiable manifolds",
+      "Lie derivative",
+      "divergence",
+      "pullback",
+      "vector field"
+    ],
+    "language": "en"
+  }
+]
