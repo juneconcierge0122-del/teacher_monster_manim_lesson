@@ -1,0 +1,37 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e148_zh-TW.mp4",
+    "title": "《高等微積分》第 148 集｜物理應用｜Loomis & Sternberg 第 12 章 §12",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 12 章第 12 節（書頁 500 到 502）。\n\n三個物理問題，同一條方程式。靜電：電場是位勢的微分，沒有電荷的地方位勢調和；導體裡面沒有電場；接地空腔的位勢就是 Green 函數。擴散和熱：穩定的溫度是調和函數。流體：不可壓縮又沒有旋轉的速度，是調和函數的梯度。\n\n數字都是自己取的例子，繞過圓柱的水流和方形板也是。\n\n書上 502 頁把來源和散度的正負號寫反，流的方向也少了負號，畫面上有說明。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "靜電學",
+      "熱傳導",
+      "位勢流",
+      "Laplace 方程"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e148_en.mp4",
+    "title": "Advanced Calculus, Episode 148 | Physical Applications | Ch. 12, §12",
+    "description": "This episode covers section 12 of chapter 12 of Loomis and Sternberg's Advanced Calculus, pages 500 to 502.\n\nThree problems of physics, one equation. Electrostatics: the field is the differential of a potential, harmonic where there is no charge; there is no field inside a conductor; the potential in a grounded cavity is Green's function. Diffusion and heat: a steady temperature is harmonic. Fluids: an incompressible flow without rotation is the gradient of a harmonic function.\n\nAll numbers are our own examples, and so are the flow past a cylinder and the square plate.\n\nOn page 502 the signs of the source and of the divergence are reversed, and the flow lacks a minus sign, as the video points out.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "electrostatics",
+      "heat equation",
+      "potential flow",
+      "Laplace equation"
+    ],
+    "language": "en"
+  }
+]

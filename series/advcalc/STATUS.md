@@ -1,10 +1,13 @@
 # advcalc —《Advanced Calculus》(Loomis & Sternberg)
 
-**狀態：E00–E142 已上傳（私人）。第 12 章做到 §6（書頁 474–487）。
-下一集 E143 接第 12 章 §7 Harnack 定理。第 12 章 13 節、13 集，E137–E149，細目表在 OUTLINE。第 11 章 6 節加兩個附錄、10 集，E127–E136，細目表在 OUTLINE。第 10 章共 7 節、9 集，E118–E126，細目表在 OUTLINE。**
+**狀態：E00–E146 已上傳（私人）。第 12 章做到 §10（書頁 474–499）。
+下一集 E147 接第 12 章 §11 Dirichlet 原理。第 12 章 13 節、13 集，E137–E149，細目表在 OUTLINE。第 11 章 6 節加兩個附錄、10 集，E127–E136，細目表在 OUTLINE。第 10 章共 7 節、9 集，E118–E126，細目表在 OUTLINE。**
 **E91–E94 上傳時描述裡的頁碼寫錯了**（寫 321–326、326–331、331–335、335–339，
 應為 321–324、324–328、328–331、331–333；OUTLINE 那張表是對的，是抄進 manifest 時錯的）。
 本機的 manifest、腳本 md 與本檔都已改正，**YouTube 上那八支要在 Studio 手動改**，token 沒有編輯權限。
+**E143–E146 這一輪：**
+- 書上的問題，畫面上有說明：492 頁 |w| < M 只有上界成立；497 頁 (10.6) 漏因子 −n；498 頁 (10.7) 應為 +2/A；定理 10.1 需要 f 有二階導數（附反例）。
+
 **E139–E142 這一輪：**
 - 手上的 PDF 缺第 480 頁，Green 函數的定義依前後文重建，E140 畫面上有說明。
 - 書上的問題，畫面上有說明：479 頁 K 的負號、484 頁漏了次方 n、486 頁級數要照次數加、487 頁常數要取最大的。
@@ -338,6 +341,10 @@ E22 從「零化子」起（83–86）。自然性那張交換圖雖然講的是
 | E140 | Green 函數 | 12.4（479–481） | 3:06 ／ 2:03 | https://youtu.be/Qui19dKiiLw | https://youtu.be/MrVscgCox00 |
 | E141 | Poisson 積分公式 | 12.5（482–485 上） | 2:57 ／ 2:03 | https://youtu.be/1VHo3gf8600 | https://youtu.be/6FN2qJBxVGM |
 | E142 | Poisson 公式的後果 | 12.6（485–487） | 3:05 ／ 1:58 | https://youtu.be/HMozMIWPMnI | https://youtu.be/pp1BFVnWj8A |
+| E143 | Harnack 不等式 | 12.7（487–489 上） | 3:08 ／ 1:59 | https://youtu.be/fykkjzeOUEw | https://youtu.be/WuXJfn1AFEc |
+| E144 | 次調和函數 | 12.8（489–491 上） | 3:07 ／ 2:03 | https://youtu.be/XDzzgRdJKvs | https://youtu.be/aW8AmSVUsj0 |
+| E145 | Dirichlet 問題 | 12.9（491–495 上） | 3:13 ／ 1:58 | https://youtu.be/bDQfqNY75kM | https://youtu.be/cNoPCIwbIK8 |
+| E146 | 邊界附近的樣子 | 12.10（495–499 上） | 3:06 ／ 2:00 | https://youtu.be/jYMerxGqX4w | https://youtu.be/OXfSZo-ASNI |
 
 **E16 起的描述結尾都帶了 PLAYBOOK 第 8 節那段免責聲明**（E00–E15 是在此之前上傳的，沒有那段，
 而 YouTube token 只有上傳權限、改不了已上傳影片的描述，要補只能在 YouTube Studio 手動編輯）。

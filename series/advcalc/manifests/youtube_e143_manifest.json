@@ -1,0 +1,35 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e143_zh-TW.mp4",
+    "title": "《高等微積分》第 143 集｜Harnack 不等式｜Loomis & Sternberg 第 12 章 §7",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 12 章第 7 節（書頁 487 到 489 上）。\n\n調和函數如果不是負的，在小一點的球裡，值就被球心的值夾在兩個固定的倍數之間，這是 Harnack 不等式 (7.1)。由此得到 Harnack 定理：遞增的調和函數列，只要在一點收斂，就在每個緊緻集上均勻收斂，極限仍然調和（命題 7.1）；有共同的上界時一定收斂（命題 7.2）。\n\n函數和數字都是自己取的例子；不等式不能再改進的例子、球趨近無限大的情形、兩個反例，也是自己補的。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "Harnack 不等式",
+      "Harnack 定理",
+      "調和函數"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e143_en.mp4",
+    "title": "Advanced Calculus, Episode 143 | Harnack's Inequality | Ch. 12, §7",
+    "description": "This episode covers section 7 of chapter 12 of Loomis and Sternberg's Advanced Calculus, pages 487 to 489.\n\nIf a harmonic function is not negative, its values in a smaller ball lie between two fixed multiples of the value at the centre: Harnack's inequality, (7.1). Harnack's theorem follows: an increasing sequence of harmonic functions that converges at one point converges uniformly on compact sets, and the limit is harmonic, Proposition 7.1. With a common upper bound it always converges, Proposition 7.2.\n\nFunctions and numbers are our own examples, and so are the example of sharpness, the look at very large balls, and the two counterexamples.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "Harnack inequality",
+      "Harnack theorem",
+      "harmonic functions"
+    ],
+    "language": "en"
+  }
+]

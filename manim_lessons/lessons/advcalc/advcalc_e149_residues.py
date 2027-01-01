@@ -158,7 +158,7 @@ class AdvCalcE149Base(SpaceArt, CanonicalBase):
     "if the function is not holomorphic, a term from the inside is added. Remove a small disc about ξ, apply Stokes' theorem, and let the disc shrink",
     "書上 506 頁的公式把 g 印成 U。右表在單位圓盤上，ξ = 0.3 + 0.2 i，A 是邊界的一項，B 是裡面的一項",
     "on page 506 the formula has U where g is meant. The table is on the unit disc with ξ = 0.3 + 0.2 i; A is the boundary term, B the inside term"),
-   grid=(("g", "A", "B", "g ( ξ )"), tab(R5)), xs=(1.30, 2.75, 4.20, 5.60), w=(0.9, 1.35, 1.35, 1.35))
+   grid=(("g", "A", "B", "g ( ξ )"), tab(R5)), xs=(1.15, 2.45, 3.95, 5.50), w=(0.8, 1.20, 1.25, 1.25))
 
  def _b6(self):
   w = self._fig(-1.1, -1.5, 4.0, 1.5); f = [self._path(w, [(1.45 + 2.45 * math.cos(t), 1.25 * math.sin(t) + 0.12 * math.sin(2 * t)) for t in [2 * PI * k / 80 for k in range(81)]], ACCENT_B, 3)]
@@ -179,7 +179,7 @@ class AdvCalcE149Base(SpaceArt, CanonicalBase):
     "for integrals in cos θ and sin θ put z = e ⁱᶿ; they become integrals round the unit circle, and only the residues inside matter. The example is 1 / ( a + cos θ )",
     "書上 507 頁寫 a > 0，應該是 a > 1，否則分母會是零；部分分式也差一個負號，不過最後的結果是對的",
     "page 507 says a > 0, but a > 1 is needed, or the denominator vanishes; the partial fraction is also off by a sign, though the final result is correct"),
-   grid=(("a", "a ₍ 1 ₎", "∫ d θ / ( a + cos θ )", "π / √ ( a ² − 1 )"), tab(R7)), xs=(1.15, 2.25, 3.80, 5.45), w=(0.6, 0.9, 1.7, 1.5))
+   grid=(("a", "a ₍ 1 ₎", "∫ d θ / ( a + cos θ )", "π / √ ( a ² − 1 )"), tab(R7)), xs=(1.05, 2.05, 3.60, 5.35), w=(0.6, 0.8, 1.55, 1.3))
 
  def _b8(self):
   w = self._fig(-2.3, -0.25, 2.3, 2.25); f = [self._seg(w, (-2, 0), (2, 0), ACCENT_A, 3.2), self._arc(w, 0, PI, ACCENT_B, 3, r=2)] + self._vec(w, (0, 0), (0.5, 0), ACCENT_A, 3) + [self._dot(self._pt(w, e * math.sqrt(0.5), math.sqrt(0.5)), WARN, 0.07) for e in (-1, 1)]

@@ -69,8 +69,8 @@ class AdvCalcE150Base(SpaceArt, CanonicalBase):
    ("每一種都是流形", "each of them is a manifold"),
    ("最後一章談古典力學。第一個假設：系統所有可能的位置，組成一個可微流形 M，叫作組態空間",
     "the last chapter is about classical mechanics. First assumption: all possible positions of a system form a differentiable manifold M, the configuration space",
-    "左圖的單擺是圓，雙擺是兩個圓的乘積。固定一點的剛體，位置就是一個旋轉，所以是三維的",
-    "the pendulum on the left gives a circle, the double pendulum a product of two circles. A rigid body with one point fixed is a rotation away from its start: dimension three"),
+    "右表依序是一個粒子、兩個粒子、雙擺，和固定一點的剛體：剛體的位置就是一個旋轉，所以是三維的",
+    "the table, in order: one particle, two particles, a double pendulum, and a rigid body with one point fixed, whose position is a rotation: dimension three"),
    grid=(("", "M", "dim M"), [(("1", "ℝ ³", "3"), ACCENT_B), (("2", "ℝ ³ × ℝ ³", "6"), ACCENT_B), (("3", "S ¹ × S ¹", "2"), ACCENT_B), (("4", "{ A : A A * = I , det A > 0 }", "3"), ACCENT_A)]), xs=(1.00, 3.15, 5.50), w=(0.4, 2.9, 0.9))
 
  def _b1(self):
@@ -114,7 +114,7 @@ class AdvCalcE150Base(SpaceArt, CanonicalBase):
     "under a change of coordinates the point changes as before and the vector is multiplied by the Jacobian matrix. This rule is differentiable, so the tangent bundle is a manifold, whatever charts we take",
     "右表在點 ( 1 , 1 )，從直角座標換成極座標：中欄沿著向量微分 r 和 θ，右欄直接乘矩陣",
     "the table is at ( 1 , 1 ), from Cartesian to polar coordinates: the middle column differentiates r and θ along the vector, the right one multiplies by the matrix"),
-   grid=(("( ẋ , ẏ )", "( ṙ , θ̇ )", "J ( ẋ , ẏ )"), tab(R4)), xs=(1.50, 3.35, 5.30), w=1.75)
+   grid=(("( x ′ , y ′ )", "( r ′ , θ ′ )", "J ( x ′ , y ′ )"), tab(R4)), xs=(1.50, 3.35, 5.30), w=1.75)
 
  def _b5(self):
   f = [self._sbox(FIG[0], 0.66 - 0.68 * k, s, c, 2.3) for k, (s, c) in enumerate((("q̇   ↦   J q̇", ACCENT_B), ("p   ↦   ( J * ) ⁻ ¹ p", ACCENT_A), ("Σ p ᶦ q̇ ᶦ   =   ⟨ ξ , l ⟩", INK)))]

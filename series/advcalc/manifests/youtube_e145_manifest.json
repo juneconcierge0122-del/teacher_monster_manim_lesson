@@ -1,0 +1,35 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e145_zh-TW.mp4",
+    "title": "《高等微積分》第 145 集｜Dirichlet 問題｜Loomis & Sternberg 第 12 章 §9",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 12 章第 9 節（書頁 491 到 495 上）。\n\n在一般的有界區域上，把邊界值不超過 f 的次調和函數全部收集起來，取最小上界，得到的函數是調和的。如果每個邊界點都能從外面用一個球碰到，它的邊界值就是 f，所以解存在而且唯一（定理 9.1）。最後看邊界條件為什麼不能省。\n\n函數、數字和一維的圖都是自己取的例子。\n\n書上 492 頁寫 |w| 小於 M，其實只有上界成立，後面也只用到上界，畫面上有說明。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "Dirichlet 問題",
+      "Perron 方法",
+      "次調和函數"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e145_en.mp4",
+    "title": "Advanced Calculus, Episode 145 | Dirichlet's Problem | Ch. 12, §9",
+    "description": "This episode covers section 9 of chapter 12 of Loomis and Sternberg's Advanced Calculus, pages 491 to 495.\n\nOn a general bounded region, collect all subharmonic functions whose boundary values do not exceed f and take their least upper bound: it is harmonic. If every boundary point can be touched from outside by a ball, its boundary values are f, so the solution exists and is unique, Theorem 9.1. The end shows why some condition on the boundary is needed.\n\nFunctions, numbers and the one-dimensional picture are our own examples.\n\nPage 492 bounds the absolute value of w by M; only the upper bound holds, and only that is used, as the video points out.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "Dirichlet problem",
+      "Perron method",
+      "subharmonic functions"
+    ],
+    "language": "en"
+  }
+]

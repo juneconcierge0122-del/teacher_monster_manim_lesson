@@ -184,7 +184,7 @@ class AdvCalcE148Base(SpaceArt, CanonicalBase):
    grid=(("m", "N ( 0 , 0 )", "N ( − 1 / 2 , 0 )"), tab(R8)), xs=(1.60, 3.35, 5.15), w=1.6)
 
  def _b9(self):
-  w = self._fig(-2.6, -1.5, 2.6, 1.5); f = [self._arc(w, 0, 2 * PI, ACCENT_B, 3)]
+  w = self._fig(-2.6, -1.65, 2.6, 1.65); f = [self._arc(w, 0, 2 * PI, ACCENT_B, 3)]
   for c in (0.12, 0.5, 0.95):
    pts = []
    for k in range(81):
@@ -192,7 +192,7 @@ class AdvCalcE148Base(SpaceArt, CanonicalBase):
     for _ in range(40):
      m = (lo + hi) / 2; lo, hi = (m, hi) if m * (1 - 1 / (x * x + m * m)) < c else (lo, m)
     pts.append((x, lo))
-   pts = [p for p in pts if p[1] <= 1.5]; f += [self._path(w, pts, ACCENT_A, 1.9), self._path(w, [(x, -y) for x, y in pts], ACCENT_A, 1.9)]
+   pts = [p for p in pts if p[1] <= 1.65]; f += [self._path(w, pts, ACCENT_A, 1.9), self._path(w, [(x, -y) for x, y in pts], ACCENT_A, 1.9)]
   return self._page(f, [("v   =   grad φ", ACCENT_A), ("∂ φ / ∂ n = 0", ACCENT_B)],
    ("頂端的速度是兩倍", "twice the speed at the top"),
    ("流體不能壓縮，速度的散度就是零；又沒有旋轉，速度就是某個 φ 的梯度。合起來還是 Δ φ = 0",

@@ -1,0 +1,35 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e144_zh-TW.mp4",
+    "title": "《高等微積分》第 144 集｜次調和函數｜Loomis & Sternberg 第 12 章 §8",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 12 章第 8 節（書頁 489 到 491 上）。\n\n次調和函數的定義是：減掉任何調和函數以後，仍然滿足極大值原理。所以它被同邊界的調和函數蓋住，也不超過圓周上的平均。兩個次調和函數取最大值，還是次調和；在一個球裡換成調和的版本，也還是次調和，而且只會變大。這些是下一集解 Dirichlet 問題的工具。\n\n函數和數字都是自己取的例子；跟一維凸函數的對照也是自己補的。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "次調和函數",
+      "極大值原理",
+      "凸函數"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e144_en.mp4",
+    "title": "Advanced Calculus, Episode 144 | Subharmonic Functions | Ch. 12, §8",
+    "description": "This episode covers section 8 of chapter 12 of Loomis and Sternberg's Advanced Calculus, pages 489 to 491.\n\nA function is subharmonic if it satisfies the maximum principle even after any harmonic function is subtracted. So it lies below the harmonic function with the same boundary values, and never exceeds its average on a sphere. The larger of two subharmonic functions is subharmonic, and so is the function made harmonic inside a ball, which can only grow. These are the tools for Dirichlet's problem in the next episode.\n\nFunctions and numbers are our own examples, and so is the comparison with convex functions of one variable.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "subharmonic functions",
+      "maximum principle",
+      "convex functions"
+    ],
+    "language": "en"
+  }
+]
