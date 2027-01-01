@@ -1,0 +1,37 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e158_zh-TW.mp4",
+    "title": "《高等微積分》第 158 集｜變分原理｜Loomis & Sternberg 第 13 章 §9",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 13 章第 9 節（書頁 532 到 536）。\n\n把 L 沿著曲線積分，得到作用量。作用量最小的曲線一定是力學系統的軌道（命題 9.1）；兩端可以在子流形上滑動時，還要跟它們垂直。\n\n例子和數字都是自己取的，包括丟石頭，以及一個不是最小的真正運動。\n\n書上 535 頁引用的編號、536 頁的矩陣印錯，畫面上有說明。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "變分原理",
+      "最小作用量",
+      "Lagrange 力學",
+      "古典力學"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e158_en.mp4",
+    "title": "Advanced Calculus, Episode 158 | Variational Principles | Ch. 13, §9",
+    "description": "This episode covers section 9 of chapter 13 of Loomis and Sternberg's Advanced Calculus, pages 532 to 536.\n\nIntegrating L along a curve gives the action. A curve of least action is a trajectory of the mechanical system, Proposition 9.1, and if its ends may slide on submanifolds it meets them at right angles.\n\nExamples and numbers are our own, including the stone and an actual motion that is not a minimum.\n\nTwo references on page 535 and the matrix on page 536 are misprinted, as the video points out.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "variational principle",
+      "least action",
+      "Lagrangian mechanics",
+      "classical mechanics"
+    ],
+    "language": "en"
+  }
+]

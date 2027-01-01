@@ -1,10 +1,15 @@
 # advcalc —《Advanced Calculus》(Loomis & Sternberg)
 
-**狀態：E00–E146 已上傳（私人）。第 12 章做到 §10（書頁 474–499）。
-下一集 E147 接第 12 章 §11 Dirichlet 原理。第 12 章 13 節、13 集，E137–E149，細目表在 OUTLINE。第 11 章 6 節加兩個附錄、10 集，E127–E136，細目表在 OUTLINE。第 10 章共 7 節、9 集，E118–E126，細目表在 OUTLINE。**
+**狀態：E00–E150 已上傳（私人）。第 12 章完成；第 13 章做到 §2（書頁 509–515）。
+下一集 E151 接第 13 章 §3 餘切叢上的線性形式。第 12 章 13 節、13 集，E137–E149，細目表在 OUTLINE。第 11 章 6 節加兩個附錄、10 集，E127–E136，細目表在 OUTLINE。第 10 章共 7 節、9 集，E118–E126，細目表在 OUTLINE。**
 **E91–E94 上傳時描述裡的頁碼寫錯了**（寫 321–326、326–331、331–335、335–339，
 應為 321–324、324–328、328–331、331–333；OUTLINE 那張表是對的，是抄進 manifest 時錯的）。
 本機的 manifest、腳本 md 與本檔都已改正，**YouTube 上那八支要在 Studio 手動改**，token 沒有編輯權限。
+**E147–E150 這一輪：**
+- 第 12 章完成，第 13 章（最後一章）開始；細目表已補進 OUTLINE。內文到 567 頁，568 起是參考書目。
+- 書上的問題，畫面上有說明：502 頁來源與散度的正負號相反、流少負號；505 頁 z 少橫線；506 頁 U 應為 g；507 頁應為 a > 1、部分分式差負號；513 頁 (1.5) 的 qᶦ 應為 xᶦ。
+- θ 上面加點（時間導數）在這個字型會糊成一團，一律改寫成 dθ/dt 或 θ′。
+
 **E143–E146 這一輪：**
 - 書上的問題，畫面上有說明：492 頁 |w| < M 只有上界成立；497 頁 (10.6) 漏因子 −n；498 頁 (10.7) 應為 +2/A；定理 10.1 需要 f 有二階導數（附反例）。
 
@@ -345,6 +350,10 @@ E22 從「零化子」起（83–86）。自然性那張交換圖雖然講的是
 | E144 | 次調和函數 | 12.8（489–491 上） | 3:07 ／ 2:03 | https://youtu.be/XDzzgRdJKvs | https://youtu.be/aW8AmSVUsj0 |
 | E145 | Dirichlet 問題 | 12.9（491–495 上） | 3:13 ／ 1:58 | https://youtu.be/bDQfqNY75kM | https://youtu.be/cNoPCIwbIK8 |
 | E146 | 邊界附近的樣子 | 12.10（495–499 上） | 3:06 ／ 2:00 | https://youtu.be/jYMerxGqX4w | https://youtu.be/OXfSZo-ASNI |
+| E147 | Dirichlet 原理 | 12.11（499–500 上） | 3:02 ／ 2:06 | https://youtu.be/f__vJ-Ni3U0 | https://youtu.be/XFb5jGU8FYQ |
+| E148 | 物理應用 | 12.12（500–502） | 3:03 ／ 2:10 | https://youtu.be/YkloaL7Q9ns | https://youtu.be/oRewGqc2GG0 |
+| E149 | 留數的計算 | 12.13（503–508） | 3:01 ／ 2:10 | https://youtu.be/fEZHj2Wz6_I | https://youtu.be/3V7TIbtjMFU |
+| E150 | 組態與狀態 | 13.1–13.2（509–515） | 3:06 ／ 2:13 | https://youtu.be/LUL--JndKQg | https://youtu.be/piYRPVL2JJ0 |
 
 **E16 起的描述結尾都帶了 PLAYBOOK 第 8 節那段免責聲明**（E00–E15 是在此之前上傳的，沒有那段，
 而 YouTube token 只有上傳權限、改不了已上傳影片的描述，要補只能在 YouTube Studio 手動編輯）。

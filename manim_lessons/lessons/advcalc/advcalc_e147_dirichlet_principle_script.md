@@ -7,8 +7,8 @@ Chapter 12: Dirichlet's Principle
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e147_dirichlet_principle.py`（`AdvCalcE147ZH` / `AdvCalcE147EN`），共用 `panel.py`、`space.py`、`potential.py`
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[147]` / `FORMULAS_ADVCALC[147]`）
 - 配音：`manim_lessons/samples/audio_e147/`（zh-TW `-4%`、en `-4%`）
-- 片長：@DUR147@
-- YouTube（私人）：@URL147@
+- 片長：中文 3:02、英文 2:06
+- YouTube（私人）：中文 https://youtu.be/f__vJ-Ni3U0 ・ 英文 https://youtu.be/XFb5jGU8FYQ
 
 ## 這一集在做什麼
 

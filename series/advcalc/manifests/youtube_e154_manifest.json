@@ -1,0 +1,37 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e154_zh-TW.mp4",
+    "title": "《高等微積分》第 154 集｜中心力（上）｜Loomis & Sternberg 第 13 章 §6（上）",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 13 章第 6 節前半（書頁 523 到 526）。\n\n位能只跟距離有關時，角動量守恆，所以運動留在一個平面，而且相同的時間掃過相同的面積，這是 Kepler 第二定律。剩下的是距離的一維問題，粒子在兩個距離之間來回。\n\n所有數字都是自己取的，三種力的軌道會不會接起來也是。\n\n書上 526 頁 (6.10) 的積分下限印錯，畫面上有說明。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "中心力",
+      "角動量守恆",
+      "Kepler 第二定律",
+      "古典力學"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e154_en.mp4",
+    "title": "Advanced Calculus, Episode 154 | Central Forces (1) | Ch. 13, §6 (first part)",
+    "description": "This episode covers the first part of section 6 of chapter 13 of Loomis and Sternberg's Advanced Calculus, pages 523 to 526.\n\nWhen the potential depends on the distance alone, angular momentum is conserved. So the motion stays in a plane and sweeps equal areas in equal times, Kepler's second law. What remains is a one-dimensional problem for the distance.\n\nAll numbers are our own, and so is the question which orbits close, for three forces.\n\nThe lower limit in (6.10) on page 526 is misprinted, as the video points out.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "central force",
+      "angular momentum",
+      "Kepler second law",
+      "classical mechanics"
+    ],
+    "language": "en"
+  }
+]

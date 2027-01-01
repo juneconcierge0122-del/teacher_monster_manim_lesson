@@ -1,0 +1,37 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e157_zh-TW.mp4",
+    "title": "《高等微積分》第 157 集｜Lagrange 方程式｜Loomis & Sternberg 第 13 章 §8",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 13 章第 8 節（書頁 530 到 532）。\n\n度量把動量換成速度，運動就從餘切叢搬到切叢。Lagrange 函數 L 是動能減位能：對速度微分得到動量，Legendre 變換得到能量，運動方程式變成 Lagrange 方程式。位能是齊次函數時，還能比較大小不同的軌道花的時間。\n\n例子和數字都是自己取的。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "Lagrange 方程式",
+      "Legendre 變換",
+      "古典力學",
+      "切叢"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e157_en.mp4",
+    "title": "Advanced Calculus, Episode 157 | Lagrange's Equations | Ch. 13, §8",
+    "description": "This episode covers section 8 of chapter 13 of Loomis and Sternberg's Advanced Calculus, pages 530 to 532.\n\nThe metric turns momenta into velocities and moves the motion from the cotangent to the tangent bundle. The Lagrangian L is kinetic minus potential energy: its derivative in the velocity is the momentum, its Legendre transform the energy, and the equations of motion become Lagrange's equations. For homogeneous potentials we can compare the times of similar orbits.\n\nExamples and numbers are our own.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "Lagrange equations",
+      "Legendre transformation",
+      "classical mechanics",
+      "tangent bundle"
+    ],
+    "language": "en"
+  }
+]

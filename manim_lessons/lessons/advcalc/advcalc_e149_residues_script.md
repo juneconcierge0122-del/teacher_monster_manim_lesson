@@ -7,8 +7,8 @@ Chapter 12: The Calculus of Residues
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e149_residues.py`（`AdvCalcE149ZH` / `AdvCalcE149EN`），共用 `panel.py`、`space.py`、`potential.py`
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[149]` / `FORMULAS_ADVCALC[149]`）
 - 配音：`manim_lessons/samples/audio_e149/`（zh-TW `-4%`、en `-4%`）
-- 片長：@DUR149@
-- YouTube（私人）：@URL149@
+- 片長：中文 3:01、英文 2:10
+- YouTube（私人）：中文 https://youtu.be/fEZHj2Wz6_I ・ 英文 https://youtu.be/3V7TIbtjMFU
 
 ## 這一集在做什麼
 

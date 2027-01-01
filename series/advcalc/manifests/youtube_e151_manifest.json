@@ -1,0 +1,37 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e151_zh-TW.mp4",
+    "title": "《高等微積分》第 151 集｜餘切叢上的線性形式｜Loomis & Sternberg 第 13 章 §3",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 13 章第 3 節（書頁 515 到 517）。\n\n餘切叢自己帶著一個線性形式 θ：把向量投影到底下，再跟動量配對。座標裡它是 Σ p dq。從 M 搬上去的變換都保持它，每一個向量場因此對應一個動量函數，函數又給出餘切叢上的向量場。\n\n例子和數字都是自己取的，繞一圈的積分，以及不保持 θ 的變換也是。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "餘切叢",
+      "線性微分形式",
+      "動量函數",
+      "古典力學"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e151_en.mp4",
+    "title": "Advanced Calculus, Episode 151 | The Fundamental Linear Form | Ch. 13, §3",
+    "description": "This episode covers section 3 of chapter 13 of Loomis and Sternberg's Advanced Calculus, pages 515 to 517.\n\nThe cotangent bundle carries a linear form θ of its own: project a vector to the base and pair it with the momentum. In coordinates it is Σ p dq. Maps lifted from M preserve it, so every vector field has a momentum function, and the function gives back a field on the cotangent bundle.\n\nAll examples and numbers are our own, including the integral around a loop and the maps that do not preserve θ.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "cotangent bundle",
+      "canonical one-form",
+      "momentum map",
+      "classical mechanics"
+    ],
+    "language": "en"
+  }
+]

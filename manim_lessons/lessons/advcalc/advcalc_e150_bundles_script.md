@@ -7,8 +7,8 @@ Chapter 13: Configurations and States
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e150_bundles.py`（`AdvCalcE150ZH` / `AdvCalcE150EN`），共用 `panel.py`、`space.py`
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[150]` / `FORMULAS_ADVCALC[150]`）
 - 配音：`manim_lessons/samples/audio_e150/`（zh-TW `-4%`、en `-4%`）
-- 片長：@DUR150@
-- YouTube（私人）：@URL150@
+- 片長：中文 3:06、英文 2:13
+- YouTube（私人）：中文 https://youtu.be/LUL--JndKQg ・ 英文 https://youtu.be/piYRPVL2JJ0
 
 ## 這一集在做什麼
 

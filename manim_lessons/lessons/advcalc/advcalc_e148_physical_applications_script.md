@@ -7,8 +7,8 @@ Chapter 12: Physical Applications
 - 場景檔：`manim_lessons/lessons/advcalc/advcalc_e148_physical_applications.py`（`AdvCalcE148ZH` / `AdvCalcE148EN`），共用 `panel.py`、`space.py`、`potential.py`
 - 腳本與公式：`manim_lessons/localization/advcalc.py`（`TOPICS_ADVCALC[148]` / `FORMULAS_ADVCALC[148]`）
 - 配音：`manim_lessons/samples/audio_e148/`（zh-TW `-4%`、en `-4%`）
-- 片長：@DUR148@
-- YouTube（私人）：@URL148@
+- 片長：中文 3:03、英文 2:10
+- YouTube（私人）：中文 https://youtu.be/YkloaL7Q9ns ・ 英文 https://youtu.be/oRewGqc2GG0
 
 ## 這一集在做什麼
 
