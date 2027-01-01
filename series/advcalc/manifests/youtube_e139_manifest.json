@@ -1,0 +1,37 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e139_zh-TW.mp4",
+    "title": "《高等微積分》第 139 集｜極大值原理｜Loomis & Sternberg 第 12 章 §3",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 12 章第 3 節（書頁 477 到 479）。\n\n調和函數在每一點都等於周圍的平均，所以在連通的開集裡不可能在裡面達到最大值，除非它是常數（命題 3.1）。閉包緊緻時，最大值和最小值都在邊界上（命題 3.2），因此邊界的值決定整個函數（命題 3.3）。最後提出 Dirichlet 問題：邊界的值任意給，答案存不存在？\n\n函數、區域、格點計算和數字都是自己取的例子；邊界值小幅改變的比較、無界區域的反例也是自己補的。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "極大值原理",
+      "調和函數",
+      "Dirichlet 問題",
+      "唯一性"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e139_en.mp4",
+    "title": "Advanced Calculus, Episode 139 | The Maximum Principle | Ch. 12, §3",
+    "description": "This episode covers section 3 of chapter 12 of Loomis and Sternberg's Advanced Calculus, pages 477 to 479.\n\nA harmonic function equals its average around every point, so on a connected open set it cannot reach its maximum inside unless it is constant, Proposition 3.1. If the closure is compact, maximum and minimum lie on the boundary, Proposition 3.2, and so the boundary values determine the function, Proposition 3.3. The end states Dirichlet's problem: given boundary values, is there a solution?\n\nFunctions, regions, grid computations and numbers are our own examples, and so are the remarks on small changes of the data and on unbounded regions.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "maximum principle",
+      "harmonic functions",
+      "Dirichlet problem",
+      "uniqueness"
+    ],
+    "language": "en"
+  }
+]

@@ -1,10 +1,14 @@
 # advcalc —《Advanced Calculus》(Loomis & Sternberg)
 
-**狀態：E00–E134 已上傳（私人）。第 11 章做到附錄 II 前半（書頁 429–464 中，E127–E134）。
-下一集 E135 接附錄 II：平行移動與測地線（書頁 464 中–470 中）；E136 是 Gauss–Bonnet（470 下–473）。第 11 章 6 節加兩個附錄、10 集，E127–E136，細目表在 OUTLINE。第 10 章共 7 節、9 集，E118–E126，細目表在 OUTLINE。**
+**狀態：E00–E138 已上傳（私人）。第 11 章完成（書頁 429–473，E127–E136），第 12 章做到 §2（書頁 474–477）。
+下一集 E139 接第 12 章 §3 極大值原理。第 12 章 13 節、13 集，E137–E149，細目表在 OUTLINE。第 11 章 6 節加兩個附錄、10 集，E127–E136，細目表在 OUTLINE。第 10 章共 7 節、9 集，E118–E126，細目表在 OUTLINE。**
 **E91–E94 上傳時描述裡的頁碼寫錯了**（寫 321–326、326–331、331–335、335–339，
 應為 321–324、324–328、328–331、331–333；OUTLINE 那張表是對的，是抄進 manifest 時錯的）。
 本機的 manifest、腳本 md 與本檔都已改正，**YouTube 上那八支要在 Studio 手動改**，token 沒有編輯權限。
+**E135–E138 這一輪：**
+- 新增 `potential.py`：球面、圓盤、球、立方體上的 Gauss 積分，還有數值梯度與 Laplace 算子，第 12 章的公式兩邊都分開積分驗算。
+- 書上的問題，畫面上有說明：465 頁兩個指標、466 頁公式編號、467 頁正負號、473 頁漏了 1/2π、477 頁次方的正負號與球面半徑。
+- 附錄 II 的習題沒有解，只用例子呈現結論。
 **E131–E134 這一輪：**
 - `forms.py` 加了內乘 `inner`、`lie`、`star`；新增 `surf.py`：曲面標架的連絡形式，用數值微分算，專門拿來驗算。
 - `langscan.py` 白名單加了 `grad`、`curl`、`II`、`ij`。
@@ -322,6 +326,10 @@ E22 從「零化子」起（83–86）。自然性那張交換圖雖然講的是
 | E132 | 形式的 Lie 導數 | 11.6（452–457 中） | 3:06 ／ 2:09 | https://youtu.be/4G-GjbcM6xA | https://youtu.be/QQRM3mGvIkA |
 | E133 | 向量分析 | 11 附錄 I（457 中–459 上） | 3:08 ／ 2:09 | https://youtu.be/p2shTs6tQSg | https://youtu.be/wNudxLQgWrY |
 | E134 | 曲面怎麼彎 | 11 附錄 II（459 中–464 中） | 3:05 ／ 2:10 | https://youtu.be/aG-OfYo1uMs | https://youtu.be/2NDdnwaJHsg |
+| E135 | 曲面上的平行 | 11 附錄 II（464 中–470 中） | 3:11 ／ 2:05 | https://youtu.be/iQnyyDZGz00 | https://youtu.be/BNM-beLf4kk |
+| E136 | 曲率的總和 | 11 附錄 II（470 下–473） | 3:07 ／ 2:06 | https://youtu.be/mW9Ntl0Hlw0 | https://youtu.be/kvj--xDQzxU |
+| E137 | 立體角 | 12.1（474–476 上） | 3:00 ／ 2:09 | https://youtu.be/H2BQ5V8OjXU | https://youtu.be/HJtcbuKaSUE |
+| E138 | Green 公式 | 12.2（476–477） | 3:00 ／ 2:02 | https://youtu.be/vNSzGJBYZ5Y | https://youtu.be/VDOq9j2bgjg |
 
 **E16 起的描述結尾都帶了 PLAYBOOK 第 8 節那段免責聲明**（E00–E15 是在此之前上傳的，沒有那段，
 而 YouTube token 只有上傳權限、改不了已上傳影片的描述，要補只能在 YouTube Studio 手動編輯）。

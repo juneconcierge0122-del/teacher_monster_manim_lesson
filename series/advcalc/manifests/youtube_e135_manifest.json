@@ -1,0 +1,37 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e135_zh-TW.mp4",
+    "title": "《高等微積分》第 135 集｜曲面上的平行｜Loomis & Sternberg 第 11 章 附錄 II",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 11 章附錄 II 的中段（書頁 464 中到 470 中），說明住在曲面上的人怎麼判斷方向有沒有轉、走路有沒有轉彎。\n\n切向量的變化如果完全垂直於曲面，就叫平行。描述它的形式 ω₁₂ 只由度量決定，所以 Gauss 曲率也只由度量決定。沿著封閉曲線平行移動，向量會轉一個角度；測地曲率量的是在曲面上轉彎有多快，它處處是零的曲線就是測地線。\n\n曲面、曲線和數字都是自己取的例子。習題沒有解，只用例子呈現。\n\n書上 465 到 467 頁有幾個指標、公式編號和正負號印錯，畫面上都有說明。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "平行移動",
+      "測地線",
+      "Gauss 曲率",
+      "微分幾何"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e135_en.mp4",
+    "title": "Advanced Calculus, Episode 135 | Parallel on a Surface | Ch. 11, App. II",
+    "description": "This episode covers the middle part of Appendix II of chapter 11 of Loomis and Sternberg's Advanced Calculus, pages 464 to 470: how someone living on a surface can tell whether a direction turns or a path bends.\n\nA tangent vector is parallel along a curve if it changes only in the normal direction. The form ω₁₂ that describes this depends on the metric alone, and so does the Gaussian curvature. Parallel translation round a closed curve turns a vector by an angle. Geodesic curvature measures turning within the surface, and curves where it vanishes are geodesics.\n\nSurfaces, curves and numbers are our own examples. The exercises are not solved; their statements are only illustrated.\n\nSome indices, an equation number and a sign on pages 465 to 467 are misprinted, as the video points out.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "parallel transport",
+      "geodesics",
+      "Theorema Egregium",
+      "differential geometry"
+    ],
+    "language": "en"
+  }
+]

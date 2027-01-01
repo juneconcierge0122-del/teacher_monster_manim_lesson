@@ -1,0 +1,37 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e140_zh-TW.mp4",
+    "title": "《高等微積分》第 140 集｜Green 函數｜Loomis & Sternberg 第 12 章 §4",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 12 章第 4 節（書頁 479 到 481），找一條只用邊界值的公式。\n\n把有奇點的函數 K 加上一個調和函數，讓總和在邊界上是零，就是區域的 Green 函數 G。它對兩個點對稱 (4.3)，而且任何光滑函數都能用它還原 (4.4)。由此得到 Δu = f 的解的公式，以及調和函數由邊界值表示的公式 (4.6)。\n\n我們手上的書缺了第 480 頁，G 的定義和對稱性證明的開頭是依前後文重建的，畫面上有說明。例子和數字都是自己取的。\n\n書上 479 頁 n ≥ 3 的 K 少了一個負號，畫面上也有說明。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "Green 函數",
+      "Poisson 方程",
+      "Dirichlet 問題",
+      "位勢論"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e140_en.mp4",
+    "title": "Advanced Calculus, Episode 140 | Green's Functions | Ch. 12, §4",
+    "description": "This episode covers section 4 of chapter 12 of Loomis and Sternberg's Advanced Calculus, pages 479 to 481: a formula that uses boundary values only.\n\nAdd a harmonic function to the singular function K so that the sum vanishes on the boundary; this is Green's function G of the region. It is symmetric in its two points, (4.3), and recovers every smooth function, (4.4). This gives a formula for solutions of Δu = f, and one for harmonic functions in terms of their boundary values, (4.6).\n\nPage 480 is missing in our copy, so the definition of G and the start of the proof of symmetry are reconstructed from the context, as the video says. Examples and numbers are our own.\n\nOn page 479 the function K for n ≥ 3 lacks a minus sign, which the video also points out.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "Green's function",
+      "Poisson equation",
+      "Dirichlet problem",
+      "potential theory"
+    ],
+    "language": "en"
+  }
+]

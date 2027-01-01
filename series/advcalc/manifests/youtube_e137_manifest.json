@@ -1,0 +1,37 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e137_zh-TW.mp4",
+    "title": "《高等微積分》第 137 集｜立體角｜Loomis & Sternberg 第 12 章 §1",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 12 章「𝔼ⁿ 中的位勢論」的第 1 節（書頁 474 到 476 上）。\n\n站在原點看一塊曲面，把它投影到單位球面，投影的面積就是立體角。寫成外微分形式 τ，它的微分是零，所以在封閉曲面上的積分只有兩種：沒有包住原點是零，包住原點就是整個單位球面的面積。途中也得到球體積與表面積的關係。\n\n曲面、形式和數字都是自己取的例子；平方反比流量的解釋也是自己補的。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "立體角",
+      "位勢論",
+      "星算子",
+      "球面面積"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e137_en.mp4",
+    "title": "Advanced Calculus, Episode 137 | Solid Angle | Ch. 12, §1",
+    "description": "This episode covers section 1 of chapter 12, potential theory in n-space, of Loomis and Sternberg's Advanced Calculus, pages 474 to 476.\n\nStand at the origin, look at a surface and project it to the unit sphere: the area of the projection is the solid angle. Written as an exterior form τ it has zero differential, so over a closed surface its integral is zero if the origin is outside, and the area of the unit sphere if it is inside. On the way we find the relation between the volume of a ball and the area of its sphere.\n\nSurfaces, forms and numbers are our own examples, and so is the reading of τ as an inverse-square flux.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "solid angle",
+      "potential theory",
+      "star operator",
+      "flux"
+    ],
+    "language": "en"
+  }
+]

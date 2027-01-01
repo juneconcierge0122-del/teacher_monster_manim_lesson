@@ -1,0 +1,37 @@
+[
+  {
+    "file": "manim_lessons/samples/output/advcalc_e141_zh-TW.mp4",
+    "title": "《高等微積分》第 141 集｜Poisson 積分公式｜Loomis & Sternberg 第 12 章 §5",
+    "description": "本集是 Loomis 與 Sternberg《Advanced Calculus》第 12 章第 5 節（書頁 482 到 485 上），完全解決球的 Dirichlet 問題。\n\n對球面作反演，就能寫出球的 Green 函數 (5.1)。算出它的法向導數，得到 Poisson 積分公式 (5.3)：裡面的值是球面上的值的加權平均。定理 5.1 說明，對球面上任意的連續函數，這條公式給出唯一的解。\n\n函數和數字都是自己取的例子；邊界值有跳躍的情形也是自己補的。\n\n書上 (5.1) 少了負號，484 頁最後一式漏了次方 n，後者畫面上有說明。\n\n本影片為雙語教學動畫系列（繁體中文版）。\n\n本影片為獨立製作的學習導讀，非官方教材，與原書作者及出版社無關。\n講解為自行撰寫，動畫為自行繪製，不含原書頁面，也不提供原書的取得管道。",
+    "tags": [
+      "高等微積分",
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "數學分析",
+      "大學數學",
+      "Poisson 積分公式",
+      "反演",
+      "Green 函數",
+      "Dirichlet 問題"
+    ],
+    "language": "zh-TW"
+  },
+  {
+    "file": "manim_lessons/samples/output/advcalc_e141_en.mp4",
+    "title": "Advanced Calculus, Episode 141 | The Poisson Integral Formula | Ch. 12, §5",
+    "description": "This episode covers section 5 of chapter 12 of Loomis and Sternberg's Advanced Calculus, pages 482 to 485, and solves Dirichlet's problem for the ball.\n\nInversion in the sphere gives Green's function of the ball, (5.1). Its normal derivative leads to the Poisson integral formula, (5.3): the value inside is a weighted average of the values on the sphere. By Theorem 5.1 the formula gives the unique solution for every continuous function on the sphere.\n\nFunctions and numbers are our own examples, and so is the case of boundary values with a jump.\n\nIn the last formula of page 484 the exponent n is missing, as the video points out.\n\nPart of a bilingual animated teaching series (English edition).\n\nThis is an independently produced study guide. It is not official course material and is not affiliated with the authors or publisher of the book. The narration and animations are original work; no pages of the book are reproduced, and no copy of it is provided.",
+    "tags": [
+      "Advanced Calculus",
+      "Loomis",
+      "Sternberg",
+      "real analysis",
+      "university mathematics",
+      "Poisson integral formula",
+      "inversion",
+      "Green's function",
+      "Dirichlet problem"
+    ],
+    "language": "en"
+  }
+]
